@@ -9,7 +9,7 @@
 - adguardhome -> chart adguardhome (1.0.0+g1b19c9) sha:c0b45d5a7b52
 - adminer -> chart adminer (6.3.1+standalone) sha:e4b254b6caaf
 - affine -> chart affine (0.27.4+geaeb9b) sha:2fbfc4d148ab
-- ai-gateway -> chart ai-gateway (1.8.1+postgres) sha:c325f9188cfe
+- ai-gateway -> chart ai-gateway (1.8.1+g8c1bc8) sha:79cbe4ede1c9
 - ai-portal -> chart ai-portal (2.1.0+g093646) sha:896b03de4bd6
 - alist -> chart alist (3.66.0+g548b56) sha:f0b0bae5d88e
 - answer -> chart answer (2.0.3+g9922f3) sha:6f314a38d204
