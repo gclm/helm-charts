@@ -9,7 +9,7 @@
 - adguardhome -> chart adguardhome (1.0.0+g1b19c9) sha:c0b45d5a7b52
 - adminer -> chart adminer (6.3.1+standalone) sha:e4b254b6caaf
 - affine -> chart affine (0.27.4+geaeb9b) sha:2fbfc4d148ab
-- ai-gateway -> chart ai-gateway (1.8.1+g8c1bc8) sha:79cbe4ede1c9
+- ai-gateway -> chart ai-gateway (1.8.1+postgres) sha:c325f9188cfe
 - ai-portal -> chart ai-portal (2.1.0+g093646) sha:896b03de4bd6
 - alist -> chart alist (3.66.0+g548b56) sha:f0b0bae5d88e
 - answer -> chart answer (2.0.3+g9922f3) sha:6f314a38d204
@@ -77,7 +77,7 @@
 - halo -> chart halo (2.27.3+g496c75) sha:fa60a57e2971
 - heimdall -> chart heimdall (2.8.4+gacb9f7) sha:ab3b122d6177
 - hermes-agent -> chart hermes-agent (0.23.4+g956236) sha:e70d84d51640
-- huginn -> chart huginn (2026.11.27+g818578) sha:4941a4ef5c92
+- huginn -> chart huginn (2026.11.30+g82acbb) sha:d2bc36378e44
 - it-tools -> chart it-tools (2024.10.22+7ca5933) sha:7a60cbff907a
 - jaeger -> chart jaeger (1.76.0+g64f10b) sha:9d5e4c48438d
 - java -> chart java (25.0.0+gada50e) sha:cee3765a6c73
