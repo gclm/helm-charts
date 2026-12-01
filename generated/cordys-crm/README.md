@@ -2,7 +2,7 @@
 
 开源 AI CRM 系统，是 Salesforce 的开源替代
 
-- 上游: 1Panel-dev/appstore `apps/cordys-crm` @ `857c8b4ce79d`
+- 上游: 1Panel-dev/appstore `apps/cordys-crm` @ `3174d5779a02`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

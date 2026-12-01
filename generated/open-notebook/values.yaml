@@ -32,7 +32,7 @@ services:
     image:
       registry: ''
       repository: lfnovo/open_notebook
-      tag: 1.15.1
+      tag: 1.16.0
     port: 8502
     probe:
       exec: CMD curl -fsS http://127.0.0.1:5055/health
