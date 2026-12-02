@@ -2,7 +2,7 @@
 
 开源的个人财务管理工具
 
-- 上游: 1Panel-dev/appstore `apps/firefly-iii` @ `3174d5779a02`
+- 上游: 1Panel-dev/appstore `apps/firefly-iii` @ `5c74738a2831`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

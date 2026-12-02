@@ -2,7 +2,7 @@
 
 高性能 S3 兼容对象存储服务
 
-- 上游: 1Panel-dev/appstore `apps/silo` @ `3174d5779a02`
+- 上游: 1Panel-dev/appstore `apps/silo` @ `5c74738a2831`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

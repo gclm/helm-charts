@@ -2,9 +2,9 @@ apiVersion: v2
 name: heimdall
 description: Heimdall (converted from 1Panel appstore)
 type: application
-version: 2.8.4+gacb9f7
-appVersion: 2.8.4
+version: 2.8.5+g4a2891
+appVersion: 2.8.5
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: 3174d5779a027c3d35aee659447ba7bf41da4360
+  upstream/sha: 5c74738a283153fb8d0990df304a4b9417b99ad2

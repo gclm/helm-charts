@@ -26,9 +26,9 @@
     },
     "ai-gateway": {
       "chart": "ai-gateway",
-      "sha": "c325f9188cfe",
+      "sha": "79cbe4ede1c9",
       "status": "success",
-      "version": "1.8.1+postgres"
+      "version": "1.8.1+g8c1bc8"
     },
     "ai-portal": {
       "chart": "ai-portal",
@@ -62,9 +62,9 @@
     },
     "astrbot": {
       "chart": "astrbot",
-      "sha": "023d0536df09",
+      "sha": "c74ab9d4440d",
       "status": "success",
-      "version": "4.29.4+g0932c0"
+      "version": "4.30.0+ge8ce1a"
     },
     "audiobookshelf": {
       "chart": "audiobookshelf",
@@ -122,9 +122,9 @@
     },
     "casdoor": {
       "chart": "casdoor",
-      "sha": "a44afa9f69f2",
+      "sha": "5a888fcd5634",
       "status": "success",
-      "version": "4.32.0+gaed739"
+      "version": "4.33.0+g226773"
     },
     "certd": {
       "chart": "certd",
@@ -140,9 +140,9 @@
     },
     "changedetectionio": {
       "chart": "changedetectionio",
-      "sha": "819b08bd2dbf",
+      "sha": "7763a71ed228",
       "status": "success",
-      "version": "0.70.4+g06e22b"
+      "version": "0.71.1+gbbcb3e"
     },
     "chatgpt-next-web": {
       "chart": "chatgpt-next-web",
@@ -158,9 +158,9 @@
     },
     "cliproxyapi": {
       "chart": "cliproxyapi",
-      "sha": "8fbccabc6949",
+      "sha": "c3f584e40605",
       "status": "success",
-      "version": "8.1.8+ge26027"
+      "version": "8.1.11+g577e6a"
     },
     "cloudbeaver": {
       "chart": "cloudbeaver",
@@ -194,9 +194,9 @@
     },
     "consul": {
       "chart": "consul",
-      "sha": "7b03504781c4",
+      "sha": "34dcbb304924",
       "status": "success",
-      "version": "2.1.0+g5b541c"
+      "version": "2.1.1+gf7a820"
     },
     "convertx": {
       "chart": "convertx",
@@ -224,9 +224,9 @@
     },
     "dashy": {
       "chart": "dashy",
-      "sha": "6c448a64e1ea",
+      "sha": "3640b3d377d3",
       "status": "success",
-      "version": "4.10.3+gabc49f"
+      "version": "4.10.4+gbab616"
     },
     "dataease": {
       "chart": "dataease",
@@ -242,9 +242,9 @@
     },
     "dbx": {
       "chart": "dbx",
-      "sha": "a51b68b16311",
+      "sha": "92caf8f7f9fb",
       "status": "success",
-      "version": "0.6.76+gf0c48d"
+      "version": "0.6.77+ge6eacc"
     },
     "deepseek-harness": {
       "chart": "deepseek-harness",
@@ -296,9 +296,9 @@
     },
     "drawio": {
       "chart": "drawio",
-      "sha": "201344a8defc",
+      "sha": "0fdaa8648490",
       "status": "success",
-      "version": "32.7.7+g723a4d"
+      "version": "32.7.10+gc6c0b9"
     },
     "dvwa": {
       "chart": "dvwa",
@@ -374,9 +374,9 @@
     },
     "ghost": {
       "chart": "ghost",
-      "sha": "908228e3317d",
+      "sha": "b730ff0b814e",
       "status": "success",
-      "version": "6.79.0+g8c9d82"
+      "version": "6.80.0+gdd817a"
     },
     "gitea": {
       "chart": "gitea",
@@ -422,9 +422,9 @@
     },
     "heimdall": {
       "chart": "heimdall",
-      "sha": "ab3b122d6177",
+      "sha": "d652667a31f5",
       "status": "success",
-      "version": "2.8.4+gacb9f7"
+      "version": "2.8.5+g4a2891"
     },
     "hermes-agent": {
       "chart": "hermes-agent",
@@ -542,9 +542,9 @@
     },
     "langflow": {
       "chart": "langflow",
-      "sha": "f27571d09793",
+      "sha": "cfd41c63169d",
       "status": "success",
-      "version": "1.13.4+gb9b09b"
+      "version": "1.13.5+gc3c4fb"
     },
     "laya-server": {
       "chart": "laya-server",
@@ -614,9 +614,9 @@
     },
     "mattermost": {
       "chart": "mattermost",
-      "sha": "a6b16f60e090",
+      "sha": "e42e3b7ca9bc",
       "status": "success",
-      "version": "12.1.0+g5ab510"
+      "version": "12.1.1+g804710"
     },
     "maxkb": {
       "chart": "maxkb",
@@ -650,9 +650,9 @@
     },
     "metabase": {
       "chart": "metabase",
-      "sha": "cc16638e8430",
+      "sha": "a6ffb4cd9e1c",
       "status": "success",
-      "version": "0.65.7+g89f2d7"
+      "version": "0.65.8+g06b02c"
     },
     "miniflux": {
       "chart": "miniflux",
@@ -728,9 +728,9 @@
     },
     "nexus": {
       "chart": "nexus",
-      "sha": "26fd50b39a24",
+      "sha": "c9560101e943",
       "status": "success",
-      "version": "3.98.3+g856657"
+      "version": "3.99.0+gc4d576"
     },
     "nezha": {
       "chart": "nezha",
@@ -746,9 +746,9 @@
     },
     "nocobase": {
       "chart": "nocobase",
-      "sha": "29c7bb909ffc",
+      "sha": "6c7811108f0d",
       "status": "success",
-      "version": "2.2.53+ga0a73b"
+      "version": "2.2.54+gca789c"
     },
     "node": {
       "chart": "node",
@@ -824,9 +824,9 @@
     },
     "openclaw": {
       "chart": "openclaw",
-      "sha": "8811cfe10b11",
+      "sha": "6badb9b3a59a",
       "status": "success",
-      "version": "2026.11.12+g963053"
+      "version": "2026.11.13+g4caf15"
     },
     "opengist": {
       "chart": "opengist",
@@ -962,9 +962,9 @@
     },
     "searxng": {
       "chart": "searxng",
-      "sha": "4a83432f51a5",
+      "sha": "75eab34f94ba",
       "status": "success",
-      "version": "2026.11.30+ge993be"
+      "version": "2026.12.1+g965e25"
     },
     "sentinel-dashboard": {
       "chart": "sentinel-dashboard",
@@ -1100,9 +1100,9 @@
     },
     "twikoo": {
       "chart": "twikoo",
-      "sha": "cb55f431a067",
+      "sha": "8420508f972b",
       "status": "success",
-      "version": "2.0.18+g9eb4d5"
+      "version": "2.0.19+gde474b"
     },
     "typecho": {
       "chart": "typecho",
@@ -1124,9 +1124,9 @@
     },
     "uptime-kuma": {
       "chart": "uptime-kuma",
-      "sha": "643ee2bf7867",
+      "sha": "75ba6119159e",
       "status": "success",
-      "version": "2.5.12+gacfc2a"
+      "version": "2.5.13+g19384a"
     },
     "vane": {
       "chart": "vane",
@@ -1136,21 +1136,15 @@
     },
     "vector": {
       "chart": "vector",
-      "sha": "02a2bb497835",
+      "sha": "c4698a1f1550",
       "status": "success",
-      "version": "0.62.0+debian"
+      "version": "0.63.0+debian"
     },
     "verdaccio": {
       "chart": "verdaccio",
       "sha": "1f538acfff24",
       "status": "success",
       "version": "7.1.3+gca10ec"
-    },
-    "vllm": {
-      "chart": "vllm",
-      "sha": "5663c250cd4d",
-      "status": "success",
-      "version": "0.34.0+g630414"
     },
     "waline": {
       "chart": "waline",
@@ -1166,9 +1160,9 @@
     },
     "web-check": {
       "chart": "web-check",
-      "sha": "70af31a7ae6a",
+      "sha": "aedfefcd936b",
       "status": "success",
-      "version": "2.4.5+g83dc85"
+      "version": "2.4.6+ga6e546"
     },
     "wechatmarkdowneditor": {
       "chart": "wechatmarkdowneditor",
@@ -1255,5 +1249,5 @@
       "version": "4.19.4+g919904"
     }
   },
-  "upstream_sha": "3174d5779a027c3d35aee659447ba7bf41da4360"
+  "upstream_sha": "5c74738a283153fb8d0990df304a4b9417b99ad2"
 }
