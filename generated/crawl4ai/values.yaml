@@ -1,0 +1,30 @@
+configMaps: {}
+env:
+  CRAWL4AI_ALLOW_DEEP_CRAWL: 'false'
+  CRAWL4AI_API_TOKEN: ''
+  CRAWL4AI_EXECUTE_JS_ENABLED: 'false'
+  PANEL_APP_PORT_HTTP: 8080
+persistence: {}
+secrets: {}
+services:
+  crawl4ai:
+    env:
+    - name: CRAWL4AI_API_TOKEN
+      valueFromEnv: CRAWL4AI_API_TOKEN
+    - name: CRAWL4AI_ALLOW_DEEP_CRAWL
+      valueFromEnv: CRAWL4AI_ALLOW_DEEP_CRAWL
+    - name: CRAWL4AI_EXECUTE_JS_ENABLED
+      valueFromEnv: CRAWL4AI_EXECUTE_JS_ENABLED
+    - name: PANEL_APP_PORT_HTTP
+      valueFromEnv: PANEL_APP_PORT_HTTP
+    image:
+      registry: ''
+      repository: unclecode/crawl4ai
+      tag: 0.9.6
+    port: 11235
+    probe:
+      exec: CMD curl -f http://localhost:11235/health
+      intervalSeconds: 30
+      retries: 3
+      timeoutSeconds: 10
+    volumeMounts: []

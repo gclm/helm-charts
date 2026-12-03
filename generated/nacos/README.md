@@ -2,7 +2,7 @@
 
 动态服务发现、配置管理和服务管理平台
 
-- 上游: 1Panel-dev/appstore `apps/nacos` @ `5c74738a2831`
+- 上游: 1Panel-dev/appstore `apps/nacos` @ `431727c2f58c`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

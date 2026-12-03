@@ -2,9 +2,9 @@ apiVersion: v2
 name: docmost
 description: Docmost (converted from 1Panel appstore)
 type: application
-version: 0.98.0+gf521da
-appVersion: 0.98.0
+version: 0.98.1+g0e23f2
+appVersion: 0.98.1
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: 5c74738a283153fb8d0990df304a4b9417b99ad2
+  upstream/sha: 431727c2f58c1f60789233e8d5c6c5f2e7bd1522

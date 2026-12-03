@@ -2,9 +2,9 @@ apiVersion: v2
 name: open-design
 description: Open Design (converted from 1Panel appstore)
 type: application
-version: 0.27.1+g6ce044
-appVersion: 0.27.1
+version: 0.27.3+g79bd43
+appVersion: 0.27.3
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: 5c74738a283153fb8d0990df304a4b9417b99ad2
+  upstream/sha: 431727c2f58c1f60789233e8d5c6c5f2e7bd1522

@@ -2,7 +2,7 @@
 
 浏览器中的VS Code
 
-- 上游: 1Panel-dev/appstore `apps/code-server` @ `5c74738a2831`
+- 上游: 1Panel-dev/appstore `apps/code-server` @ `431727c2f58c`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

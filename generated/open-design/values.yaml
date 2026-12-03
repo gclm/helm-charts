@@ -20,7 +20,7 @@ services:
     image:
       registry: ghcr.io
       repository: nexu-io/od
-      tag: 0.27.1
+      tag: 0.27.3
     port: 7456
     probe:
       exec: 'CMD node -e fetch(''http://127.0.0.1:7456/api/health'').then(response
