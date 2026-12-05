@@ -62,9 +62,9 @@
     },
     "astrbot": {
       "chart": "astrbot",
-      "sha": "5c9a9e4acbe7",
+      "sha": "baf76c41ab46",
       "status": "success",
-      "version": "4.30.2+g82fe57"
+      "version": "4.30.3+g607f1f"
     },
     "audiobookshelf": {
       "chart": "audiobookshelf",
@@ -158,9 +158,9 @@
     },
     "cliproxyapi": {
       "chart": "cliproxyapi",
-      "sha": "6e447c215e32",
+      "sha": "246ff0ab870c",
       "status": "success",
-      "version": "8.1.13+g67e017"
+      "version": "8.1.14+ga66de3"
     },
     "cloudbeaver": {
       "chart": "cloudbeaver",
@@ -170,9 +170,9 @@
     },
     "cloudflared": {
       "chart": "cloudflared",
-      "sha": "22f6ada56bae",
+      "sha": "59bf90ad51cc",
       "status": "success",
-      "version": "2026.11.2+g8e4277"
+      "version": "2026.12.0+gc0bc7e"
     },
     "cloudreve": {
       "chart": "cloudreve",
@@ -212,9 +212,9 @@
     },
     "cordys-crm": {
       "chart": "cordys-crm",
-      "sha": "8f3c0b8c415e",
+      "sha": "33e855641239",
       "status": "success",
-      "version": "1.9.7+g382b1e"
+      "version": "1.10.0+lts"
     },
     "crawl4ai": {
       "chart": "crawl4ai",
@@ -272,9 +272,9 @@
     },
     "docker-registry": {
       "chart": "docker-registry",
-      "sha": "ed3f4bd40b73",
+      "sha": "b51410527253",
       "status": "success",
-      "version": "3.1.2+g07fa86"
+      "version": "3.1.3+g2516f8"
     },
     "docmost": {
       "chart": "docmost",
@@ -380,9 +380,9 @@
     },
     "ghost": {
       "chart": "ghost",
-      "sha": "b730ff0b814e",
+      "sha": "ca2347cd6462",
       "status": "success",
-      "version": "6.80.0+gdd817a"
+      "version": "6.81.0+gee750d"
     },
     "gitea": {
       "chart": "gitea",
@@ -752,9 +752,9 @@
     },
     "nocobase": {
       "chart": "nocobase",
-      "sha": "6c7811108f0d",
+      "sha": "40016f5cc5b1",
       "status": "success",
-      "version": "2.2.54+gca789c"
+      "version": "2.2.55+g7ec7d5"
     },
     "node": {
       "chart": "node",
@@ -800,9 +800,9 @@
     },
     "ollama": {
       "chart": "ollama",
-      "sha": "ca3a9082b611",
+      "sha": "f66e8057394c",
       "status": "success",
-      "version": "0.40.19+gfa26bd"
+      "version": "0.40.21+g4327e3"
     },
     "ollama-webui": {
       "chart": "ollama-webui",
@@ -968,9 +968,9 @@
     },
     "searxng": {
       "chart": "searxng",
-      "sha": "75eab34f94ba",
+      "sha": "51ecd7037402",
       "status": "success",
-      "version": "2026.12.1+g965e25"
+      "version": "2026.12.3+ge80905"
     },
     "sentinel-dashboard": {
       "chart": "sentinel-dashboard",
@@ -1016,9 +1016,9 @@
     },
     "sonarqube": {
       "chart": "sonarqube",
-      "sha": "7b21b3f1c7ed",
+      "sha": "1b2e114c25e0",
       "status": "success",
-      "version": "26.11.0+community"
+      "version": "26.12.0+community"
     },
     "sqlbot": {
       "chart": "sqlbot",
@@ -1028,9 +1028,9 @@
     },
     "stalwart-mail": {
       "chart": "stalwart-mail",
-      "sha": "cd9be3287bff",
+      "sha": "dad2d841c843",
       "status": "success",
-      "version": "1.2.2+alpine"
+      "version": "1.2.3+alpine"
     },
     "stirling-pdf": {
       "chart": "stirling-pdf",
@@ -1100,9 +1100,9 @@
     },
     "twenty": {
       "chart": "twenty",
-      "sha": "58217230e953",
+      "sha": "6ded7a3260a5",
       "status": "success",
-      "version": "2.66.2+g86d49e"
+      "version": "2.66.3+g0c61de"
     },
     "twikoo": {
       "chart": "twikoo",
@@ -1255,5 +1255,5 @@
       "version": "4.19.4+g919904"
     }
   },
-  "upstream_sha": "431727c2f58c1f60789233e8d5c6c5f2e7bd1522"
+  "upstream_sha": "994b64d1b72ff85cb3f26c35bde9a0fd61fde675"
 }

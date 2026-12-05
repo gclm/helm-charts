@@ -2,9 +2,9 @@ apiVersion: v2
 name: searxng
 description: SearXNG (converted from 1Panel appstore)
 type: application
-version: 2026.12.1+g965e25
-appVersion: 2026.12.1
+version: 2026.12.3+ge80905
+appVersion: 2026.12.3
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: 431727c2f58c1f60789233e8d5c6c5f2e7bd1522
+  upstream/sha: 994b64d1b72ff85cb3f26c35bde9a0fd61fde675

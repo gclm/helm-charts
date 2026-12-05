@@ -2,7 +2,7 @@
 
 开源 IT 资产管理系统
 
-- 上游: 1Panel-dev/appstore `apps/snipe-it` @ `431727c2f58c`
+- 上游: 1Panel-dev/appstore `apps/snipe-it` @ `994b64d1b72f`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

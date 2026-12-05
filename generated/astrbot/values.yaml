@@ -17,7 +17,7 @@ services:
     image:
       registry: ''
       repository: soulter/astrbot
-      tag: v4.30.2
+      tag: v4.30.3
     port: 6185
     volumeMounts:
     - mountPath: /AstrBot/data

@@ -2,7 +2,7 @@
 
 无限听歌，解放小爱音箱
 
-- 上游: 1Panel-dev/appstore `apps/xiaomusic` @ `431727c2f58c`
+- 上游: 1Panel-dev/appstore `apps/xiaomusic` @ `994b64d1b72f`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

@@ -1,6 +1,6 @@
 # Conversion report
 
-- upstream: 1Panel-dev/appstore @ `431727c2f58c1f60789233e8d5c6c5f2e7bd1522`
+- upstream: 1Panel-dev/appstore @ `994b64d1b72ff85cb3f26c35bde9a0fd61fde675`
 - success: **209** · skipped: **76** · failed: **0**
 
 ## Success
@@ -15,7 +15,7 @@
 - answer -> chart answer (2.0.3+g9922f3) sha:6f314a38d204
 - archivebox -> chart archivebox (0.9.77+g0ff097) sha:a8dbfd84a13a
 - artalk -> chart artalk (2.10.0+g2dcdcd) sha:0ad444ca58e5
-- astrbot -> chart astrbot (4.30.2+g82fe57) sha:5c9a9e4acbe7
+- astrbot -> chart astrbot (4.30.3+g607f1f) sha:baf76c41ab46
 - audiobookshelf -> chart audiobookshelf (2.38.0+g5b42b1) sha:0506e0e96dc4
 - beszel -> chart beszel (0.21.2+g12bf1e) sha:7e1e64b2956a
 - bettafish -> chart bettafish (3.0.0+g0d0a36) sha:295c79d6151f
@@ -31,16 +31,16 @@
 - changedetectionio -> chart changedetectionio (0.71.1+gbbcb3e) sha:7763a71ed228
 - chatgpt-next-web -> chart chatgpt-next-web (2.16.1+gd83ecc) sha:4eb331717dbb
 - clawswarm -> chart clawswarm (1.0.5+gc3357e) sha:1ee5f98c027a
-- cliproxyapi -> chart cliproxyapi (8.1.13+g67e017) sha:6e447c215e32
+- cliproxyapi -> chart cliproxyapi (8.1.14+ga66de3) sha:246ff0ab870c
 - cloudbeaver -> chart cloudbeaver (26.3.0+g051006) sha:d9a76497f0c4
-- cloudflared -> chart cloudflared (2026.11.2+g8e4277) sha:22f6ada56bae
+- cloudflared -> chart cloudflared (2026.12.0+gc0bc7e) sha:59bf90ad51cc
 - cloudreve -> chart cloudreve (4.19.1+g0df9ac) sha:a1e50bad8e73
 - code-server -> chart code-server (4.146.0+g23da57) sha:1161a729bd75
 - comfyui -> chart comfyui (0.33.1+g3d6591) sha:742593ff4d35
 - consul -> chart consul (2.1.1+gf7a820) sha:34dcbb304924
 - convertx -> chart convertx (0.20.0+g60e836) sha:1424480c6348
 - copaw -> chart copaw (2.3.0+g572b21) sha:f9379adb1912
-- cordys-crm -> chart cordys-crm (1.9.7+g382b1e) sha:8f3c0b8c415e
+- cordys-crm -> chart cordys-crm (1.10.0+lts) sha:33e855641239
 - crawl4ai -> chart crawl4ai (0.9.6+gf89055) sha:b73685c77f72
 - cyberchef -> chart cyberchef (11.6.0+g134b78) sha:3a0457d0d691
 - dashy -> chart dashy (4.10.4+gbab616) sha:3640b3d377d3
@@ -50,7 +50,7 @@
 - deepseek-harness -> chart deepseek-harness (0.2.2+rc.5) sha:f01972b55d61
 - discourse -> chart discourse (3.5.0+g532fed) sha:c413f8c222f0
 - discuz -> chart discuz (3.4.0+g84fac0) sha:c70789cae1b5
-- docker-registry -> chart docker-registry (3.1.2+g07fa86) sha:ed3f4bd40b73
+- docker-registry -> chart docker-registry (3.1.3+g2516f8) sha:b51410527253
 - docmost -> chart docmost (0.98.1+g0e23f2) sha:9e58b5ea788c
 - domain-admin -> chart domain-admin (1.6.80+g9037aa) sha:d743c0ce138e
 - dosgame -> chart dosgame (3.9.6+gdd4d47) sha:5a53f52a5692
@@ -68,7 +68,7 @@
 - focalboard -> chart focalboard (7.11.4+gcfa875) sha:fcf40c8342ef
 - freshrss -> chart freshrss (1.31.0+g286bb1) sha:b841007f295c
 - gatus -> chart gatus (5.38.0+ga2dd35) sha:910ea1246441
-- ghost -> chart ghost (6.80.0+gdd817a) sha:b730ff0b814e
+- ghost -> chart ghost (6.81.0+gee750d) sha:ca2347cd6462
 - gitea -> chart gitea (28.4.3+g4e8d70) sha:65c4485c2100
 - glance -> chart glance (0.8.8+g501bcb) sha:59a4db58d191
 - go -> chart go (1.27.0+g1224b4) sha:3a89d62da3a2
@@ -130,7 +130,7 @@
 - nexus -> chart nexus (3.99.0+gc4d576) sha:c9560101e943
 - nezha -> chart nezha (2.8.4+g234581) sha:f19cd0f81e78
 - nginx-proxy-manager -> chart nginx-proxy-manager (2.17.1+g34f3c0) sha:d791d00a296c
-- nocobase -> chart nocobase (2.2.54+gca789c) sha:6c7811108f0d
+- nocobase -> chart nocobase (2.2.55+g7ec7d5) sha:40016f5cc5b1
 - node -> chart node (26.13.1+g9143b8) sha:4b3b77e9184a
 - node-red -> chart node-red (5.0.10+gc9825e) sha:72bc2e5aecf1
 - nodebb -> chart nodebb (4.16.9+ga03d64) sha:cc32d1044a59
@@ -138,7 +138,7 @@
 - obsidian_livesync -> chart obsidian-livesync (3.5.3+g9a0134) sha:1ebca04041c4
 - octop -> chart octop (1.0.2+g9933f9) sha:55c76fa4d3d5
 - odoo -> chart odoo (19.0.0+gd394b6) sha:224ddad95783
-- ollama -> chart ollama (0.40.19+gfa26bd) sha:ca3a9082b611
+- ollama -> chart ollama (0.40.21+g4327e3) sha:f66e8057394c
 - ollama-webui -> chart ollama-webui (0.13.5+g908384) sha:a1cf62455aa0
 - onlyoffice -> chart onlyoffice (10.0.0+g104160) sha:3b5d0c27722e
 - open-design -> chart open-design (0.27.3+g79bd43) sha:9d26f4f7e06b
@@ -166,7 +166,7 @@
 - rustdesk -> chart rustdesk (1.1.16+g871968) sha:d58bb9b67fcf
 - rustfs -> chart rustfs (1.0.7+g428ee4) sha:cb3135218987
 - screego -> chart screego (1.12.6+gc1ee0c) sha:7cc17f0315a9
-- searxng -> chart searxng (2026.12.1+g965e25) sha:75eab34f94ba
+- searxng -> chart searxng (2026.12.3+ge80905) sha:51ecd7037402
 - sentinel-dashboard -> chart sentinel-dashboard (1.8.10+g18a06f) sha:720814de21ea
 - sftpgo -> chart sftpgo (2.7.6+alpine) sha:cfbc40beb079
 - sglang -> chart sglang (0.5.23+g31ea2c) sha:62b0d6f2e36f
@@ -174,9 +174,9 @@
 - silo -> chart silo (2026.0.0+10-15) sha:41abd6c4c884
 - siyuan -> chart siyuan (3.8.12+g36ff11) sha:f565239e89a2
 - snipe-it -> chart snipe-it (8.8.5+g633b7f) sha:1b68bb6c7d25
-- sonarqube -> chart sonarqube (26.11.0+community) sha:7b21b3f1c7ed
+- sonarqube -> chart sonarqube (26.12.0+community) sha:1b2e114c25e0
 - sqlbot -> chart sqlbot (1.10.4+g79f91b) sha:6308be193c93
-- stalwart-mail -> chart stalwart-mail (1.2.2+alpine) sha:cd9be3287bff
+- stalwart-mail -> chart stalwart-mail (1.2.3+alpine) sha:dad2d841c843
 - stirling-pdf -> chart stirling-pdf (3.5.0+g29917f) sha:4c155badd264
 - sub2api -> chart sub2api (0.2.27+g9aa9bb) sha:85df432830a0
 - sun-panel -> chart sun-panel (2.0.2+g3cade5) sha:7916d33c31aa
@@ -188,7 +188,7 @@
 - tomcat -> chart tomcat (10.1.43+gea077f) sha:0ce6190ee15e
 - trendradar -> chart trendradar (6.12.0+gf5c790) sha:8cf18808ae07
 - trilium -> chart trilium (0.108.0+ge95c1c) sha:82d67efd6e35
-- twenty -> chart twenty (2.66.2+g86d49e) sha:58217230e953
+- twenty -> chart twenty (2.66.3+g0c61de) sha:6ded7a3260a5
 - twikoo -> chart twikoo (2.0.19+gde474b) sha:8420508f972b
 - typecho -> chart typecho (1.3.0+php8.2-apache) sha:5dcbf26cb6d6
 - umami -> chart umami (3.5.1+gb1bb60) sha:0bc6171c849a
