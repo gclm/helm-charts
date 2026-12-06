@@ -36,7 +36,7 @@ services:
     image:
       registry: ''
       repository: snipe/snipe-it
-      tag: v8.8.5
+      tag: v8.8.6
     port: 80
     volumeMounts:
     - mountPath: /var/lib/snipeit

@@ -1,6 +1,6 @@
 # Conversion report
 
-- upstream: 1Panel-dev/appstore @ `994b64d1b72ff85cb3f26c35bde9a0fd61fde675`
+- upstream: 1Panel-dev/appstore @ `0e413db5823d98bdd7368e7752a865645fa5e97f`
 - success: **209** · skipped: **76** · failed: **0**
 
 ## Success
@@ -10,7 +10,7 @@
 - adminer -> chart adminer (6.3.1+standalone) sha:e4b254b6caaf
 - affine -> chart affine (0.27.4+ge9b32d) sha:9f261fc33ac8
 - ai-gateway -> chart ai-gateway (1.8.1+postgres) sha:c325f9188cfe
-- ai-portal -> chart ai-portal (2.1.0+g093646) sha:896b03de4bd6
+- ai-portal -> chart ai-portal (2.1.1+g2f1c57) sha:12e69980c932
 - alist -> chart alist (3.66.0+g548b56) sha:f0b0bae5d88e
 - answer -> chart answer (2.0.3+g9922f3) sha:6f314a38d204
 - archivebox -> chart archivebox (0.9.77+g0ff097) sha:a8dbfd84a13a
@@ -25,13 +25,13 @@
 - browserless -> chart browserless (2.65.0+gabe78a) sha:f4f8b0c6fd23
 - bytebase -> chart bytebase (3.25.1+gbb1304) sha:d65d743a3684
 - calibre-web -> chart calibre-web (0.6.27+g5d9b5f) sha:788722b4a9ac
-- casdoor -> chart casdoor (4.33.0+g226773) sha:5a888fcd5634
+- casdoor -> chart casdoor (4.34.0+g31b8f6) sha:097babcb3c07
 - certd -> chart certd (1.47.2+g1229aa) sha:4190f6beaa21
 - certimate -> chart certimate (0.4.38+g1f4319) sha:3a82e30aea39
 - changedetectionio -> chart changedetectionio (0.71.1+gbbcb3e) sha:7763a71ed228
 - chatgpt-next-web -> chart chatgpt-next-web (2.16.1+gd83ecc) sha:4eb331717dbb
 - clawswarm -> chart clawswarm (1.0.5+gc3357e) sha:1ee5f98c027a
-- cliproxyapi -> chart cliproxyapi (8.1.14+ga66de3) sha:246ff0ab870c
+- cliproxyapi -> chart cliproxyapi (8.1.15+g063176) sha:7d895c8da57a
 - cloudbeaver -> chart cloudbeaver (26.3.0+g051006) sha:d9a76497f0c4
 - cloudflared -> chart cloudflared (2026.12.0+gc0bc7e) sha:59bf90ad51cc
 - cloudreve -> chart cloudreve (4.19.1+g0df9ac) sha:a1e50bad8e73
@@ -68,14 +68,14 @@
 - focalboard -> chart focalboard (7.11.4+gcfa875) sha:fcf40c8342ef
 - freshrss -> chart freshrss (1.31.0+g286bb1) sha:b841007f295c
 - gatus -> chart gatus (5.38.0+ga2dd35) sha:910ea1246441
-- ghost -> chart ghost (6.81.0+gee750d) sha:ca2347cd6462
+- ghost -> chart ghost (6.81.2+g12f244) sha:b86c07d2f9f8
 - gitea -> chart gitea (28.4.3+g4e8d70) sha:65c4485c2100
 - glance -> chart glance (0.8.8+g501bcb) sha:59a4db58d191
 - go -> chart go (1.27.0+g1224b4) sha:3a89d62da3a2
-- gotify -> chart gotify (3.1.1+g356a69) sha:40a1540c98e8
+- gotify -> chart gotify (3.2.0+g1b4e71) sha:08df127b7807
 - grafana -> chart grafana (13.3.2+gabf3c2) sha:eeb6c11b0569
 - gsmanager -> chart gsmanager (3.14.3+g0554a9) sha:2991b76c79f4
-- halo -> chart halo (2.27.3+g496c75) sha:fa60a57e2971
+- halo -> chart halo (2.27.4+g0c44e7) sha:b7ad4f30d2c7
 - heimdall -> chart heimdall (2.8.5+g4a2891) sha:d652667a31f5
 - hermes-agent -> chart hermes-agent (0.23.6+g84d32f) sha:bc471d2c2fbb
 - huginn -> chart huginn (2026.11.30+g82acbb) sha:d2bc36378e44
@@ -95,7 +95,7 @@
 - koishi -> chart koishi (1.16.0+g90bedd) sha:be9be8a85fe2
 - komari -> chart komari (1.6.2+g560802) sha:ce62eb783b73
 - komga -> chart komga (1.30.2+ge898eb) sha:9c9a8e47f2e8
-- langbot -> chart langbot (4.11.9+g1340f7) sha:67cfb119dcdf
+- langbot -> chart langbot (4.12.0+g9692a4) sha:f486d6e1382c
 - langflow -> chart langflow (1.13.5+gc3c4fb) sha:cfd41c63169d
 - laya-server -> chart laya-server (0.1.2+gd1da35) sha:7522ef6ccc2c
 - linkding -> chart linkding (1.47.0+plus) sha:a75a89ca555c
@@ -111,7 +111,7 @@
 - mattermost -> chart mattermost (12.1.1+g804710) sha:e42e3b7ca9bc
 - maxkb -> chart maxkb (2.10.10+lts) sha:36fb15efc1fb
 - mblog -> chart mblog (1.1.0+g59ea8f) sha:364bf0024d3c
-- mcsmanager-web -> chart mcsmanager-web (10.22.1+gcd3e8e) sha:492204164f31
+- mcsmanager-web -> chart mcsmanager-web (10.22.2+g5b2788) sha:19866355e63c
 - meilisearch -> chart meilisearch (1.59.0+ge50edc) sha:6b75cc11d623
 - memos -> chart memos (26.11.3+g63fb92) sha:d2868448ad93
 - metabase -> chart metabase (0.65.8+g06b02c) sha:a6ffb4cd9e1c
@@ -166,14 +166,14 @@
 - rustdesk -> chart rustdesk (1.1.16+g871968) sha:d58bb9b67fcf
 - rustfs -> chart rustfs (1.0.7+g428ee4) sha:cb3135218987
 - screego -> chart screego (1.12.6+gc1ee0c) sha:7cc17f0315a9
-- searxng -> chart searxng (2026.12.3+ge80905) sha:51ecd7037402
+- searxng -> chart searxng (2026.12.4+gfd8a41) sha:eaf05cce898f
 - sentinel-dashboard -> chart sentinel-dashboard (1.8.10+g18a06f) sha:720814de21ea
 - sftpgo -> chart sftpgo (2.7.6+alpine) sha:cfbc40beb079
 - sglang -> chart sglang (0.5.23+g31ea2c) sha:62b0d6f2e36f
 - showdoc -> chart showdoc (3.9.8+ga56994) sha:943e713dccec
 - silo -> chart silo (2026.0.0+10-15) sha:41abd6c4c884
 - siyuan -> chart siyuan (3.8.12+g36ff11) sha:f565239e89a2
-- snipe-it -> chart snipe-it (8.8.5+g633b7f) sha:1b68bb6c7d25
+- snipe-it -> chart snipe-it (8.8.6+g78a734) sha:8f7abb4f5d40
 - sonarqube -> chart sonarqube (26.12.0+community) sha:1b2e114c25e0
 - sqlbot -> chart sqlbot (1.10.4+g79f91b) sha:6308be193c93
 - stalwart-mail -> chart stalwart-mail (1.2.3+alpine) sha:dad2d841c843
@@ -182,13 +182,13 @@
 - sun-panel -> chart sun-panel (2.0.2+g3cade5) sha:7916d33c31aa
 - synapse -> chart synapse (1.166.0+g4d500c) sha:800e99cf0e9b
 - tailchat -> chart tailchat (1.11.23+g8d10d0) sha:b29d6cbdfa61
-- teable -> chart teable (0.0.0-d20261203.gffa66+gfd7789) sha:c67386390833
+- teable -> chart teable (0.0.0-d20261206.gd3187+gb9b1a9) sha:1f4a53495a2d
 - teamspeak -> chart teamspeak (3.13.9+ga5c570) sha:da7ee0044b6c
 - tinyrdm -> chart tinyrdm (1.2.7+g020cb1) sha:ae67c25bf151
 - tomcat -> chart tomcat (10.1.43+gea077f) sha:0ce6190ee15e
 - trendradar -> chart trendradar (6.12.0+gf5c790) sha:8cf18808ae07
 - trilium -> chart trilium (0.108.0+ge95c1c) sha:82d67efd6e35
-- twenty -> chart twenty (2.66.3+g0c61de) sha:6ded7a3260a5
+- twenty -> chart twenty (2.67.0+g9c1501) sha:964bc5ad5802
 - twikoo -> chart twikoo (2.0.19+gde474b) sha:8420508f972b
 - typecho -> chart typecho (1.3.0+php8.2-apache) sha:5dcbf26cb6d6
 - umami -> chart umami (3.5.1+gb1bb60) sha:0bc6171c849a
@@ -198,10 +198,10 @@
 - vector -> chart vector (0.63.0+debian) sha:c4698a1f1550
 - verdaccio -> chart verdaccio (7.1.3+gca10ec) sha:1f538acfff24
 - waline -> chart waline (1.43.9+ge24de9) sha:bfd6e3850d89
-- wallos -> chart wallos (5.13.0+gebb85c) sha:5c2a587fe920
+- wallos -> chart wallos (5.13.1+gcf8221) sha:abb5400ca4e9
 - web-check -> chart web-check (2.4.7+gfc09e0) sha:fb5e52971c57
 - wechatmarkdowneditor -> chart wechatmarkdowneditor (2.1.0+g8a6b00) sha:852bf36200c1
-- wikijs -> chart wikijs (3.8.0+gfe5e96) sha:093bb217c8aa
+- wikijs -> chart wikijs (3.8.1+g658749) sha:803ab11fc5a0
 - wordpress -> chart wordpress (7.1.5+g869f50) sha:db1fa1808fa2
 - xiaomusic -> chart xiaomusic (0.6.1+g8ed513) sha:565184f71972
 - xinference -> chart xinference (4.3.0+g40d569) sha:7c8a48243617
