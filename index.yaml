@@ -4,12 +4,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.0.1
-    created: "2026-12-06T01:33:22.659660847Z"
+    created: "2026-12-07T01:47:39.042043579Z"
     description: AdGuardHome (converted from 1Panel appstore)
-    digest: 7be9bf3390e5e00f957bce1b5b8e57a2fd7c4e1e53f622d5a00706df65de031b
+    digest: d7fb3a2ef333df477a1d6a207f569b933685a08a2b112d6089e8e6b0d18f613f
     name: adguardhome
     type: application
     urls:
@@ -19,12 +19,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 6.3.1+standalone
-    created: "2026-12-06T01:33:22.660199035Z"
+    created: "2026-12-07T01:47:39.042424079Z"
     description: Adminer (converted from 1Panel appstore)
-    digest: 6f7aed828aaf2584c7c03f3e3ece9e57e81b27118b8b675bc8912a15a56859a9
+    digest: 541005ea39b71ec615133bbe4f2b2149a459a215ebdb2ff25ece6eac05cbd723
     name: adminer
     type: application
     urls:
@@ -34,12 +34,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.27.4
-    created: "2026-12-06T01:33:22.660721149Z"
+    created: "2026-12-07T01:47:39.042901053Z"
     description: AFFiNE (converted from 1Panel appstore)
-    digest: 35276d01139da94466772bd2a829850055ae20c46a5a03b96645017a64b93aa3
+    digest: b80f021eab08a194bcda33a413807a0faa2133f2f6ab33b2013d7ea6951311ab
     name: affine
     type: application
     urls:
@@ -49,12 +49,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.8.1+postgres
-    created: "2026-12-06T01:33:22.661137096Z"
+    created: "2026-12-07T01:47:39.043318479Z"
     description: 1Panel AI 网关 (converted from 1Panel appstore)
-    digest: d10c287d0a01699bf40c56671ae5323c55994612522cbac212b2e303985769ef
+    digest: 84d95dae77cb1917d0039b43c295669fc9207cbd4bfc84deb508b808902a0fc1
     name: ai-gateway
     type: application
     urls:
@@ -64,12 +64,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.1.1
-    created: "2026-12-06T01:33:22.661511749Z"
+    created: "2026-12-07T01:47:39.043721875Z"
     description: 1Panel AI 门户 (converted from 1Panel appstore)
-    digest: 71a2c6f51e036f5cf2030308938c08070e67753bd89e74fbb7a5ca2ea76488aa
+    digest: f272d520a194269a402e9e33e7b9564b55949dc873e675224636c2d32809171e
     name: ai-portal
     type: application
     urls:
@@ -79,12 +79,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 3.66.0
-    created: "2026-12-06T01:33:22.661911338Z"
+    created: "2026-12-07T01:47:39.04411783Z"
     description: AList (converted from 1Panel appstore)
-    digest: 2afd0331b187342738ea89eb4c9d1e5b8991d9656eb5e12a8254596ff6c9c1eb
+    digest: 63cbd9bd7721ce2fa7cf39bb4cdf7683db61b0dd1766dee043830a9536146e1e
     name: alist
     type: application
     urls:
@@ -94,12 +94,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.0.3
-    created: "2026-12-06T01:33:22.662246475Z"
+    created: "2026-12-07T01:47:39.044466528Z"
     description: Answer (converted from 1Panel appstore)
-    digest: 090b1e14a4948f65f712cf312527cb14a98914d984049da8e9cd5580c9a2d7a9
+    digest: 3b03a8ceb7a50608926e1ddfd38a24c3172b72d0fba30fd96856039192a9c345
     name: answer
     type: application
     urls:
@@ -109,12 +109,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 9.1.0
-    created: "2026-12-06T01:33:22.662659481Z"
+    created: "2026-12-07T01:47:39.044884696Z"
     description: 2FAuth (converted from 1Panel appstore)
-    digest: d2aca28c9c8eb409b7c94982611d0a379edd2a5862f250fc3d14e6014cd40aac
+    digest: d693685b71d1bd44f67cd81dfac2c9890d8aa54d7e404ba202eaa3a1a0ee185c
     name: app-2fauth
     type: application
     urls:
@@ -124,12 +124,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.9.77
-    created: "2026-12-06T01:33:22.663038786Z"
+    created: "2026-12-07T01:47:39.045955563Z"
     description: ArchiveBox (converted from 1Panel appstore)
-    digest: 62c67a1b51748e5fb2fe4bea42227282b1f2471882e5d559abfef02eb75ffec4
+    digest: 93164af373f78d40b29bf8a0421da2ff4f8e2089324b258a456692628bd97e38
     name: archivebox
     type: application
     urls:
@@ -139,12 +139,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.10.0
-    created: "2026-12-06T01:33:22.66340606Z"
+    created: "2026-12-07T01:47:39.046385258Z"
     description: Artalk (converted from 1Panel appstore)
-    digest: f07954e9c737c58ad2a0b3b1fa054ba0b8081745a9c00d69ee1520d3792feec2
+    digest: 409f7e2cd2f134a70ef9e6ac6d1fb3ed30f4025ae5bd6a570a2d571d6b181a4a
     name: artalk
     type: application
     urls:
@@ -154,12 +154,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 4.30.3
-    created: "2026-12-06T01:33:22.663786881Z"
+    created: "2026-12-07T01:47:39.046749794Z"
     description: AstrBot (converted from 1Panel appstore)
-    digest: b160bcee91bc101a7f382a8e367b6b31bedd1070ee067bfea2d0e06be588dcd4
+    digest: fe7bb65586b1f9141c28347f6446de1bb783b1934705c8e002afe62e92cabaa8
     name: astrbot
     type: application
     urls:
@@ -169,12 +169,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.38.0
-    created: "2026-12-06T01:33:22.664394271Z"
+    created: "2026-12-07T01:47:39.047160519Z"
     description: Audiobookshelf (converted from 1Panel appstore)
-    digest: 083b3529783ee11cad3289b880066f3d652248e0e5d6b68ca25373a997f815b7
+    digest: 68583a9eac9640b384aa1ce93dbda11932f9d56dbf905bca2689252b3607749b
     name: audiobookshelf
     type: application
     urls:
@@ -184,12 +184,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.21.2
-    created: "2026-12-06T01:33:22.665043668Z"
+    created: "2026-12-07T01:47:39.047537996Z"
     description: Beszel (converted from 1Panel appstore)
-    digest: 62a9b8d37ba94160d7f17ba2fe16175559e2468511c638903e71bcab1840affa
+    digest: 510fa731d9bcb8202da88fedf47dc1b05f17fe05fddb9e21b16ac46648542c3e
     name: beszel
     type: application
     urls:
@@ -199,12 +199,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 3.0.0
-    created: "2026-12-06T01:33:22.665471478Z"
+    created: "2026-12-07T01:47:39.047981129Z"
     description: BettaFish (converted from 1Panel appstore)
-    digest: 1da9f63c46df1cfb35f6b447217d08454d88f8f79763227eea13ebb358e4dbd9
+    digest: dfd92dc60ebd06a701b0ffca351a6ad3ac19444cfce71d79670f0dc286df6ab0
     name: bettafish
     type: application
     urls:
@@ -214,12 +214,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.8.4
-    created: "2026-12-06T01:33:22.66583541Z"
+    created: "2026-12-07T01:47:39.048332801Z"
     description: Bililive-go (converted from 1Panel appstore)
-    digest: ab1dce51a58562e022748ef927883e871ca46a027db6c7e3614506cd84653755
+    digest: ed690d24282c07dcbc8f940c55ab4e8013ade215f929de1deca36e00e6f2751a
     name: bililive-go
     type: application
     urls:
@@ -229,12 +229,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.37.5+alpine
-    created: "2026-12-06T01:33:22.666169328Z"
+    created: "2026-12-07T01:47:39.048686593Z"
     description: Bitwarden (converted from 1Panel appstore)
-    digest: 3ef06e37e1fafdd0215c6cab0c19171d28be882868d3ed3fc566511bce651138
+    digest: 3094f81252ac9f74e9469c197013a55d4b0d43e05736610d533761caf688a70f
     name: bitwarden
     type: application
     urls:
@@ -244,12 +244,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.8.9
-    created: "2026-12-06T01:33:22.666559318Z"
+    created: "2026-12-07T01:47:39.049078443Z"
     description: Blinko (converted from 1Panel appstore)
-    digest: ca6b64d66cad7e51f5bcd27c6538fd3247c99891df16039569bc645421cf0419
+    digest: 5c154b5826489301c3c7ad806a452e0280337ef7d8f91848db46ab2bc6b4225f
     name: blinko
     type: application
     urls:
@@ -259,12 +259,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.65.0
-    created: "2026-12-06T01:33:22.666904641Z"
+    created: "2026-12-07T01:47:39.049426463Z"
     description: Browserless (converted from 1Panel appstore)
-    digest: f594b115c9c574cd017dafd8f685800d15235e51ae7faac21c0ce8ff2846fedf
+    digest: 1efb806d82956a1d66f68f062b24bc76c9cc0bda0180fa570b6a68fdb770bfc7
     name: browserless
     type: application
     urls:
@@ -274,12 +274,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 3.25.1
-    created: "2026-12-06T01:33:22.667229917Z"
+    created: "2026-12-07T01:47:39.049771084Z"
     description: Bytebase (converted from 1Panel appstore)
-    digest: cd6dee70044080b0bf4206ddb04b657b59ea7d8a4be2a489b65e8683213c8588
+    digest: 428377fe5fb97eb3c8a83c195bb566f3554fb5287bbcd4afa8a1f86e71455608
     name: bytebase
     type: application
     urls:
@@ -289,12 +289,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.6.27
-    created: "2026-12-06T01:33:22.667601295Z"
+    created: "2026-12-07T01:47:39.050506095Z"
     description: Calibre-Web (converted from 1Panel appstore)
-    digest: 16950f206c08b5d27ad7e07f5c53c47db01bd014f9bc56418273ef79524fae0f
+    digest: d55068e109710a1f4d7c3bb5a5851b5483eb8c916f4cb9fb705ae0c06a83cfd2
     name: calibre-web
     type: application
     urls:
@@ -304,12 +304,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 4.34.0
-    created: "2026-12-06T01:33:22.667926262Z"
+    created: "2026-12-07T01:47:39.051225142Z"
     description: Casdoor (converted from 1Panel appstore)
-    digest: 70d4f121be7d908ddf42a9d8176c0df812e7fd360bf12679c8f2aebdc4299b31
+    digest: beb2eaea3e5e956490498b9153d7badade562dd0ad35390a52648d81868211a7
     name: casdoor
     type: application
     urls:
@@ -319,12 +319,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.47.2
-    created: "2026-12-06T01:33:22.668251066Z"
+    created: "2026-12-07T01:47:39.051624607Z"
     description: Certd (converted from 1Panel appstore)
-    digest: 17496999d0b137bf424b831609e3ac9c369c564b4e864558f216f0f6ebc74fd4
+    digest: 0a3cd441439e952ee2864dc5ba96bded0e8b3fe8b5e784a641251a11157694cc
     name: certd
     type: application
     urls:
@@ -334,12 +334,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.4.38
-    created: "2026-12-06T01:33:22.668630033Z"
+    created: "2026-12-07T01:47:39.052083034Z"
     description: Certimate (converted from 1Panel appstore)
-    digest: 8ac82f484239859d8f4c87ea83cdc9880f5cff86e192805398685712d97e0d71
+    digest: beab92b3440d0dc61e12ce4ffe6b493eef8de611157cc05048f093582c53956e
     name: certimate
     type: application
     urls:
@@ -349,12 +349,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.71.1
-    created: "2026-12-06T01:33:22.668977422Z"
+    created: "2026-12-07T01:47:39.052439585Z"
     description: Changedetection.io (converted from 1Panel appstore)
-    digest: 9796544df0b595c4411651137009fb420ae212b5bc818aba27458ba38715bb19
+    digest: 8136a3169677ae58660829c8cbce689a4a3bfc795ac494c902b31e35a0b51fa3
     name: changedetectionio
     type: application
     urls:
@@ -364,12 +364,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.16.1
-    created: "2026-12-06T01:33:22.669817193Z"
+    created: "2026-12-07T01:47:39.052802977Z"
     description: ChatGPT-Next-Web (converted from 1Panel appstore)
-    digest: 45cf604865667991343ba5982f2b2bcad0091d66a0abc7bc217fc216a3fc1c0c
+    digest: 78b9b8d765837415c2a803643c3a697f7d60f81cfd8425612b22b27d4a981024
     name: chatgpt-next-web
     type: application
     urls:
@@ -379,12 +379,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.0.5
-    created: "2026-12-06T01:33:22.670392701Z"
+    created: "2026-12-07T01:47:39.053174438Z"
     description: ClawSwarm (converted from 1Panel appstore)
-    digest: e3182963b936981378bf94ef73e12a4d7e1994f5398cd4bf027b712def03d6df
+    digest: f663a2a1a24662d0761af7eb70ade74a4456ebfa7de61a44a5b053cf861947e7
     name: clawswarm
     type: application
     urls:
@@ -394,12 +394,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 8.1.15
-    created: "2026-12-06T01:33:22.670960423Z"
+    created: "2026-12-07T01:47:39.053545474Z"
     description: CLIProxyAPI (converted from 1Panel appstore)
-    digest: fd0999de95ad1ca899200c4c0b57e29b6660d2b3214b932777bf513cf4f3faf5
+    digest: 6031c0db85f62541406dcf539371cd9245db874ebc6d209f6be9014736f621b2
     name: cliproxyapi
     type: application
     urls:
@@ -409,12 +409,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 26.3.0
-    created: "2026-12-06T01:33:22.671333224Z"
+    created: "2026-12-07T01:47:39.053891967Z"
     description: CloudBeaver (converted from 1Panel appstore)
-    digest: 72e0db5f943f2c58c604fb061ec67378a9fd45cde2a291a890f747512b706e42
+    digest: 1b6f4775b8d5fa9c78c8d40e45c1e9b280033aa5dc3c981cf1996040e9896260
     name: cloudbeaver
     type: application
     urls:
@@ -424,12 +424,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2026.12.0
-    created: "2026-12-06T01:33:22.671697131Z"
+    created: "2026-12-07T01:47:39.05424495Z"
     description: cloudflared (converted from 1Panel appstore)
-    digest: 97d5556b5b933d7d5d1fd89e53347901e89d12c42552752d6f982d174bb6c25a
+    digest: 559c3ac4229a154074ce64564c4012756da903a42739ea05d51431d033b8bc3b
     name: cloudflared
     type: application
     urls:
@@ -439,12 +439,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 4.19.1
-    created: "2026-12-06T01:33:22.672058169Z"
+    created: "2026-12-07T01:47:39.054618098Z"
     description: Cloudreve (converted from 1Panel appstore)
-    digest: ab8cfe76a2abd70133a2b5fa452399e8aa2b0fb9260f779d98f8f8f91b617fa3
+    digest: e7c2033004161aa935260a8c4ce00424f5d8f42bcb1458e3bd4720cd2461472d
     name: cloudreve
     type: application
     urls:
@@ -454,12 +454,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 4.146.0
-    created: "2026-12-06T01:33:22.672411684Z"
+    created: "2026-12-07T01:47:39.055008161Z"
     description: code-server (converted from 1Panel appstore)
-    digest: fda965946e6ae94b053161bdfc0fb9dc10436de3ddabf9294b84cb116d8f56cb
+    digest: 25fe6ca866f675c80ba450cb6b185cd1da16fae8ed8a25e145f4948ebeb2abee
     name: code-server
     type: application
     urls:
@@ -469,12 +469,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.33.1
-    created: "2026-12-06T01:33:22.672768164Z"
+    created: "2026-12-07T01:47:39.055716637Z"
     description: ComfyUI (converted from 1Panel appstore)
-    digest: f71d1251cf5bb1cd460753292ae122e98022989d728f84e8154a5507b749c154
+    digest: abc37bdc7d1155773d82614afbff2973423d03f89c3b7c7947fad7fa66fd1b7f
     name: comfyui
     type: application
     urls:
@@ -484,12 +484,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.1.1
-    created: "2026-12-06T01:33:22.673124573Z"
+    created: "2026-12-07T01:47:39.056367921Z"
     description: Consul (converted from 1Panel appstore)
-    digest: 7e1284f3cfbb0567157e88275e62ad4441830e7f0bf9c50bcdf56b48a73f5512
+    digest: 5ac686c0e833508a942512a27ebd06b048a139a2accfd3cdef9a2dd724bbc8ca
     name: consul
     type: application
     urls:
@@ -499,12 +499,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.20.0
-    created: "2026-12-06T01:33:22.673458509Z"
+    created: "2026-12-07T01:47:39.056738099Z"
     description: ConvertX (converted from 1Panel appstore)
-    digest: bbf28d682af4819228d22e35ed46c3a51d69e1f763da4e5b2ef72b8ae7880214
+    digest: 10a13ef5e27fd84db94cb82ab3f7207dbf1e82d049c5cd37b36604d22d1d541b
     name: convertx
     type: application
     urls:
@@ -514,12 +514,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.3.0
-    created: "2026-12-06T01:33:22.673848933Z"
+    created: "2026-12-07T01:47:39.057141338Z"
     description: QwenPaw (converted from 1Panel appstore)
-    digest: 4b7f04d693cdeaac0f286ca06776f32b251beff91d3fdbfcf307df9d6262c5f0
+    digest: a07874233bf3b6359425938bcb276c791a9695489b19c5e5ec10b1f547fd09b3
     name: copaw
     type: application
     urls:
@@ -529,12 +529,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.10.0+lts
-    created: "2026-12-06T01:33:22.674177877Z"
+    created: "2026-12-07T01:47:39.057488051Z"
     description: Cordys CRM (converted from 1Panel appstore)
-    digest: b94925eddacfb73d1911ca641ebe434402af898a757c28cd4402cef1e095fda8
+    digest: dce9275a0237fa0523c492915c8b7fc4cb33dfbc9a94d42c09a0604b863f9aa7
     name: cordys-crm
     type: application
     urls:
@@ -544,12 +544,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.9.6
-    created: "2026-12-06T01:33:22.674522126Z"
+    created: "2026-12-07T01:47:39.057851594Z"
     description: Crawl4AI (converted from 1Panel appstore)
-    digest: 10fd58ac4334d5f79a3bf5a7f2c1e0768557a05e7d6624ec072bdb980bd002b2
+    digest: 9aa51517d0f0483f4822d59ba377fad8da9fc5763f1ab101e3e360c84d6c1831
     name: crawl4ai
     type: application
     urls:
@@ -559,12 +559,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 11.6.0
-    created: "2026-12-06T01:33:22.67486121Z"
+    created: "2026-12-07T01:47:39.058200249Z"
     description: CyberChef (converted from 1Panel appstore)
-    digest: a4abecf7198ddc636af1b949039463216027672258cccfbeec8c8165cf4187c5
+    digest: a27ac7b2eb03b7984e6899d5857be3e7a29daf67f4fa9a52a2afb2f5ecd18794
     name: cyberchef
     type: application
     urls:
@@ -574,12 +574,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 4.10.4
-    created: "2026-12-06T01:33:22.675591552Z"
+    created: "2026-12-07T01:47:39.058569245Z"
     description: Dashy (converted from 1Panel appstore)
-    digest: 259fa9010169421dbcda5b757b1a03b52b49d8fe5e1bf6fb87d248a9ab7bd52f
+    digest: 10fa175b87e3509edf27b69f49d32ee877979189c6b8c7cb6571493166c18baf
     name: dashy
     type: application
     urls:
@@ -589,12 +589,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 3.3.1
-    created: "2026-12-06T01:33:22.676584284Z"
+    created: "2026-12-07T01:47:39.059067632Z"
     description: DataEase (converted from 1Panel appstore)
-    digest: 5ac4b033c05f35f5f36d073f24ebd9482f4538ebc8a8078531be48de8fbf4299
+    digest: 829a6e36655d05eb32ba04ae0923eb8b7ce895a11a6a354a4a2fc99af23d005f
     name: dataease
     type: application
     urls:
@@ -604,12 +604,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.1.0
-    created: "2026-12-06T01:33:22.677185603Z"
+    created: "2026-12-07T01:47:39.059467072Z"
     description: DBHub (converted from 1Panel appstore)
-    digest: 67bdac60f02d7b228b79a7fde9307371d1bca6baa82cd70764ac77dadb3655ae
+    digest: 760216d994907acdf1ca26e6a8052e4f6b6f662540b9e77c0ae91ee4302494e5
     name: dbhub
     type: application
     urls:
@@ -619,12 +619,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.6.77
-    created: "2026-12-06T01:33:22.677758919Z"
+    created: "2026-12-07T01:47:39.059818355Z"
     description: DBX (converted from 1Panel appstore)
-    digest: ef88ee486231b6f7aede332314d2f38648df6687d1316713235ba5d163590cc5
+    digest: c162aa729f162f82f12c5ec912043c4be4f54675f7fb70ab5fca0d70038249cd
     name: dbx
     type: application
     urls:
@@ -634,12 +634,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.2.2+rc.5
-    created: "2026-12-06T01:33:22.678363746Z"
+    created: "2026-12-07T01:47:39.060392862Z"
     description: DeepSeek Harness (converted from 1Panel appstore)
-    digest: 0addfef63314e0a5ebea9a6bffe5716f3b5ce63e9cb881929953c09f6c4e97c8
+    digest: f41686bdda971df5ff92fbe322ec8f71c787d835218fe53e55fde5bf9aaa103f
     name: deepseek-harness
     type: application
     urls:
@@ -649,12 +649,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 3.5.0
-    created: "2026-12-06T01:33:22.679140086Z"
+    created: "2026-12-07T01:47:39.061379303Z"
     description: Discourse (converted from 1Panel appstore)
-    digest: ade8bca455e706bdf8e93aaa5c39a2df84be986623f0cef3c3c990be12225b2d
+    digest: de9237049d9b5a6b5050ac03b35cc32c569758b9772c042cc66a010d2bd77b9a
     name: discourse
     type: application
     urls:
@@ -664,12 +664,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 3.4.0
-    created: "2026-12-06T01:33:22.67968863Z"
+    created: "2026-12-07T01:47:39.061788248Z"
     description: Discuz! (converted from 1Panel appstore)
-    digest: e71004e8feed423a5b9c808720ae35820ee3db901a7118e58fb4dc472243f0a7
+    digest: be0ea5436513d9bb244edf487356586894b133c028f36afab565d710a095abdd
     name: discuz
     type: application
     urls:
@@ -679,12 +679,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 3.1.3
-    created: "2026-12-06T01:33:22.680192134Z"
+    created: "2026-12-07T01:47:39.062218663Z"
     description: Docker Registry (converted from 1Panel appstore)
-    digest: cf0e4026dd067adb1ae3345452098bb53ca9e6ed729ca40b0585f938f90fc732
+    digest: 089fb24c6d36b1c7cda3ef40c9d39964f192bd80abde723d42cbf6b93a6d65f4
     name: docker-registry
     type: application
     urls:
@@ -694,12 +694,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.98.1
-    created: "2026-12-06T01:33:22.680735334Z"
+    created: "2026-12-07T01:47:39.062569519Z"
     description: Docmost (converted from 1Panel appstore)
-    digest: e2744d7d7c98a19b75b00941f07c039c3b836eab5e0add7b72745b3691e1e346
+    digest: 010c4ca2da33dd4034e201070789a0857450de39042e98fa2f32ff95a697c3eb
     name: docmost
     type: application
     urls:
@@ -709,12 +709,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.6.80
-    created: "2026-12-06T01:33:22.68125695Z"
+    created: "2026-12-07T01:47:39.062937105Z"
     description: Domain Admin (converted from 1Panel appstore)
-    digest: 85e040b85d4a1f4b2f99348c654796fcfc2ee8f4d71d8f87396814045021dcaf
+    digest: b19c12d17ff8be270687bd89c3b4bc795b4a3f67ca7049872b40f14b97f43cd5
     name: domain-admin
     type: application
     urls:
@@ -724,12 +724,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 3.9.6
-    created: "2026-12-06T01:33:22.681800005Z"
+    created: "2026-12-07T01:47:39.063289484Z"
     description: 中文 DOS 游戏 (converted from 1Panel appstore)
-    digest: b0c2f368e8ff2fe85fe9c945141155551b38bafaf928299656fa26f551eff3f5
+    digest: 334e8dd06b643478568f030ba99b7b9522ea359c878d540674670be7ec9d404a
     name: dosgame
     type: application
     urls:
@@ -739,12 +739,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 11.0.0
-    created: "2026-12-06T01:33:22.682318867Z"
+    created: "2026-12-07T01:47:39.063645852Z"
     description: .NET (converted from 1Panel appstore)
-    digest: 497e22e36826034bf98ecb8377b7f5282c2e6ae193c65f452305873533d072e6
+    digest: f79b7ebc9a04634fff8a1dc9a8741f56663fa08d0bc7cd6b93b0e04876f12c6c
     name: dotnet
     type: application
     urls:
@@ -754,12 +754,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 32.8.0
-    created: "2026-12-06T01:33:22.683660315Z"
+    created: "2026-12-07T01:47:39.063999373Z"
     description: Draw.io (converted from 1Panel appstore)
-    digest: 99e184abf4885a36845f7424170c97169f9cc8efe83c398c4167507ae6c6236e
+    digest: 8f9da226a72799cf7bd7448eff0cc8fd9b2031eb4e05639053ad15bbd4d54171
     name: drawio
     type: application
     urls:
@@ -769,12 +769,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.0.0-d20261118.g61167
-    created: "2026-12-06T01:33:22.68404667Z"
+    created: "2026-12-07T01:47:39.064383336Z"
     description: DVWA (converted from 1Panel appstore)
-    digest: 7745fef4e0c5711ea4953281c10bc10087b5b4f8715a3818e1e597df8bda815f
+    digest: a3a6dce24e26d9dedf88520bad24bf863385f641aea3835068c3da406e83d2f1
     name: dvwa
     type: application
     urls:
@@ -784,12 +784,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.8.7
-    created: "2026-12-06T01:33:22.684401393Z"
+    created: "2026-12-07T01:47:39.064747832Z"
     description: EasyImage2.0 (converted from 1Panel appstore)
-    digest: b2cedb5e88fa6578ff393a2d251b1e296b364d147753be6cf053518817f3eebc
+    digest: 97e6caf44211eeb07b627df5ffe1cb41b86e75ae449556911fa608402d4fdc5c
     name: easyimage2
     type: application
     urls:
@@ -799,12 +799,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 6.3.3
-    created: "2026-12-06T01:33:22.684883092Z"
+    created: "2026-12-07T01:47:39.065157593Z"
     description: EMQX (converted from 1Panel appstore)
-    digest: 2968627f3b588eae3995a476d3734f2344fca7fd9a67df40f9ac3be0433fb5ea
+    digest: c4009ab13b3d5e1686fb517d4b6f2a9734c0460209d53b3164708782cc4fbdbc
     name: emqx
     type: application
     urls:
@@ -814,12 +814,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.0.0-d20261015.gf7ee1
-    created: "2026-12-06T01:33:22.685293792Z"
+    created: "2026-12-07T01:47:39.065787036Z"
     description: excalidraw (converted from 1Panel appstore)
-    digest: faa2176d51e8b598e4e70db2ecfa6ef1055476c50e2eddb46c2d10cd7d804a54
+    digest: 91fbc0c97019322986218dd13809c88769dfc67513982fd9d8ca909044112b61
     name: excalidraw
     type: application
     urls:
@@ -829,12 +829,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.2.0
-    created: "2026-12-06T01:33:22.685690696Z"
+    created: "2026-12-07T01:47:39.066461111Z"
     description: ezBookkeeping (converted from 1Panel appstore)
-    digest: ffc12311eda4c4a97f4596ef0649d720c672ff6c61d099ee27299b8e04b8acc5
+    digest: aeaf37372d1e23570846ffe999fa46c8cc98ba14cce01a61f188feac40163016
     name: ezbookkeeping
     type: application
     urls:
@@ -844,12 +844,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.63.23
-    created: "2026-12-06T01:33:22.68601486Z"
+    created: "2026-12-07T01:47:39.066823625Z"
     description: File Browser (converted from 1Panel appstore)
-    digest: 4ae234dfe7fd43e077a8a6d8c929cface8add4e03bc4b480ec12a5dc24c7ded7
+    digest: dd2aa19bcb215fe67e6a95747c784b5365dda42c768555dcc18a991009d7e3f8
     name: filebrowser
     type: application
     urls:
@@ -859,12 +859,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.9.0
-    created: "2026-12-06T01:33:22.686449315Z"
+    created: "2026-12-07T01:47:39.067207592Z"
     description: FileCodeBox (converted from 1Panel appstore)
-    digest: 493504d7afdd85478f1fdfc3265db6b79260bc556bd51c03c36bc18da98d75ee
+    digest: f587b6bfb8b982488e309342a86063e2daec9f4351353ba723d9b4d032f5c3a5
     name: filecodebox
     type: application
     urls:
@@ -874,12 +874,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 6.4.2
-    created: "2026-12-06T01:33:22.686833783Z"
+    created: "2026-12-07T01:47:39.067617851Z"
     description: Firefly III (converted from 1Panel appstore)
-    digest: 36685e2ed7a62230a990aeb1b3d22eff4694e0db923aace25f021f70492e171b
+    digest: a7f547978eff69836d4d1005b29d8737a9f05605c9ecf920ba1378883def95ce
     name: firefly-iii
     type: application
     urls:
@@ -889,12 +889,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.0.2
-    created: "2026-12-06T01:33:22.687222844Z"
+    created: "2026-12-07T01:47:39.068059022Z"
     description: Flarum (converted from 1Panel appstore)
-    digest: 2ae5668f0dbde6cfb9a0c788d6555c38239c0e87ef22ea1fcdfda50fcd7ed9db
+    digest: f6f3ff823afdd984bdfbddb636ae3d1de76bb5a26033b791997ef18a26372b5b
     name: flarum
     type: application
     urls:
@@ -904,12 +904,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 7.11.4
-    created: "2026-12-06T01:33:22.687577667Z"
+    created: "2026-12-07T01:47:39.068415672Z"
     description: Focalboard (converted from 1Panel appstore)
-    digest: d92ea5830d1a44cad69cf4ff387525a609795ca154c632863787ee8a6269e986
+    digest: d3e5cc65061d457b16c26a7febc6a500e598f51b986499bae89fc42c8d79dd56
     name: focalboard
     type: application
     urls:
@@ -919,12 +919,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.31.0
-    created: "2026-12-06T01:33:22.688259864Z"
+    created: "2026-12-07T01:47:39.068776828Z"
     description: FreshRSS (converted from 1Panel appstore)
-    digest: 623a6097fea4ef9873e7d5ae62eac9b01166462e142c03640a5962dc72e36ac0
+    digest: 7e995da56bb7f7242d3ed072f0244c20cdbbcd7c19d9de8769f43b334b076eef
     name: freshrss
     type: application
     urls:
@@ -934,12 +934,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 5.38.0
-    created: "2026-12-06T01:33:22.688897577Z"
+    created: "2026-12-07T01:47:39.06913709Z"
     description: Gatus (converted from 1Panel appstore)
-    digest: 1c85d10ac3be52ecff2d06c1db040cae4404a5b0b2469036a06bcb2cc9b6b616
+    digest: 809844de3b01f6b3023e3744b4052fb513866c6008dccc794e47353f4b1b2a30
     name: gatus
     type: application
     urls:
@@ -949,12 +949,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 6.81.2
-    created: "2026-12-06T01:33:22.689355103Z"
+    created: "2026-12-07T01:47:39.069508135Z"
     description: Ghost (converted from 1Panel appstore)
-    digest: 88778451ad936424df23100d22929124e1dabeb41a17c9ea5b3f4851451bf502
+    digest: 6ac05f0b0fdccce178230759d4a3ba7eafc657ec9727d6c2bfe568705990db4d
     name: ghost
     type: application
     urls:
@@ -964,12 +964,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 28.4.3
-    created: "2026-12-06T01:33:22.689894312Z"
+    created: "2026-12-07T01:47:39.069884358Z"
     description: Gitea (converted from 1Panel appstore)
-    digest: c9f7b5b2197436bfd69c91c16695177760dca88726351c53857ba6731f3c2890
+    digest: b1786982be3bb2128f6d6820f1cec6f4e88d94262996e3e3e81126d2d73000bd
     name: gitea
     type: application
     urls:
@@ -979,12 +979,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.8.8
-    created: "2026-12-06T01:33:22.690238197Z"
+    created: "2026-12-07T01:47:39.070245632Z"
     description: Glance (converted from 1Panel appstore)
-    digest: a22b776655c53e4c71cc4c8cd409ea53c791840f5ce3bc7fed1333b48f4365b2
+    digest: 064c0fd2744417106ad949fece134e43d40f6f6686ba496036f55a37d38937e6
     name: glance
     type: application
     urls:
@@ -994,12 +994,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.27.0
-    created: "2026-12-06T01:33:22.690599984Z"
+    created: "2026-12-07T01:47:39.070716782Z"
     description: Go (converted from 1Panel appstore)
-    digest: cee54d9fad41d13543040895e883d23ae0c07e1dfa30df9924c925c9160d1dc8
+    digest: 7d727bae30e2de2c1225298aa8254a6c116d6a6bdf6ecc79768891482bebdfa1
     name: go
     type: application
     urls:
@@ -1009,12 +1009,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 3.2.0
-    created: "2026-12-06T01:33:22.691103301Z"
+    created: "2026-12-07T01:47:39.071785753Z"
     description: Gotify (converted from 1Panel appstore)
-    digest: 7c0d728b66bd346d70108c81e2cc6815856fa8abf58a9414339e3a9f3e843841
+    digest: bb1982533b31789a6b90e1f42edf92cc8315fbbb4c75a32ffadf6663cf269dd2
     name: gotify
     type: application
     urls:
@@ -1024,12 +1024,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 13.3.2
-    created: "2026-12-06T01:33:22.691431066Z"
+    created: "2026-12-07T01:47:39.072189428Z"
     description: Grafana (converted from 1Panel appstore)
-    digest: ade85ad724380db6ee8da3f3267048600e1ec5c0fa8d6ba5a1b389fbff2aa2d9
+    digest: 20174c6c4a4b4b4ac24bdbb86523f6127bef5c7ab380328fef388e5352cd2851
     name: grafana
     type: application
     urls:
@@ -1039,12 +1039,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 3.14.3
-    created: "2026-12-06T01:33:22.691821393Z"
+    created: "2026-12-07T01:47:39.072584854Z"
     description: GSManager (converted from 1Panel appstore)
-    digest: 242c2d1c0a7f5add15ec9ef0901aa0e06136812d1e0448af26beda53619affd1
+    digest: a0867929009561383553f7948be39ef4af6c192bb7793c5eb441cd2823b36362
     name: gsmanager
     type: application
     urls:
@@ -1054,12 +1054,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.27.4
-    created: "2026-12-06T01:33:22.692207655Z"
+    created: "2026-12-07T01:47:39.073015224Z"
     description: Halo (converted from 1Panel appstore)
-    digest: 0f1e1c56dd92c9fc657fc910995491a49d385aa1d3da57f42b90fbd0ee0d4592
+    digest: 8173fe360d0131d96c0594dff0db1e1f15ea8ee369d31358c26f2266a47d4c69
     name: halo
     type: application
     urls:
@@ -1069,12 +1069,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.8.5
-    created: "2026-12-06T01:33:22.692570849Z"
+    created: "2026-12-07T01:47:39.073378874Z"
     description: Heimdall (converted from 1Panel appstore)
-    digest: 6ce7005ed218e39fd7a33c0fb57ee8598a78fd9f562d3f94cebb270e377817c0
+    digest: 040e2b7d7a898498e4c6728810e68b34b02f97fb07e17188633b45942ce7a379
     name: heimdall
     type: application
     urls:
@@ -1084,12 +1084,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.23.6
-    created: "2026-12-06T01:33:22.692941611Z"
+    created: "2026-12-07T01:47:39.073754328Z"
     description: Hermes Agent (converted from 1Panel appstore)
-    digest: 5045facccc349e7e72f62dec658b1d9504914b4769286319a3eaceec6d5cf1dc
+    digest: 228a03044e29ef170963d0d82811e6aac5db8bee1e51c1f192e373b387c9600b
     name: hermes-agent
     type: application
     urls:
@@ -1099,12 +1099,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2026.11.30
-    created: "2026-12-06T01:33:22.693269959Z"
+    created: "2026-12-07T01:47:39.0741181Z"
     description: Huginn (converted from 1Panel appstore)
-    digest: eeae206864d5d7912351499e5a7983c0c6b232c34719f2a53577665eb2560ae3
+    digest: 38278cfbb1033954c63f4beecad760d46e38897b7a6eb23cd94b63b623981b01
     name: huginn
     type: application
     urls:
@@ -1114,12 +1114,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2024.10.22+7ca5933
-    created: "2026-12-06T01:33:22.693613199Z"
+    created: "2026-12-07T01:47:39.074454062Z"
     description: IT-Tools (converted from 1Panel appstore)
-    digest: ba3f39e916b1ff83c25f198fab32bffb2a99e2afbf27a89b1f1394c400b7d4be
+    digest: 519747d2970c6bdbd6c7ba1a6a3f1f1bb875046d7ca6a2a775458aca117fc1b0
     name: it-tools
     type: application
     urls:
@@ -1129,12 +1129,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.76.0
-    created: "2026-12-06T01:33:22.693941827Z"
+    created: "2026-12-07T01:47:39.074785292Z"
     description: Jaeger (converted from 1Panel appstore)
-    digest: 27627a8269348ec7b7ef54279f9188d08d12672912788f3b2ced05163bc318be
+    digest: a2ed5e6a16aa5dc574bf3692d9fa394ed213c6d382bfb3fcb4569316a1ba93b9
     name: jaeger
     type: application
     urls:
@@ -1144,12 +1144,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 25.0.0
-    created: "2026-12-06T01:33:22.694465206Z"
+    created: "2026-12-07T01:47:39.07514775Z"
     description: Java (converted from 1Panel appstore)
-    digest: 8791c22eb5be6e6597dbb79c03d42098bec764a4733dac74712dd9d41db08bdf
+    digest: 70cb0814fa66d5e86e61456bbfa6f1886e45b761a87f1a8e2f47a435e3fc34bf
     name: java
     type: application
     urls:
@@ -1159,12 +1159,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 10.11.11
-    created: "2026-12-06T01:33:22.695916215Z"
+    created: "2026-12-07T01:47:39.075502868Z"
     description: Jellyfin (converted from 1Panel appstore)
-    digest: 5dc0320d3d5f243e06a96cb9fe0f826f05ad33c729d5e3ec4725b490956ba636
+    digest: 17eec146fcb2812214ce64666edf4947cf81259ca7ac57704192ec57b5e21030
     name: jellyfin
     type: application
     urls:
@@ -1174,12 +1174,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.0.0-d20261015.g1e514
-    created: "2026-12-06T01:33:22.696435631Z"
+    created: "2026-12-07T01:47:39.07583823Z"
     description: JSON Hero (converted from 1Panel appstore)
-    digest: 60a5985719e3764d536a84b406ba37519343c70552441d851433ab9a95124cf4
+    digest: 6630627cd1a8f7d45cd89dac04f0d01a9802813825c24824788e64654abb30a7
     name: jsonhero
     type: application
     urls:
@@ -1189,12 +1189,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 4.0.0
-    created: "2026-12-06T01:33:22.696877067Z"
+    created: "2026-12-07T01:47:39.076761474Z"
     description: Jupyter Notebook (converted from 1Panel appstore)
-    digest: 7f6177c530fcfdb93e6e7a6f99aa169e6da180024baaebef20dc417b71f1301d
+    digest: f78b506f991490dcff48d3e46bbbcdb4209b4ad84b0fcdfe516f205b7b712451
     name: jupyter-notebook
     type: application
     urls:
@@ -1204,12 +1204,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 4.0.0
-    created: "2026-12-06T01:33:22.697263366Z"
+    created: "2026-12-07T01:47:39.077199697Z"
     description: Kafka (Bitnami) (converted from 1Panel appstore)
-    digest: 9875097dfb9d8d216391e2b4f4fa69326b8d3c71764570c0672a9fe6ff2a39e4
+    digest: 2412a061592f2641f61f65b33a197ff3b6ddab65fdf5a19c974d7bf4468e314b
     name: kafka
     type: application
     urls:
@@ -1219,12 +1219,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 4.4.0
-    created: "2026-12-06T01:33:22.697684175Z"
+    created: "2026-12-07T01:47:39.077638161Z"
     description: Kafka (Apache) (converted from 1Panel appstore)
-    digest: 4af7e5b629462f9c48e9211abad1a8f6cac2ebc9e9c45c8d0c7500cbec73e801
+    digest: d174fc93e52af0450dfd4f5dca3287b6dba3a3063814e2f21816b94c245c4019
     name: kafka-apache
     type: application
     urls:
@@ -1234,12 +1234,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 26.8.2
-    created: "2026-12-06T01:33:22.698049666Z"
+    created: "2026-12-07T01:47:39.078047443Z"
     description: Keycloak (converted from 1Panel appstore)
-    digest: 7e373663a2fe04edc3b222ece217a21022859bcd6c718a56dd7320c791bec735
+    digest: 9a12fd69ae48d198237fa35ef48556866935806a9eb0621628186c682b3264f3
     name: keycloak
     type: application
     urls:
@@ -1249,12 +1249,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 9.5.7
-    created: "2026-12-06T01:33:22.698389244Z"
+    created: "2026-12-07T01:47:39.078421757Z"
     description: Kibana (converted from 1Panel appstore)
-    digest: 3a1ab926dd647361f219aec53c415aa6ca59ddb908f6047e26f84dfea97e699c
+    digest: 4abf731da7d8a4a02a8b715748eae06f7e4a8e0a7554de23c0d8a4804a9bbaac
     name: kibana
     type: application
     urls:
@@ -1264,12 +1264,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 3.2.0
-    created: "2026-12-06T01:33:22.698727211Z"
+    created: "2026-12-07T01:47:39.078772686Z"
     description: Kirara AI (converted from 1Panel appstore)
-    digest: 3af994341a5411fd7eda55abb715f4f2b3280f5fe059f9c407b4a0ef6452e394
+    digest: b8a23976c7f926471551f29be2386b7c88ed9ac1f03bdcc9902925fe0b98f3fa
     name: kirara-agent
     type: application
     urls:
@@ -1279,12 +1279,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 5.0.3
-    created: "2026-12-06T01:33:22.699042524Z"
+    created: "2026-12-07T01:47:39.079129269Z"
     description: kkFileView (converted from 1Panel appstore)
-    digest: 0b1f8e34b499c76eb1b14a895d274d39b96dc193c4394a678bfeaeb880f900f7
+    digest: 509edeb3346f0da6d5d3707e654b83a54eb206f3e8cc6bcf8f4d193d35c1fce7
     name: kkfileview
     type: application
     urls:
@@ -1294,12 +1294,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.71.04
-    created: "2026-12-06T01:33:22.699372011Z"
+    created: "2026-12-07T01:47:39.07948271Z"
     description: Kodbox (converted from 1Panel appstore)
-    digest: 5f25c3eecf2a24c2c24d117a0a764bc650c8f8ef53b7ec25d5c1c2cc152ae936
+    digest: 837e7f1e912a9ab65ef2782ac325d71a08c4fd0e0fe9bc468fedd346b61e7259
     name: kodbox
     type: application
     urls:
@@ -1309,12 +1309,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-06T01:33:22.699870411Z"
+    created: "2026-12-07T01:47:39.079833802Z"
     description: Koishi (converted from 1Panel appstore)
-    digest: 62e310217ec2608d2bb542ac7e96f2532324b701fa17c9e4bd894d0e71626327
+    digest: 80b57e25bd5f5fcdb7c3cb3b1e6d8e8c26b1f7869988261cf40b043c95aeb3e0
     name: koishi
     type: application
     urls:
@@ -1324,12 +1324,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.6.2
-    created: "2026-12-06T01:33:22.700498071Z"
+    created: "2026-12-07T01:47:39.080187991Z"
     description: Komari (converted from 1Panel appstore)
-    digest: 295aff76736b101846ebe36d3954a7e32a719457a95416f7dca349449f728e84
+    digest: 427a67e8e51dd6cb4ed05e21fbd8a2c8b5d668d80dcf5ee930b816e914bb475b
     name: komari
     type: application
     urls:
@@ -1339,12 +1339,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.30.2
-    created: "2026-12-06T01:33:22.701367306Z"
+    created: "2026-12-07T01:47:39.080525387Z"
     description: Komga (converted from 1Panel appstore)
-    digest: 552d762e613fe454f7a64c6ecf280b656d72b2e1c79962d0150d9651a2569411
+    digest: c9fbd50b8054ae779e067916295940072a02a4ec777969f15716d9153d656bda
     name: komga
     type: application
     urls:
@@ -1354,12 +1354,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 4.12.0
-    created: "2026-12-06T01:33:22.702160367Z"
+    created: "2026-12-07T01:47:39.081077872Z"
     description: LangBot (converted from 1Panel appstore)
-    digest: 9e815e699597c7500a7a2e1430f85dafbcc30b676db08922b70b302fa3e1fe00
+    digest: 2bf25757544c640904649bc875a83479c551c447afe54fda4346de4821b46d36
     name: langbot
     type: application
     urls:
@@ -1369,12 +1369,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.13.5
-    created: "2026-12-06T01:33:22.702739071Z"
+    created: "2026-12-07T01:47:39.081816035Z"
     description: Langflow (converted from 1Panel appstore)
-    digest: 29af1ecc8b10d13504454d7ac6b1bad8c4eebff1bcab0f35279fa75e16e48d5f
+    digest: 78dd692671f2df95829a2b980d475ae0f51ef1c2b558f0f4f4726219b1078fd9
     name: langflow
     type: application
     urls:
@@ -1384,12 +1384,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.1.2
-    created: "2026-12-06T01:33:22.703307943Z"
+    created: "2026-12-07T01:47:39.082251429Z"
     description: Laya Server (converted from 1Panel appstore)
-    digest: af56da92229b0b20d0bdd5e1ce431731e3600440db9c748b43084da38df14172
+    digest: 8bdccf250de4ab1a47cead5f3426aabe14ae4037df59c26234389f28330c8475
     name: laya-server
     type: application
     urls:
@@ -1399,12 +1399,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.47.0+plus
-    created: "2026-12-06T01:33:22.703877693Z"
+    created: "2026-12-07T01:47:39.082620072Z"
     description: linkding (converted from 1Panel appstore)
-    digest: 227981956cf8ec63614d87d5afaa70e2d8a85a626e114de869168d519851f043
+    digest: 07d3e0fd10abdf9cd3d3bc5017f7a84fc633ee2375fd397b3ab303df355ef429
     name: linkding
     type: application
     urls:
@@ -1414,12 +1414,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.22.0
-    created: "2026-12-06T01:33:22.704403285Z"
+    created: "2026-12-07T01:47:39.082979552Z"
     description: Linux Command (converted from 1Panel appstore)
-    digest: 8bf60266048c2fc11b8a03cac1f3c99a13ffc7ff162c356257a491e90d584fb5
+    digest: eaa12f17f79ae2cb3c6f5a1f74df0c2bdd2d190e5918fa31a36d43734113e713
     name: linux-command
     type: application
     urls:
@@ -1429,12 +1429,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.143.3
-    created: "2026-12-06T01:33:22.704981691Z"
+    created: "2026-12-07T01:47:39.083348016Z"
     description: LobeChat (converted from 1Panel appstore)
-    digest: c52f5cbf4942ca1841eef088a02f4e4a2a6372a05b751501e673c6a605b4dd0e
+    digest: 7503414ff191acf5431ae3131e304767374ccf4cf1f7dddaa06b91e22900afeb
     name: lobe-chat
     type: application
     urls:
@@ -1444,12 +1444,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 3.12.1+aio-cpu
-    created: "2026-12-06T01:33:22.705509947Z"
+    created: "2026-12-07T01:47:39.083715332Z"
     description: LocalAI (converted from 1Panel appstore)
-    digest: 15902048400b38e64eafbe57855623558ce8740344e869461cd0a146ea744d18
+    digest: 85180e1b7632f0caa901c16c461146b33c22a0cbc91d8f9bf7b79143db1822c7
     name: localai
     type: application
     urls:
@@ -1459,12 +1459,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 9.5.7
-    created: "2026-12-06T01:33:22.706064822Z"
+    created: "2026-12-07T01:47:39.084087043Z"
     description: Logstash (converted from 1Panel appstore)
-    digest: 7b7d18af6c83815cbd9d079e676a6239fdba2f84c42682c277f3156145a2b666
+    digest: a0e6c4922e5bd045c9b6f7fad1142821a7aeb897e2b0ea69cd546adc9c1f3061
     name: logstash
     type: application
     urls:
@@ -1474,12 +1474,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.46.0
-    created: "2026-12-06T01:33:22.706620857Z"
+    created: "2026-12-07T01:47:39.084438552Z"
     description: Logto (converted from 1Panel appstore)
-    digest: 3a986e75ed6724071b56fd8236509c395a7a1a4ed8321c9a319dd5b001fe52cc
+    digest: 46257f094b5c8ec9d186655c81fe501de871c0a01a395f706cc10c16cb175194
     name: logto
     type: application
     urls:
@@ -1489,12 +1489,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.0.0-d20261107.g7d9a1
-    created: "2026-12-06T01:33:22.707182624Z"
+    created: "2026-12-07T01:47:39.084797632Z"
     description: Lsky-pro (converted from 1Panel appstore)
-    digest: 5f6ed62e17d50be182d453f83181671439b0df4fbbaab4130691b2abdae51f32
+    digest: b3a8d315532f1e6685e23e7ef4940d4e8e18e2ca3dd0ca28d832a88941e8fcb9
     name: lsky-pro
     type: application
     urls:
@@ -1504,12 +1504,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.9.8
-    created: "2026-12-06T01:33:22.707765014Z"
+    created: "2026-12-07T01:47:39.085156794Z"
     description: Maddy Mail Server (converted from 1Panel appstore)
-    digest: 988ce16b7e9ca35efb793e748ba673af6a5ff740cf50273eb56f461851fcb2be
+    digest: bf5be41cd27aea94aa748cf573c14d5267220f9426653b532a4e652cfee30858
     name: maddy-mail
     type: application
     urls:
@@ -1519,12 +1519,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.1.4936
-    created: "2026-12-06T01:33:22.708355485Z"
+    created: "2026-12-07T01:47:39.085508266Z"
     description: magpie (converted from 1Panel appstore)
-    digest: accf40df9a35199197b3d9bb32c7db9b535af73ef3ef71b89abce2e3d9894b32
+    digest: 643d826a5ccae06f6a67303050f09edea2fbfc89bcbf8f793ab34fd9f02937e0
     name: magpie
     type: application
     urls:
@@ -1534,12 +1534,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 17.0.0
-    created: "2026-12-06T01:33:22.709375256Z"
+    created: "2026-12-07T01:47:39.08588912Z"
     description: Mailserver (converted from 1Panel appstore)
-    digest: 4bd6d8aa7a12a85f1cc44ea8687df0bd4db2487c504a1e04e09b58fc8cd9cca1
+    digest: b3c75b7dc900def918cb6568f3c436eb7b77afc3623cc1a84b5207222cefff88
     name: mailserver
     type: application
     urls:
@@ -1549,12 +1549,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 12.1.1
-    created: "2026-12-06T01:33:22.710235941Z"
+    created: "2026-12-07T01:47:39.086709637Z"
     description: Mattermost (converted from 1Panel appstore)
-    digest: 7be53a3e5f4b1026a8cd513f211ee709f19e87706ca3d79272967b5b094a5d25
+    digest: f8f75b0fe08142743304de754d29a2ad57543950b66029be9ff63de7922ca5c4
     name: mattermost
     type: application
     urls:
@@ -1564,12 +1564,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.10.10+lts
-    created: "2026-12-06T01:33:22.710627668Z"
+    created: "2026-12-07T01:47:39.087347044Z"
     description: MaxKB (converted from 1Panel appstore)
-    digest: 2b9d0e7d819c1f29585c086b5bee341469a269544873f5ea3519fbca58678c8c
+    digest: c83511e64cb2764f74b5437078b810d5648a2d4021bb71d6b43fe4ec7b95e317
     name: maxkb
     type: application
     urls:
@@ -1579,12 +1579,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.1.0
-    created: "2026-12-06T01:33:22.710973386Z"
+    created: "2026-12-07T01:47:39.087759164Z"
     description: mBlog (converted from 1Panel appstore)
-    digest: f1394934bf4837b341314bfdc6268f8a7b47288b0948bf80236d9b6429434f69
+    digest: edd4b8247971757f155f562924a12e7fff44d15c3d78753017a84145adb1b934
     name: mblog
     type: application
     urls:
@@ -1594,12 +1594,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 10.22.2
-    created: "2026-12-06T01:33:22.711311648Z"
+    created: "2026-12-07T01:47:39.08814714Z"
     description: MCSManager (converted from 1Panel appstore)
-    digest: 05c151a353f6eb0aa13a6ba95d6c9675ddf4ee04bf075ca75b8b5a8e8dcfa747
+    digest: 743a80486e2a6a59cb46e66e985783bb582da82750afe2b7cf71517ca1107a1e
     name: mcsmanager-web
     type: application
     urls:
@@ -1609,12 +1609,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.59.0
-    created: "2026-12-06T01:33:22.711697412Z"
+    created: "2026-12-07T01:47:39.08853983Z"
     description: MeiliSearch (converted from 1Panel appstore)
-    digest: 4e48d9c69589213db10087c608ff53d47fc1365f885e4228983009d94c904f43
+    digest: 1da163996ac36c711be9960d3444602e5db0c06aa1654feaa75d9b3cbbd4bc31
     name: meilisearch
     type: application
     urls:
@@ -1624,12 +1624,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 26.11.3
-    created: "2026-12-06T01:33:22.712019128Z"
+    created: "2026-12-07T01:47:39.088885951Z"
     description: Memos (converted from 1Panel appstore)
-    digest: 29e4b6002c1bbee8afeb4c528e819c53065598f43b476897fced1b76c11dfe6d
+    digest: fb5ad4fc55497ba032aef4b014cc6a8f99b65a2a2a618031f2dca315c7b1ed7f
     name: memos
     type: application
     urls:
@@ -1639,12 +1639,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.65.8
-    created: "2026-12-06T01:33:22.712394149Z"
+    created: "2026-12-07T01:47:39.089297463Z"
     description: Metabase (converted from 1Panel appstore)
-    digest: aaa70caaf39f1526d641584fdd3dfdaf37d94ed82505b76f5f98f803f1b0e641
+    digest: e0a2c46c0a5e686433f5187c699687af4468d368f08389681ecd25df8c7ebe0c
     name: metabase
     type: application
     urls:
@@ -1654,12 +1654,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.3.6
-    created: "2026-12-06T01:33:22.712746682Z"
+    created: "2026-12-07T01:47:39.08964696Z"
     description: Miniflux (converted from 1Panel appstore)
-    digest: a73b1ef9fec2731fc82710d93992174fe7c5422d2e6de4699f9f0b78948fa4b0
+    digest: 61c519a95a567d3cf743ad4f885c02caead9560d64ff23a206580c253297e129
     name: miniflux
     type: application
     urls:
@@ -1669,12 +1669,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 9.8.2
-    created: "2026-12-06T01:33:22.713073982Z"
+    created: "2026-12-07T01:47:39.09001171Z"
     description: Material for MkDocs (converted from 1Panel appstore)
-    digest: 8a5c7d6c102bd0d9be296f7a998ab3b3f2882f806d4006466ca3554f49b0eda3
+    digest: 22468a4e9c4f5ee708598346abd741f5191ccc2e1dc3d6f06bac11a6c4e1973f
     name: mkdocs-material
     type: application
     urls:
@@ -1684,12 +1684,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.25.0
-    created: "2026-12-06T01:33:22.713434424Z"
+    created: "2026-12-07T01:47:39.09039799Z"
     description: 木雷短网址 (converted from 1Panel appstore)
-    digest: e105ac4faf1293830c40c4f1ec169d66bfeeb80793cc0864b3073c7aa7ea603a
+    digest: 71646586d3c79909b25811bffe863ba605cb335f7e4a9b998730da2b69e86651
     name: mliev-dwz
     type: application
     urls:
@@ -1699,12 +1699,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.0.2+20
-    created: "2026-12-06T01:33:22.713774895Z"
+    created: "2026-12-07T01:47:39.090745669Z"
     description: mongo-express (converted from 1Panel appstore)
-    digest: 2226229dfdbac44bb9ef0b56618b0a426b0c7923d0fad373d37f84a7a6f7ce74
+    digest: 147409d31499cafd6603debe2d0f24d04c2a0a3e4b118a0e7b9d5848fd33ef11
     name: mongo-express
     type: application
     urls:
@@ -1713,10 +1713,10 @@ entries:
   mongodb:
   - apiVersion: v2
     appVersion: "8.0"
-    created: "2026-12-06T01:33:22.714238128Z"
+    created: "2026-12-07T01:47:39.09105347Z"
     description: MongoDB 8.0 single-node replica set (oplog-ready) with NFS backup
       CronJob and freshness alert
-    digest: 3664ae954d9dc57b410bb455a3124b8eef60781710fac702a61668eb9463cbad
+    digest: 6049ac8f53da6aa55e036cdacbecb417091dfa799fb918d65dd18f54f230e0f4
     maintainers:
     - name: gclm
     name: mongodb
@@ -1728,12 +1728,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.8.2
-    created: "2026-12-06T01:33:22.715081112Z"
+    created: "2026-12-07T01:47:39.09140957Z"
     description: Music Tag Web (converted from 1Panel appstore)
-    digest: 998b22373a39fd1bbe6888c30152929b9a1c8b7ef46f9c197ccec5e3cd5c465e
+    digest: 678676a7f01cbda0e3a9a4a88c451fe681f7dd2d6013cc201679c116b55610bc
     name: music-tag-web
     type: application
     urls:
@@ -1742,9 +1742,9 @@ entries:
   mysql:
   - apiVersion: v2
     appVersion: "8.4"
-    created: "2026-12-06T01:33:22.715363738Z"
+    created: "2026-12-07T01:47:39.091644948Z"
     description: MySQL 8.4 standalone with NFS backup CronJob and freshness alert
-    digest: fa472314e1891ae38d0a34e0c435ee66c6d974258688090d58cf66e1df48bc6d
+    digest: 2ad45ab92a2f4f630710056640b97134911eec84e218243c94a85aaa501d69f3
     maintainers:
     - name: gclm
     name: mysql
@@ -1756,12 +1756,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.49.9
-    created: "2026-12-06T01:33:22.71573451Z"
+    created: "2026-12-07T01:47:39.092518783Z"
     description: n8n (converted from 1Panel appstore)
-    digest: a15008484f9d715f0e6e687afe7ea6595a5993f61d56344469c254fe81c76372
+    digest: b87defc7209e928a481c89b2298574d30feb54ba2d4c55c60bc95223f7c21dcc
     name: n8n
     type: application
     urls:
@@ -1771,12 +1771,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 3.3.1
-    created: "2026-12-06T01:33:22.716127462Z"
+    created: "2026-12-07T01:47:39.09313739Z"
     description: Nacos (converted from 1Panel appstore)
-    digest: c723d7f8bbd36f580c9694fdb978a7c07f8040d29061a82c1bec8dc2bf60928b
+    digest: bffe292b6c7885b646ccab2e8f0d30a4c48ef367c3c8a6c7611d6e7f1e2c642f
     name: nacos
     type: application
     urls:
@@ -1786,12 +1786,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.15.3
-    created: "2026-12-06T01:33:22.716478038Z"
+    created: "2026-12-07T01:47:39.093513866Z"
     description: NATS (converted from 1Panel appstore)
-    digest: 8dbebc455fde035a7587695a6a1cb4270a1da94da3ffccbe96a700f465116779
+    digest: 5d652f78b1ff56e9c9166a18d0f2e3f65d6535d411195b54b3625afcb5f41536
     name: nats
     type: application
     urls:
@@ -1801,12 +1801,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.65.0
-    created: "2026-12-06T01:33:22.716843624Z"
+    created: "2026-12-07T01:47:39.093894626Z"
     description: Navidrome (converted from 1Panel appstore)
-    digest: a84eed362f17a7f0a4348fa0089a3d0f70add0c2ba90e0ab848f0bd277a399ec
+    digest: 4d470384980d6215618c52a9df89b933f5fc75e96e5d3e231b4c6f28a72c1785
     name: navidrome
     type: application
     urls:
@@ -1816,12 +1816,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.13.2
-    created: "2026-12-06T01:33:22.717224268Z"
+    created: "2026-12-07T01:47:39.094298806Z"
     description: New API (converted from 1Panel appstore)
-    digest: 08bdc950202b4db08e3b9169794e97d24deb9d1c526c9cff43a5cd954be0efc7
+    digest: 0cb836c15288edeea4e62619bd9aa266c07b51b14ada145cd63c833c7a3d681c
     name: new-api
     type: application
     urls:
@@ -1831,12 +1831,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.0.41
-    created: "2026-12-06T01:33:22.717734958Z"
+    created: "2026-12-07T01:47:39.094685054Z"
     description: NewsNow (converted from 1Panel appstore)
-    digest: 5594de9c4aa8d1946d380ffbd1bbe95f2aa27d5670bfc92ba7a171e5d8653f10
+    digest: a9bea5dd385749883e878902a89f36c71d998da283655efa372f1d6ce3d27425
     name: newsnow
     type: application
     urls:
@@ -1846,12 +1846,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 35.0.3
-    created: "2026-12-06T01:33:22.718082084Z"
+    created: "2026-12-07T01:47:39.095071191Z"
     description: Nextcloud (converted from 1Panel appstore)
-    digest: e8d3068586a0025662f47ae65caf8cbea10a5f9bc307198194bd95039ff516a4
+    digest: 56824217e804afd01c581be34e9b020a4b6e26f46fdfc30948b52e0eaa21dd6f
     name: nextcloud
     type: application
     urls:
@@ -1861,12 +1861,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 3.99.0
-    created: "2026-12-06T01:33:22.718406754Z"
+    created: "2026-12-07T01:47:39.095435925Z"
     description: Nexus Repository (converted from 1Panel appstore)
-    digest: 5d0291536fcc178ad7aed09841b4d3bc9267385799cb796ef2cae49712d1886a
+    digest: 4aff6fcebb8d62c44aebd4a319a6c0c4a4c118b631058177391d4c81bc088d62
     name: nexus
     type: application
     urls:
@@ -1876,27 +1876,27 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
-    appVersion: 2.8.4
-    created: "2026-12-06T01:33:22.71877685Z"
+    appVersion: 2.9.0
+    created: "2026-12-07T01:47:39.095778872Z"
     description: 哪吒监控 (converted from 1Panel appstore)
-    digest: 38ee9c13fc5b46baca1714f5c18f439d1ed3901403af39cd6c0ddccc308033ff
+    digest: a9c7b30f105a924b45ac04fad8abb25562446e1be0c7dbb5f2529f4411fac958
     name: nezha
     type: application
     urls:
-    - https://charts.xzim.top/nezha-2.8.4+g234581.tgz
-    version: 2.8.4+g234581
+    - https://charts.xzim.top/nezha-2.9.0+g7f9cba.tgz
+    version: 2.9.0+g7f9cba
   nginx-proxy-manager:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.17.1
-    created: "2026-12-06T01:33:22.719112336Z"
+    created: "2026-12-07T01:47:39.096152649Z"
     description: Nginx Proxy Manager (converted from 1Panel appstore)
-    digest: e260bcaf5924e5773d17c2d04a0b141302ca93d5cec969c2fa91e7a6ffbc9a8f
+    digest: ecb544fe9d12422ab275492f60051097fcf7accf5961d3c6910ab1424ae74540
     name: nginx-proxy-manager
     type: application
     urls:
@@ -1906,12 +1906,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.2.55
-    created: "2026-12-06T01:33:22.71980036Z"
+    created: "2026-12-07T01:47:39.096530472Z"
     description: NocoBase (converted from 1Panel appstore)
-    digest: 28733b839770228f2a33d72fbccd00c9bffa903e41dfcaf11e25c8e47bcfa7a6
+    digest: 2ac406b19dbe07a510d1a40796ff198d21b049a65878aa21873e206e41ab0179
     name: nocobase
     type: application
     urls:
@@ -1921,12 +1921,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 26.13.1
-    created: "2026-12-06T01:33:22.720400466Z"
+    created: "2026-12-07T01:47:39.096874745Z"
     description: Node.js (converted from 1Panel appstore)
-    digest: d7765e52c8322930eacc8d5508271d449b5de3a3330f274100e2989263c899e6
+    digest: 000715ccc0650e0a6952a1bc19a69db562da2ef08447ffd77ae9a2da58c6efd9
     name: node
     type: application
     urls:
@@ -1936,12 +1936,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 5.0.10
-    created: "2026-12-06T01:33:22.720774502Z"
+    created: "2026-12-07T01:47:39.097602503Z"
     description: Node-RED (converted from 1Panel appstore)
-    digest: 23a2f0870aa6b0325548bf1a46274dab7d0116f0e75c37b738ca0f6ba17964a0
+    digest: 68e6c891dad1975d01bfe6cc3efdbf0ef666ed8ca49415435b245b7143c0b237
     name: node-red
     type: application
     urls:
@@ -1951,12 +1951,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 4.16.9
-    created: "2026-12-06T01:33:22.72113142Z"
+    created: "2026-12-07T01:47:39.098460971Z"
     description: NodeBB (converted from 1Panel appstore)
-    digest: 7db6adefc3a846a09d6be69818ac0ff241507bdf547c19d320f5186e4b985736
+    digest: bc9d35f7efce92171a7318db7243421378e344cdfa96731c6141331ef39e78e7
     name: nodebb
     type: application
     urls:
@@ -1966,12 +1966,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.38.3
-    created: "2026-12-06T01:33:22.721491179Z"
+    created: "2026-12-07T01:47:39.098875567Z"
     description: ntfy (converted from 1Panel appstore)
-    digest: d40f4073182b8f9b8c8bf4f0e5dbb0fdce0b31f4d889265e48487d4ff3d1e4d4
+    digest: fcdc3ce74ea0957b8eae943af1298b8ba456e97089beeb22a417d92845578dc9
     name: ntfy
     type: application
     urls:
@@ -1981,12 +1981,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 3.5.3
-    created: "2026-12-06T01:33:22.721882557Z"
+    created: "2026-12-07T01:47:39.099323079Z"
     description: Obsidian LiveSync (converted from 1Panel appstore)
-    digest: 949622b78034bc7725c51b6d9c24bc6062bc8f9e22526b05aec266413fe087b1
+    digest: 0f6bf9b2e82b20e78571f1c7a7dcfa099303690c21bbb3381be71b1c1468bccc
     name: obsidian-livesync
     type: application
     urls:
@@ -1996,12 +1996,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.0.2
-    created: "2026-12-06T01:33:22.722243307Z"
+    created: "2026-12-07T01:47:39.0997271Z"
     description: Octop (converted from 1Panel appstore)
-    digest: 0c9d41a78bc4584fd8241255e2581bd7fc2a5546db2c89c95a0c29182f3e5caa
+    digest: 29da297f93a0c8a7fb1d08f7435a674f580fc91511421e939a5cbe59c68f51e5
     name: octop
     type: application
     urls:
@@ -2011,12 +2011,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 19.0.0
-    created: "2026-12-06T01:33:22.722607008Z"
+    created: "2026-12-07T01:47:39.100121643Z"
     description: Odoo (converted from 1Panel appstore)
-    digest: 91dbe4d392cb3ee12a8e7dc5aa5a154bceaf08072f397caf62819d88e86ad653
+    digest: 0e51c562d03601322f2af9a8f4447f33ade9b72a922c2a48a304617cbb0e23a5
     name: odoo
     type: application
     urls:
@@ -2026,12 +2026,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.40.21
-    created: "2026-12-06T01:33:22.722930825Z"
+    created: "2026-12-07T01:47:39.100468036Z"
     description: Ollama (converted from 1Panel appstore)
-    digest: 460f3d41acce9b3c9ab7f6e6d306ee7e704c420b77c00b197616793bfd8a5406
+    digest: f0e62e36797af59c633cdacf83ebb0f080346adc1d60a0ba64daf142e4cb934f
     name: ollama
     type: application
     urls:
@@ -2041,12 +2041,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.13.5
-    created: "2026-12-06T01:33:22.723267001Z"
+    created: "2026-12-07T01:47:39.100827405Z"
     description: OpenWebUI (converted from 1Panel appstore)
-    digest: 8203504eb5aaf7c306684ba80fc5f97a02c90f5e5900d9c6ff231e5906bbd84d
+    digest: 6d20233246139d592aebca74aabd63c0a9a60c79234134e928d14d88febf8e80
     name: ollama-webui
     type: application
     urls:
@@ -2056,12 +2056,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 10.0.0
-    created: "2026-12-06T01:33:22.723637716Z"
+    created: "2026-12-07T01:47:39.10122307Z"
     description: ONLYOFFICE Docs (converted from 1Panel appstore)
-    digest: b7ae5ca77064c0cf50cf98a92c6d9a707d62ccbee8f3c94025f19b31587aaeb3
+    digest: fac9a259fe8fe15514772f98ccc2f26538f79287eea66453510cc9431976c072
     name: onlyoffice
     type: application
     urls:
@@ -2071,12 +2071,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.27.3
-    created: "2026-12-06T01:33:22.723983807Z"
+    created: "2026-12-07T01:47:39.101593148Z"
     description: Open Design (converted from 1Panel appstore)
-    digest: 575de1bf2cdd5c2f0005d0cdccdfeb401975a765dfa5916b08aa3156493aeb6c
+    digest: ee52324cfc2a66c94507bfd95d72c36548ad0eb21a60c59d1493a5a7c7cf89c7
     name: open-design
     type: application
     urls:
@@ -2086,12 +2086,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-06T01:33:22.724828849Z"
+    created: "2026-12-07T01:47:39.102050565Z"
     description: Open Notebook (converted from 1Panel appstore)
-    digest: 13e7216c0d93e754562f34f9135481e4967ae5f89c76699d309054d66398dbe6
+    digest: 3b9b6c72e8d6b96824644a84e6f8957e48542c6f1e6ad9e08925d5a7b2bc515b
     name: open-notebook
     type: application
     urls:
@@ -2101,12 +2101,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2026.12.1
-    created: "2026-12-06T01:33:22.725445177Z"
+    created: "2026-12-07T01:47:39.102436933Z"
     description: OpenClaw (converted from 1Panel appstore)
-    digest: dac972a81bf0dc9c561831608b30c46de79f8685ee4dd92666467010fa17a0fd
+    digest: 37183eccb12212d46fd8b325f9b5f7528a530881ec990c55ac3a404faedd6fd9
     name: openclaw
     type: application
     urls:
@@ -2116,12 +2116,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-06T01:33:22.725851241Z"
+    created: "2026-12-07T01:47:39.103088324Z"
     description: Opengist (converted from 1Panel appstore)
-    digest: 2c259511fa4319e7c6d0a5ec6dab8ab59610cce7eed26322ff1b2f6f1b6386fc
+    digest: 5837e53faf3788f237f70c968ac34edd57e6eb56c35f5997baca97b10ba3897e
     name: opengist
     type: application
     urls:
@@ -2131,12 +2131,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.8.4+lsphp81
-    created: "2026-12-06T01:33:22.726236854Z"
+    created: "2026-12-07T01:47:39.103743068Z"
     description: OpenLiteSpeed (converted from 1Panel appstore)
-    digest: fad81e7a32392b8f2987a03c4b7bf37969da695fc30ceb671e896667681836ca
+    digest: e5bfa78dfdf29f2d756b83b809d893ca6208e6eff77fc80e349764f5562557b4
     name: openlitespeed
     type: application
     urls:
@@ -2146,12 +2146,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.2.0
-    created: "2026-12-06T01:33:22.726651418Z"
+    created: "2026-12-07T01:47:39.104145Z"
     description: OpenObserve (converted from 1Panel appstore)
-    digest: a0c769b2a36129611ea1ce68ff509e5dd0148968e58fc90dd88b328adb11bb1e
+    digest: ac6b185cb63659eeed11b7eb4c5258e05d4885fb0e7bbf3acca5b28552a7f307
     name: openobserve
     type: application
     urls:
@@ -2161,12 +2161,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.13.0
-    created: "2026-12-06T01:33:22.727119204Z"
+    created: "2026-12-07T01:47:39.104641543Z"
     description: Outline (converted from 1Panel appstore)
-    digest: f2361c2ba680bd22eb5b0af977e2abf2a4f5d2533ec48a0da813aa61665c5c1d
+    digest: 13e99dbcbf551adf35744952608409e6db5629595cad4c767e20ec24a17c89ec
     name: outline
     type: application
     urls:
@@ -2176,12 +2176,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.8.1
-    created: "2026-12-06T01:33:22.727554624Z"
+    created: "2026-12-07T01:47:39.105117169Z"
     description: Palworld Server (converted from 1Panel appstore)
-    digest: c72478037ce982508a3596374f42f14d57d1b21efe3f1c604897731ed0da5ac4
+    digest: cb865226680e08f941b16eaafc9ad6f8aea30a73dade47768107fe60a84a3a88
     name: palworld
     type: application
     urls:
@@ -2191,12 +2191,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.12.2
-    created: "2026-12-06T01:33:22.727902942Z"
+    created: "2026-12-07T01:47:39.105485917Z"
     description: Palworld Server Tool (converted from 1Panel appstore)
-    digest: 2fcdc81ef34a130ee6b0e928777cf1cca3cebc8a7a0b650a277069e6484fc2a3
+    digest: bbd53cc19d01411a6eb9962e87f1cc04837bbc8a7c0744ae86ac90999b203016
     name: palworld-server-tool
     type: application
     urls:
@@ -2206,12 +2206,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 9.19.0
-    created: "2026-12-06T01:33:22.728237903Z"
+    created: "2026-12-07T01:47:39.105840039Z"
     description: PGAdmin4 (converted from 1Panel appstore)
-    digest: 9f24581d92a13dfc9b114ee54f6a45efbcc5b7f3a5dff6fef0c24cb69388d26e
+    digest: d790d505854ec119e9764f3d413c29a5cf0bb4818114cc1edd6da3fdd13ac7a3
     name: pgadmin4
     type: application
     urls:
@@ -2221,12 +2221,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 251130.0.0+ce
-    created: "2026-12-06T01:33:22.728726821Z"
+    created: "2026-12-07T01:47:39.106347566Z"
     description: PhotoPrism (converted from 1Panel appstore)
-    digest: 4fb619e1b58a80aa9aa55cce428c8f382cb0b81955e1fe3fa13b589ae407f39a
+    digest: 841aa85a1c3705c18b03c487620dba39beadd8e5215db9f43befff430f1654bd
     name: photoprism
     type: application
     urls:
@@ -2236,12 +2236,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 5.2.3
-    created: "2026-12-06T01:33:22.72904327Z"
+    created: "2026-12-07T01:47:39.106683735Z"
     description: phpMyAdmin (converted from 1Panel appstore)
-    digest: 6d9ae9062339500d9c5a1e5ae6a901863417826a634ade852f1000f1865fc5d8
+    digest: 44a2421a3961fede41e3080e0e0517035d6b3ad8367ade0d539d75d1a0b120b7
     name: phpmyadmin
     type: application
     urls:
@@ -2251,12 +2251,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.3.1
-    created: "2026-12-06T01:33:22.729683662Z"
+    created: "2026-12-07T01:47:39.107078089Z"
     description: Planka (converted from 1Panel appstore)
-    digest: 6a389e5a20fb629097c3bcc0820d54bc3a0b0a93e6c599ee7b2c0fbc0c3e0281
+    digest: 9f1659cdb825cb3e014d3a04cad2c76332f079f2e2c2ae7540560d27d953a0da
     name: planka
     type: application
     urls:
@@ -2265,9 +2265,9 @@ entries:
   postgresql:
   - apiVersion: v2
     appVersion: 17-alpine
-    created: "2026-12-06T01:33:22.730362165Z"
+    created: "2026-12-07T01:47:39.107417007Z"
     description: PostgreSQL 17 standalone with NFS backup CronJob and freshness alert
-    digest: f0fe5beb6705e2e894f59108d848ecfe759e25557c31c786e9429c914b14a60e
+    digest: 8cb3ef849c3f2cdca5bc0dd660f7b280ba67a7ca6d80560644dffd4660f42e8d
     maintainers:
     - name: gclm
     name: postgresql
@@ -2279,12 +2279,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 3.15.0
-    created: "2026-12-06T01:33:22.730765228Z"
+    created: "2026-12-07T01:47:39.107765895Z"
     description: Python (converted from 1Panel appstore)
-    digest: a1600c3efada9362c430f42c32ce418102252728df208be4d1afba4d0ca23655
+    digest: 71d284e80636e94ae5feaab863d26740fac9e439e84eddb26b2743dd58576139
     name: python
     type: application
     urls:
@@ -2294,12 +2294,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 5.3.1
-    created: "2026-12-06T01:33:22.73112813Z"
+    created: "2026-12-07T01:47:39.108561605Z"
     description: qBittorrent (converted from 1Panel appstore)
-    digest: e3a84ef304e0d4836595f658852b58917b901f5038cda12f977b7ca57ac45fa6
+    digest: 5a1008fd3bfd196a1d75c1a2f619700f47ed9ed280e65426906ac15675fdd9b5
     name: qbittorrent
     type: application
     urls:
@@ -2309,27 +2309,27 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
-    appVersion: 20261108.0.0
-    created: "2026-12-06T01:33:22.731486596Z"
+    appVersion: 20261206.0.0
+    created: "2026-12-07T01:47:39.10924999Z"
     description: QD (converted from 1Panel appstore)
-    digest: c2bac469807160ace96a727473d3abb7b43c80e15c4fbe31fb2c58d10a3bbb1f
+    digest: 28a33ad57ee7584fce10ab5afa880c2519341323903fc80322faa9cb809c6dd1
     name: qiandao
     type: application
     urls:
-    - https://charts.xzim.top/qiandao-20261108.0.0+gf3d562.tgz
-    version: 20261108.0.0+gf3d562
+    - https://charts.xzim.top/qiandao-20261206.0.0+gb7c46b.tgz
+    version: 20261206.0.0+gb7c46b
   qinglong:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.24.0+debian
-    created: "2026-12-06T01:33:22.73185613Z"
+    created: "2026-12-07T01:47:39.109613827Z"
     description: 青龙 (converted from 1Panel appstore)
-    digest: 904ba42c1f92eaa77205ffd016a6b9ca7b45ec59aa3f73ad3ca37e78e3c291df
+    digest: e6b3fa4442db4386477bec42bba98efdc6bcad667628fbdcbac036d3385d6776
     name: qinglong
     type: application
     urls:
@@ -2339,12 +2339,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 4.4.1+management-alpine
-    created: "2026-12-06T01:33:22.732197558Z"
+    created: "2026-12-07T01:47:39.110011052Z"
     description: RabbitMQ (converted from 1Panel appstore)
-    digest: 9db1ffa80af8cc6b7166af7d4366eab5f61809e94cf64b94b06aa3949618cd1e
+    digest: 2f92abbcd85ee59f43d7da1b544f4a3f831e0ebc9235fa6474523aab487349b2
     name: rabbitmq
     type: application
     urls:
@@ -2353,10 +2353,10 @@ entries:
   redis:
   - apiVersion: v2
     appVersion: 8-alpine
-    created: "2026-12-06T01:33:22.732467033Z"
+    created: "2026-12-07T01:47:39.110304272Z"
     description: Redis 8 standalone (AOF+RDB) with NFS backup CronJob and freshness
       alert
-    digest: f35ebac7b96f367ae1375a68af3dc841a03100e8de32404bd771cb44f93dceef
+    digest: 480b9b114ed406d6deff30cf745812fa026e4d67a06db6a0f4b0e4251656642f
     maintainers:
     - name: gclm
     name: redis
@@ -2368,12 +2368,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.0.0-d20261015.g19cd0
-    created: "2026-12-06T01:33:22.73283294Z"
+    created: "2026-12-07T01:47:39.1106549Z"
     description: Redis-Commander (converted from 1Panel appstore)
-    digest: f42b51ebc17417f49a2cc6d93a3d699864b4f026bd1e8e2463eb5d08b7c4a87e
+    digest: 26a9226199233266ed9483095aec595d69ad1651774131107a20d8ab99052b3f
     name: redis-commander
     type: application
     urls:
@@ -2383,12 +2383,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 3.15.0
-    created: "2026-12-06T01:33:22.733152727Z"
+    created: "2026-12-07T01:47:39.111010631Z"
     description: Redpanda Console (converted from 1Panel appstore)
-    digest: 6a7aa6ff7651fce049830b2d0ddf3074bf91aa5fdf7b52c664d85bdd455a4172
+    digest: 8a6157a4928eb3a891539f655422aa25e5abc67d4f072202b5f9096e496ad1ea
     name: redpanda-console
     type: application
     urls:
@@ -2398,12 +2398,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 5.5.0
-    created: "2026-12-06T01:33:22.73364264Z"
+    created: "2026-12-07T01:47:39.111527797Z"
     description: RocketMQ (converted from 1Panel appstore)
-    digest: 057a7eb69e884b5c75f10f04a07aafc85ece2498a056b67dd4edb79f7e1f65a6
+    digest: 3df7b3689fe58c4355e3198711f8daff5b2a4c4a89edaac5066fc77877c4aaa3
     name: rocketmq
     type: application
     urls:
@@ -2413,12 +2413,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.7.7+apache
-    created: "2026-12-06T01:33:22.734028171Z"
+    created: "2026-12-07T01:47:39.111954383Z"
     description: Roundcube (converted from 1Panel appstore)
-    digest: 9d19857dc9f81a761c85f60543f6feb9f9c5d3380941ec8fc167198b1b460984
+    digest: 9fb9253d823bbd9cd786b255911898f2099fae5373a273fd44fd3df1ec8d22c7
     name: roundcube
     type: application
     urls:
@@ -2428,12 +2428,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.1.16
-    created: "2026-12-06T01:33:22.734507339Z"
+    created: "2026-12-07T01:47:39.112302095Z"
     description: RustDesk (converted from 1Panel appstore)
-    digest: 31a9ae7c4999d517578a8a40dede5054dd99d98531cc009f00e1fda21bb7260f
+    digest: 6febfec58aa9abb74488c45bc00296240f55b142fc1e801d73f097d97c9b2e78
     name: rustdesk
     type: application
     urls:
@@ -2443,12 +2443,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.0.7
-    created: "2026-12-06T01:33:22.735382944Z"
+    created: "2026-12-07T01:47:39.112672469Z"
     description: RustFS (converted from 1Panel appstore)
-    digest: 864d184440628ef1ad97c455efe1532e9a3f53f771c262fdce4083d8aeb1f0e0
+    digest: 19a7fa88c2912e4cdd5721d5745da4fc49c55fed6debae47a93139bfa47686fd
     name: rustfs
     type: application
     urls:
@@ -2458,12 +2458,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.12.6
-    created: "2026-12-06T01:33:22.735763877Z"
+    created: "2026-12-07T01:47:39.113035847Z"
     description: screego (converted from 1Panel appstore)
-    digest: b9c3f2a4dc57bfffd9ecc22d2b35e84e3472b421dacdd47d648b0bc8016253f9
+    digest: 53a1cfa8967168c559592d503c250c463908599e4c4619cbfb84a0fde91563a1
     name: screego
     type: application
     urls:
@@ -2473,12 +2473,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2026.12.4
-    created: "2026-12-06T01:33:22.736113957Z"
+    created: "2026-12-07T01:47:39.113518217Z"
     description: SearXNG (converted from 1Panel appstore)
-    digest: 5ef6ec5848e47b234a952a86717c64db53fd94190b1ace851084174e553dd108
+    digest: 0d18f5d489d874a152729dbb29153b3a0cef9d2c34141216526c5fbc4d43712c
     name: searxng
     type: application
     urls:
@@ -2488,12 +2488,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.8.10
-    created: "2026-12-06T01:33:22.736428373Z"
+    created: "2026-12-07T01:47:39.114251482Z"
     description: Sentinel Dashboard (converted from 1Panel appstore)
-    digest: 4c10b19fdac5f8501194fb5d22ceb8bf681bf76fa15ca26bdef6b7f43c05a2f0
+    digest: 4b5f2e167a73c04ad2365254a42d6b532baa1461f072cdfb359725e6d7d2febb
     name: sentinel-dashboard
     type: application
     urls:
@@ -2503,12 +2503,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.7.6+alpine
-    created: "2026-12-06T01:33:22.736849156Z"
+    created: "2026-12-07T01:47:39.114714979Z"
     description: SFTPGo (converted from 1Panel appstore)
-    digest: 4f424d1a90b57c7892eca02a288ed5ff99feae0ca10402bce1726c22b496bbc7
+    digest: f6a1e8d7c3a73d68e0e84bdf756183c7ef28c95737b9b21e14176409bf8a8234
     name: sftpgo
     type: application
     urls:
@@ -2518,12 +2518,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.5.23
-    created: "2026-12-06T01:33:22.737252629Z"
+    created: "2026-12-07T01:47:39.115178857Z"
     description: SGLang (converted from 1Panel appstore)
-    digest: 9eb0612a01a15cc42d5c1bad222534550b885f308caccc4574d79e71c67d2250
+    digest: c3a01ac08262d2a9e6e1f03103f37008e518447d699acceead374ef69aa3638b
     name: sglang
     type: application
     urls:
@@ -2533,12 +2533,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 3.9.8
-    created: "2026-12-06T01:33:22.737595062Z"
+    created: "2026-12-07T01:47:39.115546101Z"
     description: ShowDoc (converted from 1Panel appstore)
-    digest: 9a885d9810095f7075ef38cb4b6873502e0b58eeb75c89534e6df51c1a3fe8e5
+    digest: e8bdd5c8922fb058098a212ee533787877cb7b220408007ebb33eefc1f797b8b
     name: showdoc
     type: application
     urls:
@@ -2548,12 +2548,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2026.0.0+10-15
-    created: "2026-12-06T01:33:22.737970115Z"
+    created: "2026-12-07T01:47:39.115969615Z"
     description: Silo (converted from 1Panel appstore)
-    digest: 5f86a080c7f837ef0646938f462b191a4bf1e6a1c012846d49d383dd74085257
+    digest: 6156b49d76d56873a10144466ca28f17280c973ea12f650c7f93c700c4eba548
     name: silo
     type: application
     urls:
@@ -2563,12 +2563,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 3.8.12
-    created: "2026-12-06T01:33:22.738317471Z"
+    created: "2026-12-07T01:47:39.116344902Z"
     description: 思源笔记 (converted from 1Panel appstore)
-    digest: 4ab1e310c01258e39cdfc788f5b13874338cb7223de2851b10d3584655a6b963
+    digest: c9f6e3cb137c93707c408edb766f08be2bee02ed3e3fa419383710878aca62d6
     name: siyuan
     type: application
     urls:
@@ -2578,12 +2578,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 8.8.6
-    created: "2026-12-06T01:33:22.738702944Z"
+    created: "2026-12-07T01:47:39.116736954Z"
     description: Snipe-IT (converted from 1Panel appstore)
-    digest: 3214d184ea636b28f5ab7910f7e956fcf6bb318ff859f7ee02ba962845a76a85
+    digest: a62db1c1dda37ffa12393234747fae678167091209c5cf5c877d831a3d584765
     name: snipe-it
     type: application
     urls:
@@ -2593,12 +2593,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 26.12.0+community
-    created: "2026-12-06T01:33:22.739054537Z"
+    created: "2026-12-07T01:47:39.117130135Z"
     description: SonarQube (converted from 1Panel appstore)
-    digest: 7548452aadab4d62e4674e83bb64ec43c1ca74a0cc1df53287a25b5eed9d3474
+    digest: cc2ea1d980df98c4f14393d093fd6f4b523d202508be567a32c80f047149ef93
     name: sonarqube
     type: application
     urls:
@@ -2608,12 +2608,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.10.4
-    created: "2026-12-06T01:33:22.739879628Z"
+    created: "2026-12-07T01:47:39.117554736Z"
     description: SQLBot (converted from 1Panel appstore)
-    digest: ccf0c32ff580c6b8dd43d7d3e1cc9dc98b2d19bbf8a3575c5990217f0176bb10
+    digest: c5c3eb6780a1b3daac09b5e24c92c3a5d66f017877e93d72f210f5de696488a3
     name: sqlbot
     type: application
     urls:
@@ -2623,12 +2623,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.2.3+alpine
-    created: "2026-12-06T01:33:22.740479478Z"
+    created: "2026-12-07T01:47:39.117891161Z"
     description: Stalwart Mail Server (converted from 1Panel appstore)
-    digest: 9c44a06c850cf910604500a3cc88079611b5874a4e03768be07d87504fb89c2f
+    digest: 65e81111676b2c820c3d6d2da66ae89cc784d1cde63b836e489bb34b4ec31074
     name: stalwart-mail
     type: application
     urls:
@@ -2638,12 +2638,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 3.5.0
-    created: "2026-12-06T01:33:22.740863528Z"
+    created: "2026-12-07T01:47:39.11826825Z"
     description: Stirling-PDF (converted from 1Panel appstore)
-    digest: 8768128802e1ba4ffe0f1646ae6a571aa5e0f7397d17d74848815a7198850460
+    digest: 3f9d72215ce48aefb24831d0dc4447f9cb775065677e14f6758c694bf8fc1ac5
     name: stirling-pdf
     type: application
     urls:
@@ -2653,12 +2653,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.2.27
-    created: "2026-12-06T01:33:22.741301306Z"
+    created: "2026-12-07T01:47:39.118805017Z"
     description: Sub2API (converted from 1Panel appstore)
-    digest: 3ac489e5510b6acbe65297b15c74adea7d77450a956c7a0670ace6208f044268
+    digest: 065ec75578d249b8808d3b7a3a1e1cb6aa69218a7fddf89e139e2214fed5c24f
     name: sub2api
     type: application
     urls:
@@ -2668,12 +2668,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.0.2
-    created: "2026-12-06T01:33:22.741668965Z"
+    created: "2026-12-07T01:47:39.119683155Z"
     description: Sun-Panel (converted from 1Panel appstore)
-    digest: b056a45b941511eb327fe261f80cb5db22995f009fa38cad0f581b2d4e5b707c
+    digest: 3fded5bc06bcc5b40451edb9a8e0eb6c4474be33c0884c98c8ee69392be8d9c8
     name: sun-panel
     type: application
     urls:
@@ -2683,12 +2683,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.166.0
-    created: "2026-12-06T01:33:22.742004022Z"
+    created: "2026-12-07T01:47:39.12011221Z"
     description: Synapse (converted from 1Panel appstore)
-    digest: 5ee805cd120ef4333e75b203f95dc6b670c5980bee71e8bc7990c45875320f74
+    digest: cc40de91c543343cd8536ea4e15668c5ad95a52b79217ff399a4bd21e54305a6
     name: synapse
     type: application
     urls:
@@ -2698,12 +2698,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.11.23
-    created: "2026-12-06T01:33:22.74242993Z"
+    created: "2026-12-07T01:47:39.120575274Z"
     description: Tailchat (converted from 1Panel appstore)
-    digest: ba33a8a516446c86b8f78e801414119c6c3f0e7dea8e618dc7225bb83dacc2f8
+    digest: a739180f345a1bb9cf67f9f0a8223e36fbed7c443b2629cab6e804066cf510b2
     name: tailchat
     type: application
     urls:
@@ -2713,12 +2713,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.0.0-d20261206.gd3187
-    created: "2026-12-06T01:33:22.742832947Z"
+    created: "2026-12-07T01:47:39.12096652Z"
     description: Teable (converted from 1Panel appstore)
-    digest: 110ac079c34b598543f8b6742f68fdeeec0157f38a6a9dc02beb8e5ecda5f308
+    digest: d2abe7d37ba61426e256c7b8798f2a25fcb04fd6f2c55d950a66651757fbe435
     name: teable
     type: application
     urls:
@@ -2728,12 +2728,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 3.13.9
-    created: "2026-12-06T01:33:22.743197717Z"
+    created: "2026-12-07T01:47:39.12134458Z"
     description: TeamSpeak Server (converted from 1Panel appstore)
-    digest: 998d23d8a95d030473e306cb5a6678d32c863b54d1229ea28386545225ffd3cf
+    digest: 29df57deddb289ed9c41b871d966b758a726a6706c275ab4e88180780c463d5c
     name: teamspeak
     type: application
     urls:
@@ -2743,12 +2743,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.2.7
-    created: "2026-12-06T01:33:22.74353125Z"
+    created: "2026-12-07T01:47:39.121702028Z"
     description: Tiny RDM (converted from 1Panel appstore)
-    digest: 5f887b9bffdc05b1a5a1330b7682d3efaba2ef2b97d61388306dc4a7ed196af0
+    digest: 7e6253bd0c05eab3baeaae8472044c7955970c71015c2887a7052cca738fc7be
     name: tinyrdm
     type: application
     urls:
@@ -2758,12 +2758,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 10.1.43
-    created: "2026-12-06T01:33:22.743884572Z"
+    created: "2026-12-07T01:47:39.12208176Z"
     description: Apache Tomcat (converted from 1Panel appstore)
-    digest: 2bd34306c32ab4a6203fbfa6a9eb2cdfb403c48a1521dafb7509528404e59b35
+    digest: 204fa99fa5a7a0b4643270f00c0725420712c583ec89c089d91773c9c7df3655
     name: tomcat
     type: application
     urls:
@@ -2773,12 +2773,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 6.12.0
-    created: "2026-12-06T01:33:22.744214242Z"
+    created: "2026-12-07T01:47:39.122438232Z"
     description: TrendRadar (converted from 1Panel appstore)
-    digest: 46eea39fb473e26333d3c4d69a765a2efebdbc73da498e0ed4ac9f518b87cab7
+    digest: 5b1315787ad931602320299bc6415c3ea03f962a7a6bd6f015e9b77dba8c6c65
     name: trendradar
     type: application
     urls:
@@ -2788,12 +2788,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.108.0
-    created: "2026-12-06T01:33:22.744536046Z"
+    created: "2026-12-07T01:47:39.122783226Z"
     description: Trilium (converted from 1Panel appstore)
-    digest: 79ae538b3f513717b1f39202888b0d9ae3be5d26152c388caf5bfe5b89b0ac4b
+    digest: b0c84e521f97e565f089e29e32386362b5afc713a24f114ad7e0143f4f9c4312
     name: trilium
     type: application
     urls:
@@ -2803,27 +2803,27 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
-    appVersion: 2.67.0
-    created: "2026-12-06T01:33:22.745350077Z"
+    appVersion: 2.68.1
+    created: "2026-12-07T01:47:39.123212095Z"
     description: Twenty (converted from 1Panel appstore)
-    digest: 42d4c0c6309ae7d25acc3444050bc9cc4490209635165609919e489afbca5256
+    digest: 75e32ba6e4881bdd7161f054363b08bddd467184a1f2ee479d7b04b7553e72df
     name: twenty
     type: application
     urls:
-    - https://charts.xzim.top/twenty-2.67.0+g9c1501.tgz
-    version: 2.67.0+g9c1501
+    - https://charts.xzim.top/twenty-2.68.1+g88bb99.tgz
+    version: 2.68.1+g88bb99
   twikoo:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.0.19
-    created: "2026-12-06T01:33:22.745939343Z"
+    created: "2026-12-07T01:47:39.123569899Z"
     description: Twikoo (converted from 1Panel appstore)
-    digest: 97fe78f33f074279d79ba0e0b8d6b77a282dd92ca86e4178d806e0594ae33b3f
+    digest: 9c117192a8de5adc82dbae980005e35847654a0c1ceb0deb58c899700fd30bec
     name: twikoo
     type: application
     urls:
@@ -2833,12 +2833,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.3.0+php8.2-apache
-    created: "2026-12-06T01:33:22.746359598Z"
+    created: "2026-12-07T01:47:39.123992475Z"
     description: Typecho (converted from 1Panel appstore)
-    digest: ede409822d40a253a463e6d91f76001c06349793ad27f9ebb05ed147d09af0f8
+    digest: 8e39efdb7468fa9064e67cb274ff2503753421422ff82a55c23521b290e79fd1
     name: typecho
     type: application
     urls:
@@ -2848,12 +2848,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 3.5.1
-    created: "2026-12-06T01:33:22.746749811Z"
+    created: "2026-12-07T01:47:39.124820296Z"
     description: Umami (converted from 1Panel appstore)
-    digest: d4e3de6a6a774dab5dd0e280c7139976b7af10c849b75d936f8176048d8d1cd6
+    digest: a975684025b2047e985d830420e1fe7ab4334d3e16c08378bc19cf61734f8307
     name: umami
     type: application
     urls:
@@ -2863,12 +2863,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.0.0
-    created: "2026-12-06T01:33:22.747170644Z"
+    created: "2026-12-07T01:47:39.125335673Z"
     description: UPage (converted from 1Panel appstore)
-    digest: c614210195394cc25fb6ed223fb9bebf2f41a8dab12a25868058d1d104bebcd3
+    digest: da3a0f63f9ca13ada61f27787701b0e8975af8bb78a57df5df7b945cb62c8a55
     name: upage
     type: application
     urls:
@@ -2878,12 +2878,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.5.13
-    created: "2026-12-06T01:33:22.747500605Z"
+    created: "2026-12-07T01:47:39.125685341Z"
     description: Uptime Kuma (converted from 1Panel appstore)
-    digest: 2728d8427ba0d8443fe16bf89decb33dae471c031b7bc672f88533428dab17ec
+    digest: cdf82cfd9db02bd250da26ced131ca3848f66f2eaf78957a2a94b580301f55c2
     name: uptime-kuma
     type: application
     urls:
@@ -2893,12 +2893,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.12.2
-    created: "2026-12-06T01:33:22.747850331Z"
+    created: "2026-12-07T01:47:39.126044196Z"
     description: Vane (converted from 1Panel appstore)
-    digest: b2d601a413732431d7febc25883da60f9ee4bbddd56361b5c5f1f398874b8ac7
+    digest: 024c098d755e397190be941a00cb6177dc93400aa4141433aeca8f9705a3b6cc
     name: vane
     type: application
     urls:
@@ -2908,12 +2908,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.63.0+debian
-    created: "2026-12-06T01:33:22.748210537Z"
+    created: "2026-12-07T01:47:39.126428546Z"
     description: Vector (converted from 1Panel appstore)
-    digest: 1db46c9602f5615c4bfbc28ec942b1c7529893e09eae11bab0265b3f700f69d3
+    digest: 6b0f8dbf2de9f0b4b3fd9943f5b90bf4e6ff0778dce33f667ada4ceaae49dadd
     name: vector
     type: application
     urls:
@@ -2923,12 +2923,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 7.1.3
-    created: "2026-12-06T01:33:22.748573132Z"
+    created: "2026-12-07T01:47:39.126790604Z"
     description: Verdaccio (converted from 1Panel appstore)
-    digest: ce945527adacf97674f14255c51e0276a00183eba9bd2671a642200c9a15a268
+    digest: 0d024f33a3c23977aeb0aea0771a050998e3c77a419c3c066eba000b38b646a1
     name: verdaccio
     type: application
     urls:
@@ -2938,12 +2938,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.43.9
-    created: "2026-12-06T01:33:22.748939924Z"
+    created: "2026-12-07T01:47:39.127198458Z"
     description: Waline (converted from 1Panel appstore)
-    digest: 52c8523d6a8ff541f3f5d741c64f91e3b342c94faa71cf2bf2039adc0fec4e2f
+    digest: 5dc68df83c219c7d839eabe3b39213693c2b8d46b6d4ce7504ca6b859ffe2bdd
     name: waline
     type: application
     urls:
@@ -2953,12 +2953,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 5.13.1
-    created: "2026-12-06T01:33:22.749286807Z"
+    created: "2026-12-07T01:47:39.127580916Z"
     description: Wallos (converted from 1Panel appstore)
-    digest: 9124265d06755ac0c36c53c360790bb053379e8de3dd607ff3432c9fbba59db4
+    digest: ff8ebf25bc6c1e9608a2925b037800ccf1ed38eb7734c4a2d166111de868070e
     name: wallos
     type: application
     urls:
@@ -2967,9 +2967,9 @@ entries:
   warp:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-06T01:33:22.749413306Z"
+    created: "2026-12-07T01:47:39.12771327Z"
     description: Cloudflare WARP SOCKS5 proxy (for egress proxy in restricted networks)
-    digest: 1437e6d7b498536f77df18082289b9e79fb72e7face2224635e56881310fb400
+    digest: 158e31c37ce88cb8bb28b7aa1f38686f7b499e17395d9b1e8d3b5e9171a3ee72
     maintainers:
     - name: gclm
     name: warp
@@ -2981,12 +2981,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.4.7
-    created: "2026-12-06T01:33:22.749765059Z"
+    created: "2026-12-07T01:47:39.128065211Z"
     description: Web-Check (converted from 1Panel appstore)
-    digest: 469d8dd07697373dd9e12679eec18aa57eb036ebaa160d4fe29ca4eed7623261
+    digest: fe8651b2bd8462278da290d765926b23ca89da77fa7963d1ee223b0419e03057
     name: web-check
     type: application
     urls:
@@ -2996,12 +2996,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 2.1.0
-    created: "2026-12-06T01:33:22.750080229Z"
+    created: "2026-12-07T01:47:39.128395412Z"
     description: WeChat Markdown Editor (converted from 1Panel appstore)
-    digest: 9f123920088d7096374dfd08abeb11cf26289e95bdbec57cbcbbc9cb1628c4a0
+    digest: c25d7380aba7df362ebebd6c5ab1b9e86eaf651564df9349e21d14ef981e77fd
     name: wechatmarkdowneditor
     type: application
     urls:
@@ -3011,12 +3011,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 3.8.1
-    created: "2026-12-06T01:33:22.751027286Z"
+    created: "2026-12-07T01:47:39.128746234Z"
     description: Wiki.js (converted from 1Panel appstore)
-    digest: 9aa2cc2a6b7223bcc49c2f0fa91f76468beda7d4b1c4bdc5ab13c384f4444587
+    digest: 8d7da65cc9dd5867ff81ce9304ab08aef87ccfde501f4747536a7b0dbfc5a9db
     name: wikijs
     type: application
     urls:
@@ -3026,12 +3026,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 7.1.5
-    created: "2026-12-06T01:33:22.751461342Z"
+    created: "2026-12-07T01:47:39.129473235Z"
     description: WordPress (converted from 1Panel appstore)
-    digest: 6c0dc540d90bf785c07e421635120bb51f312dc362c9a7a14a7408ec4346a831
+    digest: 7d11c3e4c27f0a7c9d4f3d78c0e4eebb56c435e67136e28c0f0d32d6a43b7b40
     name: wordpress
     type: application
     urls:
@@ -3041,12 +3041,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.6.1
-    created: "2026-12-06T01:33:22.751833469Z"
+    created: "2026-12-07T01:47:39.130094138Z"
     description: XiaoMusic (converted from 1Panel appstore)
-    digest: ba3e55569d36f3f5526bbc6565268dea4f437940b6a323b997bb744272f2b2f4
+    digest: 4b2be49429dec508764c5e008caca1fd5bf473150af91b35d628f5df3a1319da
     name: xiaomusic
     type: application
     urls:
@@ -3056,27 +3056,27 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
-    appVersion: 4.3.0
-    created: "2026-12-06T01:33:22.752208778Z"
+    appVersion: 5.0.0
+    created: "2026-12-07T01:47:39.130511616Z"
     description: Xinference (converted from 1Panel appstore)
-    digest: ddd1d3ce5b441cf1cccb948527e87453de5abdb0bb681c7d513896bc50a205dc
+    digest: 3d1fba1d0a36142564c80618bc5bb1e9e3b14b0e466f796cce3a4a4cd1e79e15
     name: xinference
     type: application
     urls:
-    - https://charts.xzim.top/xinference-4.3.0+g40d569.tgz
-    version: 4.3.0+g40d569
+    - https://charts.xzim.top/xinference-5.0.0+g49aadf.tgz
+    version: 5.0.0+g49aadf
   yesplaymusic:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.4.9
-    created: "2026-12-06T01:33:22.752526885Z"
+    created: "2026-12-07T01:47:39.130848702Z"
     description: YesPlayMusic (converted from 1Panel appstore)
-    digest: 78ee92984e2998a091cf7af4cf75767b87f93c1acff285dc3dd6e98d21df5d6f
+    digest: 6b29f91f84e0485c838d379863bf16e1b3355455818f86ce0a68beadf628d589
     name: yesplaymusic
     type: application
     urls:
@@ -3086,12 +3086,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 1.10.6
-    created: "2026-12-06T01:33:22.75292224Z"
+    created: "2026-12-07T01:47:39.131258861Z"
     description: YOURLS (converted from 1Panel appstore)
-    digest: 07bc3b7c2ca9b304beb5541d88213948e6c709da20da491108fd46a592b2603a
+    digest: 3afcf5855de0111a03759a3209d69e0d16b0574639f90129087ea4256561234f
     name: yourls
     type: application
     urls:
@@ -3101,12 +3101,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 7.4.5
-    created: "2026-12-06T01:33:22.753253116Z"
+    created: "2026-12-07T01:47:39.131637555Z"
     description: Zabbix Agent (converted from 1Panel appstore)
-    digest: 36be2f414e0cc42d797079e893273216f328be9a957bf6ac665e34d16ebf9ef4
+    digest: 88cfb8981a720adac3a2c3a27d7bbf11523544cfe3d8bffa1cb73364a9d07641
     name: zabbix-agent
     type: application
     urls:
@@ -3116,12 +3116,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 7.4.5
-    created: "2026-12-06T01:33:22.753613706Z"
+    created: "2026-12-07T01:47:39.132030051Z"
     description: Zabbix Proxy (converted from 1Panel appstore)
-    digest: 6efe149b6fb69ffd4c77fcd63d57e91f97324f9968c168fd444901c2a71ba306
+    digest: a8386c2b1807d59b4f4956a8b8183b911ef93150fbb6dc7cf659ad0b2175417f
     name: zabbix-proxy
     type: application
     urls:
@@ -3131,12 +3131,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 7.4.5
-    created: "2026-12-06T01:33:22.754004511Z"
+    created: "2026-12-07T01:47:39.132442123Z"
     description: Zabbix Server (converted from 1Panel appstore)
-    digest: 64a51d9130f30d4426b65f19ec204f04fa73dffb0354a3d014512efbb9492748
+    digest: d17cb3754af59abef953cbab07699ebb69df0e9fae60a6068a068c5fa910e0c8
     name: zabbix-server
     type: application
     urls:
@@ -3146,12 +3146,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 22.7.0
-    created: "2026-12-06T01:33:22.754338829Z"
+    created: "2026-12-07T01:47:39.132793918Z"
     description: 禅道 (converted from 1Panel appstore)
-    digest: c87556648afddef39242f0b8c7da42cac45e04989d5c3995d876e8e49df3febf
+    digest: 9fbfdb024f9a09886e2b9c546daa717a022358e88dd8b73c497ee54934827844
     name: zentao
     type: application
     urls:
@@ -3161,12 +3161,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 0.9.0
-    created: "2026-12-06T01:33:22.754695565Z"
+    created: "2026-12-07T01:47:39.133166043Z"
     description: ZeroClaw (converted from 1Panel appstore)
-    digest: 6aa6f3c069f263833b5f7a3220dbc3f8efbf4fdb83dc929210b7ca72615fba65
+    digest: 871262424f53e6219332decfabd247fc857684666fbcefcb3d0542a3dda601f5
     name: zeroclaw
     type: application
     urls:
@@ -3176,12 +3176,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 5.1.2
-    created: "2026-12-06T01:33:22.755030017Z"
+    created: "2026-12-07T01:47:39.133528959Z"
     description: ZFile (converted from 1Panel appstore)
-    digest: 5674536b97a980d638cb059f0783dfe82800113e93da2e4656c3b06174badd76
+    digest: 1c444fc138dbe8c5a897a3545ca69e444837038cb2caacb2f594991e38264f46
     name: zfile
     type: application
     urls:
@@ -3191,12 +3191,12 @@ entries:
   - annotations:
       license: GPL-3.0 (inherited from 1Panel-dev/appstore)
       source: https://github.com/1Panel-dev/appstore
-      upstream/sha: 0e413db5823d98bdd7368e7752a865645fa5e97f
+      upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
     apiVersion: v2
     appVersion: 4.19.4
-    created: "2026-12-06T01:33:22.755574904Z"
+    created: "2026-12-07T01:47:39.133946369Z"
     description: ZITADEL (converted from 1Panel appstore)
-    digest: 35fd43f9636d3f240d3245c0108a8a233c2f5b651bc5cdf7ce222cfc1093ca7b
+    digest: 910c4c0c763a80ce5bbc8669027a0514d99db943ba543252b21e7d48dd6f6727
     name: zitadel
     type: application
     urls:
@@ -3205,12 +3205,12 @@ entries:
   zke:
   - apiVersion: v2
     appVersion: v0.1.0-gclm.1
-    created: "2026-12-06T01:33:22.75636956Z"
+    created: "2026-12-07T01:47:39.134265422Z"
     description: Z Kubernetes Engine Server and PostgreSQL
-    digest: 3d869e8833139afb5006f78c8c162d3de584ab10ed6726d2e8d8da16655cc15f
+    digest: cd0acd9d05e960aecff191cd37ab45faaf0455c1cc53f8eeba1b1b60c34c27d3
     name: zke
     type: application
     urls:
     - https://charts.xzim.top/zke-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-06T01:33:22.658617596Z"
+generated: "2026-12-07T01:47:39.04149316Z"
