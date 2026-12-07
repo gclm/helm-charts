@@ -31,7 +31,7 @@ services:
       valueFromEnv: PANEL_APP_PORT_HTTP
     image:
       registry: ''
-      repository: qdtoday/qd:20261108
+      repository: qdtoday/qd:20261206
       tag: null
     port: 80
     volumeMounts:

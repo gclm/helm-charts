@@ -30,7 +30,7 @@ services:
     image:
       registry: ''
       repository: xprobe/xinference
-      tag: v4.3.0
+      tag: v5.0.0
     port: 9997
     probe:
       exec: CMD python3 -c from urllib.request import urlopen; urlopen('http://127.0.0.1:9997/status',

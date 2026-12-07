@@ -2,7 +2,7 @@
 
 最佳开源博客和电子报平台。
 
-- 上游: 1Panel-dev/appstore `apps/ghost` @ `0e413db5823d`
+- 上游: 1Panel-dev/appstore `apps/ghost` @ `54e31ce2d3be`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

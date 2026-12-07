@@ -1,6 +1,6 @@
 # Conversion report
 
-- upstream: 1Panel-dev/appstore @ `0e413db5823d98bdd7368e7752a865645fa5e97f`
+- upstream: 1Panel-dev/appstore @ `54e31ce2d3bea66c780e12c001c8de8408e2f81e`
 - success: **209** · skipped: **76** · failed: **0**
 
 ## Success
@@ -128,7 +128,7 @@
 - newsnow -> chart newsnow (0.0.41+g4f4715) sha:1af74f454d3f
 - nextcloud -> chart nextcloud (35.0.3+g83a620) sha:bc0e2f78dc37
 - nexus -> chart nexus (3.99.0+gc4d576) sha:c9560101e943
-- nezha -> chart nezha (2.8.4+g234581) sha:f19cd0f81e78
+- nezha -> chart nezha (2.9.0+g7f9cba) sha:74ef1f454d10
 - nginx-proxy-manager -> chart nginx-proxy-manager (2.17.1+g34f3c0) sha:d791d00a296c
 - nocobase -> chart nocobase (2.2.55+g7ec7d5) sha:40016f5cc5b1
 - node -> chart node (26.13.1+g9143b8) sha:4b3b77e9184a
@@ -156,7 +156,7 @@
 - planka -> chart planka (2.3.1+g6f1b31) sha:a621139f605c
 - python -> chart python (3.15.0+g1636a6) sha:4ed40c529cfa
 - qbittorrent -> chart qbittorrent (5.3.1+g84076f) sha:e1b1922feefd
-- qiandao -> chart qiandao (20261108.0.0+gf3d562) sha:20f01f2b5839
+- qiandao -> chart qiandao (20261206.0.0+gb7c46b) sha:5672273a3886
 - qinglong -> chart qinglong (2.24.0+debian) sha:a0ed6af5b7e3
 - rabbitmq -> chart rabbitmq (4.4.1+management-alpine) sha:6a2aa7ef9b48
 - redis-commander -> chart redis-commander (0.0.0-d20261015.g19cd0+gde43f1) sha:75b24f88326b
@@ -188,7 +188,7 @@
 - tomcat -> chart tomcat (10.1.43+gea077f) sha:0ce6190ee15e
 - trendradar -> chart trendradar (6.12.0+gf5c790) sha:8cf18808ae07
 - trilium -> chart trilium (0.108.0+ge95c1c) sha:82d67efd6e35
-- twenty -> chart twenty (2.67.0+g9c1501) sha:964bc5ad5802
+- twenty -> chart twenty (2.68.1+g88bb99) sha:4a4680e30f25
 - twikoo -> chart twikoo (2.0.19+gde474b) sha:8420508f972b
 - typecho -> chart typecho (1.3.0+php8.2-apache) sha:5dcbf26cb6d6
 - umami -> chart umami (3.5.1+gb1bb60) sha:0bc6171c849a
@@ -204,7 +204,7 @@
 - wikijs -> chart wikijs (3.8.1+g658749) sha:803ab11fc5a0
 - wordpress -> chart wordpress (7.1.5+g869f50) sha:db1fa1808fa2
 - xiaomusic -> chart xiaomusic (0.6.1+g8ed513) sha:565184f71972
-- xinference -> chart xinference (4.3.0+g40d569) sha:7c8a48243617
+- xinference -> chart xinference (5.0.0+g49aadf) sha:9417bb8aff79
 - yesplaymusic -> chart yesplaymusic (0.4.9+g61040b) sha:2e03b29e00e4
 - yourls -> chart yourls (1.10.6+gc99270) sha:3350c2c5e428
 - zabbix-agent -> chart zabbix-agent (7.4.5+gce3e45) sha:79f744c465f9
