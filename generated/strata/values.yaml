@@ -1,0 +1,33 @@
+configMaps: {}
+env:
+  PANEL_APP_PORT_HTTP: 8080
+persistence:
+  vol-data:
+    mountPath: /data
+    size: 10Gi
+secrets: {}
+services:
+  strata:
+    env:
+    - name: FAMILY
+      value: ${FAMILY:-}
+    - name: MODEL
+      value: ${MODEL:-}
+    - name: API_KEY
+      value: ${API_KEY:-}
+    - name: CONTEXT
+      value: 32k
+    - name: VISION
+      value: 'off'
+    - name: TUNE
+      value: skip
+    - name: PANEL_APP_PORT_HTTP
+      valueFromEnv: PANEL_APP_PORT_HTTP
+    image:
+      registry: ghcr.io
+      repository: niko1221/strata
+      tag: 0.2.28-cuda13
+    port: 8080
+    volumeMounts:
+    - mountPath: /data
+      name: vol-data

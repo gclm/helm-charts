@@ -2,7 +2,7 @@
 
 支持 OAuth 2.0、OIDC、SAML 和 CAS 的 Web UI 优先的 IAM/SSO 平台
 
-- 上游: 1Panel-dev/appstore `apps/casdoor` @ `54e31ce2d3be`
+- 上游: 1Panel-dev/appstore `apps/casdoor` @ `cfa3b74b0fe5`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

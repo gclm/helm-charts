@@ -2,7 +2,7 @@
 
 具备可视化节点图界面的强大模块化 AI 创作引擎
 
-- 上游: 1Panel-dev/appstore `apps/comfyui` @ `54e31ce2d3be`
+- 上游: 1Panel-dev/appstore `apps/comfyui` @ `cfa3b74b0fe5`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

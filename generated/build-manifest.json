@@ -134,9 +134,9 @@
     },
     "certimate": {
       "chart": "certimate",
-      "sha": "3a82e30aea39",
+      "sha": "e738b6777ce5",
       "status": "success",
-      "version": "0.4.38+g1f4319"
+      "version": "0.4.39+g0853d2"
     },
     "changedetectionio": {
       "chart": "changedetectionio",
@@ -158,9 +158,9 @@
     },
     "cliproxyapi": {
       "chart": "cliproxyapi",
-      "sha": "7d895c8da57a",
+      "sha": "ad65dca267c0",
       "status": "success",
-      "version": "8.1.15+g063176"
+      "version": "8.1.17+g8c86c5"
     },
     "cloudbeaver": {
       "chart": "cloudbeaver",
@@ -182,9 +182,9 @@
     },
     "code-server": {
       "chart": "code-server",
-      "sha": "1161a729bd75",
+      "sha": "3a85b95106ca",
       "status": "success",
-      "version": "4.146.0+g23da57"
+      "version": "4.149.0+g4c83eb"
     },
     "comfyui": {
       "chart": "comfyui",
@@ -302,9 +302,9 @@
     },
     "drawio": {
       "chart": "drawio",
-      "sha": "eaf91a5bcee7",
+      "sha": "68e1889ffd1c",
       "status": "success",
-      "version": "32.8.0+gdbe4ae"
+      "version": "32.8.2+g54dae5"
     },
     "dvwa": {
       "chart": "dvwa",
@@ -590,9 +590,9 @@
     },
     "logto": {
       "chart": "logto",
-      "sha": "ca5cf81eccf0",
+      "sha": "a8f932a2cb0e",
       "status": "success",
-      "version": "1.46.0+g690600"
+      "version": "1.46.0+g84198e"
     },
     "lsky-pro": {
       "chart": "lsky-pro",
@@ -608,9 +608,9 @@
     },
     "magpie": {
       "chart": "magpie",
-      "sha": "7a473cb79a19",
+      "sha": "5b97e4a6c8bc",
       "status": "success",
-      "version": "0.1.4936+g00a79b"
+      "version": "0.1.5560+gbfd51a"
     },
     "mailserver": {
       "chart": "mailserver",
@@ -740,9 +740,9 @@
     },
     "nezha": {
       "chart": "nezha",
-      "sha": "74ef1f454d10",
+      "sha": "f149f7ad4192",
       "status": "success",
-      "version": "2.9.0+g7f9cba"
+      "version": "2.11.1+g4d7d54"
     },
     "nginx-proxy-manager": {
       "chart": "nginx-proxy-manager",
@@ -752,9 +752,9 @@
     },
     "nocobase": {
       "chart": "nocobase",
-      "sha": "40016f5cc5b1",
+      "sha": "e99e4d853a0e",
       "status": "success",
-      "version": "2.2.55+g7ec7d5"
+      "version": "2.2.57+g57dde6"
     },
     "node": {
       "chart": "node",
@@ -830,9 +830,9 @@
     },
     "openclaw": {
       "chart": "openclaw",
-      "sha": "60b528b9603a",
+      "sha": "6a19f218936c",
       "status": "success",
-      "version": "2026.12.1+g3e94a2"
+      "version": "2026.12.4+g1b321d"
     },
     "opengist": {
       "chart": "opengist",
@@ -968,9 +968,9 @@
     },
     "searxng": {
       "chart": "searxng",
-      "sha": "eaf05cce898f",
+      "sha": "4a2589711c27",
       "status": "success",
-      "version": "2026.12.4+gfd8a41"
+      "version": "2026.12.6+g582d8f"
     },
     "sentinel-dashboard": {
       "chart": "sentinel-dashboard",
@@ -992,9 +992,9 @@
     },
     "showdoc": {
       "chart": "showdoc",
-      "sha": "943e713dccec",
+      "sha": "0a0af3301f13",
       "status": "success",
-      "version": "3.9.8+ga56994"
+      "version": "3.9.9+ga63683"
     },
     "silo": {
       "chart": "silo",
@@ -1038,6 +1038,12 @@
       "status": "success",
       "version": "3.5.0+g29917f"
     },
+    "strata": {
+      "chart": "strata",
+      "sha": "d02459fe0877",
+      "status": "success",
+      "version": "0.2.28+cuda13"
+    },
     "sub2api": {
       "chart": "sub2api",
       "sha": "85df432830a0",
@@ -1064,9 +1070,9 @@
     },
     "teable": {
       "chart": "teable",
-      "sha": "1f4a53495a2d",
+      "sha": "0744106a7299",
       "status": "success",
-      "version": "0.0.0-d20261206.gd3187+gb9b1a9"
+      "version": "0.0.0-d20261208.g5caab+g980a93"
     },
     "teamspeak": {
       "chart": "teamspeak",
@@ -1100,15 +1106,15 @@
     },
     "twenty": {
       "chart": "twenty",
-      "sha": "4a4680e30f25",
+      "sha": "833061b4f58d",
       "status": "success",
-      "version": "2.68.1+g88bb99"
+      "version": "2.69.0+g0d5275"
     },
     "twikoo": {
       "chart": "twikoo",
-      "sha": "8420508f972b",
+      "sha": "685fdd806fc0",
       "status": "success",
-      "version": "2.0.19+gde474b"
+      "version": "2.0.20+gae53b4"
     },
     "typecho": {
       "chart": "typecho",
@@ -1255,5 +1261,5 @@
       "version": "4.19.4+g919904"
     }
   },
-  "upstream_sha": "54e31ce2d3bea66c780e12c001c8de8408e2f81e"
+  "upstream_sha": "cfa3b74b0fe592e4449b660ba37cf1214bb36d82"
 }

@@ -2,9 +2,9 @@ apiVersion: v2
 name: twenty
 description: Twenty (converted from 1Panel appstore)
 type: application
-version: 2.68.1+g88bb99
-appVersion: 2.68.1
+version: 2.69.0+g0d5275
+appVersion: 2.69.0
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
+  upstream/sha: cfa3b74b0fe592e4449b660ba37cf1214bb36d82

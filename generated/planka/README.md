@@ -2,7 +2,7 @@
 
 优雅的开源项目追踪
 
-- 上游: 1Panel-dev/appstore `apps/planka` @ `54e31ce2d3be`
+- 上游: 1Panel-dev/appstore `apps/planka` @ `cfa3b74b0fe5`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

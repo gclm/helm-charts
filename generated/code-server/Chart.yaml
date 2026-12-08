@@ -2,9 +2,9 @@ apiVersion: v2
 name: code-server
 description: code-server (converted from 1Panel appstore)
 type: application
-version: 4.146.0+g23da57
-appVersion: 4.146.0
+version: 4.149.0+g4c83eb
+appVersion: 4.149.0
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: 54e31ce2d3bea66c780e12c001c8de8408e2f81e
+  upstream/sha: cfa3b74b0fe592e4449b660ba37cf1214bb36d82
