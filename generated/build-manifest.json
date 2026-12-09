@@ -8,9 +8,9 @@
     },
     "adguardhome": {
       "chart": "adguardhome",
-      "sha": "73de8d3bccda",
+      "sha": "e729050b4aa1",
       "status": "success",
-      "version": "1.0.1+gdff558"
+      "version": "1.0.2+g33d022"
     },
     "adminer": {
       "chart": "adminer",
@@ -104,9 +104,9 @@
     },
     "browserless": {
       "chart": "browserless",
-      "sha": "f4f8b0c6fd23",
+      "sha": "9d273bfe5579",
       "status": "success",
-      "version": "2.65.0+gabe78a"
+      "version": "2.65.1+g552a0c"
     },
     "bytebase": {
       "chart": "bytebase",
@@ -536,15 +536,15 @@
     },
     "komga": {
       "chart": "komga",
-      "sha": "9c9a8e47f2e8",
+      "sha": "459796f6d07f",
       "status": "success",
-      "version": "1.30.2+ge898eb"
+      "version": "1.30.3+g273932"
     },
     "langbot": {
       "chart": "langbot",
-      "sha": "f486d6e1382c",
+      "sha": "a2e11dc3e48f",
       "status": "success",
-      "version": "4.12.0+g9692a4"
+      "version": "4.12.1+g0e68f6"
     },
     "langflow": {
       "chart": "langflow",
@@ -656,9 +656,9 @@
     },
     "metabase": {
       "chart": "metabase",
-      "sha": "a6ffb4cd9e1c",
+      "sha": "722e1746efe7",
       "status": "success",
-      "version": "0.65.8+g06b02c"
+      "version": "0.65.9+g7bb687"
     },
     "miniflux": {
       "chart": "miniflux",
@@ -1040,9 +1040,9 @@
     },
     "strata": {
       "chart": "strata",
-      "sha": "d02459fe0877",
+      "sha": "717dda52d8fa",
       "status": "success",
-      "version": "0.2.28+cuda13"
+      "version": "0.2.29+cuda13"
     },
     "sub2api": {
       "chart": "sub2api",
@@ -1070,9 +1070,9 @@
     },
     "teable": {
       "chart": "teable",
-      "sha": "0744106a7299",
+      "sha": "13cefb1298b1",
       "status": "success",
-      "version": "0.0.0-d20261208.g5caab+g980a93"
+      "version": "0.0.0-d20261209.g72801+ga53eaf"
     },
     "teamspeak": {
       "chart": "teamspeak",
@@ -1261,5 +1261,5 @@
       "version": "4.19.4+g919904"
     }
   },
-  "upstream_sha": "cfa3b74b0fe592e4449b660ba37cf1214bb36d82"
+  "upstream_sha": "8a9b767e12693dcb1ac73ffdf5a27ae5cbd057e7"
 }

@@ -2,7 +2,7 @@
 
 高性能可观测性数据管道
 
-- 上游: 1Panel-dev/appstore `apps/vector` @ `cfa3b74b0fe5`
+- 上游: 1Panel-dev/appstore `apps/vector` @ `8a9b767e1269`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

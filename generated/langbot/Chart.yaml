@@ -2,9 +2,9 @@ apiVersion: v2
 name: langbot
 description: LangBot (converted from 1Panel appstore)
 type: application
-version: 4.12.0+g9692a4
-appVersion: 4.12.0
+version: 4.12.1+g0e68f6
+appVersion: 4.12.1
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: cfa3b74b0fe592e4449b660ba37cf1214bb36d82
+  upstream/sha: 8a9b767e12693dcb1ac73ffdf5a27ae5cbd057e7

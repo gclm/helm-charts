@@ -2,9 +2,9 @@ apiVersion: v2
 name: adguardhome
 description: AdGuardHome (converted from 1Panel appstore)
 type: application
-version: 1.0.1+gdff558
-appVersion: 1.0.1
+version: 1.0.2+g33d022
+appVersion: 1.0.2
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: cfa3b74b0fe592e4449b660ba37cf1214bb36d82
+  upstream/sha: 8a9b767e12693dcb1ac73ffdf5a27ae5cbd057e7
