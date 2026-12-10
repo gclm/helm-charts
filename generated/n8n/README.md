@@ -2,7 +2,7 @@
 
 具有原生 AI 能力的 Fair-code 工作流自动化平台
 
-- 上游: 1Panel-dev/appstore `apps/n8n` @ `8a9b767e1269`
+- 上游: 1Panel-dev/appstore `apps/n8n` @ `f3070c75fec9`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

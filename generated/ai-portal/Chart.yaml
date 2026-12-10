@@ -2,9 +2,9 @@ apiVersion: v2
 name: ai-portal
 description: 1Panel AI 门户 (converted from 1Panel appstore)
 type: application
-version: 2.1.1+g2f1c57
-appVersion: 2.1.1
+version: 2.1.2+g23bcb5
+appVersion: 2.1.2
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: 8a9b767e12693dcb1ac73ffdf5a27ae5cbd057e7
+  upstream/sha: f3070c75fec9ad54826b0abc05b0c5f82725e2af

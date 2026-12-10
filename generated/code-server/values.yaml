@@ -30,7 +30,7 @@ services:
     image:
       registry: ''
       repository: linuxserver/code-server
-      tag: 4.149.0
+      tag: 4.149.1
     port: 8443
     volumeMounts:
     - mountPath: /config

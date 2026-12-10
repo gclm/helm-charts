@@ -2,7 +2,7 @@
 
 Nous Research 开源的自托管 AI 智能体
 
-- 上游: 1Panel-dev/appstore `apps/hermes-agent` @ `8a9b767e1269`
+- 上游: 1Panel-dev/appstore `apps/hermes-agent` @ `f3070c75fec9`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

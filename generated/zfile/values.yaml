@@ -20,7 +20,7 @@ services:
     image:
       registry: ''
       repository: zhaojun1998/zfile
-      tag: 5.1.2
+      tag: 5.1.3
     port: 8080
     volumeMounts:
     - mountPath: /root/.zfile-v4/db

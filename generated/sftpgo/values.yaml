@@ -35,7 +35,7 @@ services:
     image:
       registry: ''
       repository: drakkan/sftpgo
-      tag: v2.7.6-alpine
+      tag: v2.8.0-alpine
     port: 8080
     volumeMounts:
     - mountPath: /srv/sftpgo

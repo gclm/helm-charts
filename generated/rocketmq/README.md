@@ -2,7 +2,7 @@
 
 云原生消息传递和流媒体平台
 
-- 上游: 1Panel-dev/appstore `apps/rocketmq` @ `8a9b767e1269`
+- 上游: 1Panel-dev/appstore `apps/rocketmq` @ `f3070c75fec9`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

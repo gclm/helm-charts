@@ -14,7 +14,7 @@ services:
     image:
       registry: ''
       repository: grafana/grafana
-      tag: 13.3.2
+      tag: 13.4.0
     port: 3000
     volumeMounts:
     - mountPath: /var/lib/grafana
