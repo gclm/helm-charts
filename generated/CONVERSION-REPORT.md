@@ -9,7 +9,7 @@
 - adguardhome -> chart adguardhome (1.0.2+g33d022) sha:e729050b4aa1
 - adminer -> chart adminer (6.3.2+standalone) sha:a3469a0dd2d8
 - affine -> chart affine (0.27.4+ge9b32d) sha:9f261fc33ac8
-- ai-gateway -> chart ai-gateway (1.8.2+postgres) sha:766122c60e36
+- ai-gateway -> chart ai-gateway (1.8.2+gc174b2) sha:9895b06c5e6e
 - ai-portal -> chart ai-portal (2.1.2+g23bcb5) sha:6a0134e4c556
 - alist -> chart alist (3.66.0+g548b56) sha:f0b0bae5d88e
 - answer -> chart answer (2.0.3+g9922f3) sha:6f314a38d204
@@ -56,7 +56,7 @@
 - dosgame -> chart dosgame (3.9.6+gdd4d47) sha:5a53f52a5692
 - dotnet -> chart dotnet (11.0.0+g2a45a3) sha:ee852a4cd829
 - drawio -> chart drawio (32.8.3+gafbff3) sha:fbb5d04e4353
-- dvwa -> chart dvwa (0.0.0-d20261118.g61167+g6c2b17) sha:506e033b60c5
+- dvwa -> chart dvwa (0.0.0-d20261211.g563ed+gdcb24b) sha:2c1e20168519
 - easyimage2 -> chart easyimage2 (2.8.7+gfa0df5) sha:42aab59dd658
 - emqx -> chart emqx (6.3.3+g20cbd8) sha:ab5e8312c5fb
 - excalidraw -> chart excalidraw (0.0.0-d20261015.gf7ee1+ge87211) sha:8c0c97ca70c8
@@ -183,7 +183,7 @@
 - sun-panel -> chart sun-panel (2.0.2+g3cade5) sha:7916d33c31aa
 - synapse -> chart synapse (1.167.0+g3c8be6) sha:ca762f88f4cf
 - tailchat -> chart tailchat (1.11.23+g8d10d0) sha:b29d6cbdfa61
-- teable -> chart teable (0.0.0-d20261210.ge4eca+g962483) sha:20642673dc31
+- teable -> chart teable (0.0.0-d20261211.gcb566+g94410b) sha:2eaf1ec0123d
 - teamspeak -> chart teamspeak (3.13.9+ga5c570) sha:da7ee0044b6c
 - tinyrdm -> chart tinyrdm (1.2.7+g020cb1) sha:ae67c25bf151
 - tomcat -> chart tomcat (10.1.43+gea077f) sha:0ce6190ee15e
