@@ -2,9 +2,9 @@ apiVersion: v2
 name: ollama
 description: Ollama (converted from 1Panel appstore)
 type: application
-version: 0.40.21+g4327e3
-appVersion: 0.40.21
+version: 0.40.22+ge6766f
+appVersion: 0.40.22
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: f3070c75fec9ad54826b0abc05b0c5f82725e2af
+  upstream/sha: 4cdb58e43a2c082ff1ee4f96e80912152ca17fdf

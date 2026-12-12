@@ -2,9 +2,9 @@ apiVersion: v2
 name: nextcloud
 description: Nextcloud (converted from 1Panel appstore)
 type: application
-version: 35.0.3+g83a620
-appVersion: 35.0.3
+version: 35.0.4+g7225f1
+appVersion: 35.0.4
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: f3070c75fec9ad54826b0abc05b0c5f82725e2af
+  upstream/sha: 4cdb58e43a2c082ff1ee4f96e80912152ca17fdf

@@ -30,7 +30,7 @@ services:
     image:
       registry: ''
       repository: cloudreve/cloudreve
-      tag: 4.19.1
+      tag: 4.20.0
     port: 5212
     volumeMounts:
     - mountPath: /cloudreve/data

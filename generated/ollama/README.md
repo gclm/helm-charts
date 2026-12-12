@@ -2,7 +2,7 @@
 
 快速部署并开始使用 Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma 等多种模型
 
-- 上游: 1Panel-dev/appstore `apps/ollama` @ `f3070c75fec9`
+- 上游: 1Panel-dev/appstore `apps/ollama` @ `4cdb58e43a2c`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

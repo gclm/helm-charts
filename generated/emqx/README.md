@@ -2,7 +2,7 @@
 
 适用于 IoT、IIoT 和联网车辆的最具可扩展性的开源 MQTT 代理
 
-- 上游: 1Panel-dev/appstore `apps/emqx` @ `f3070c75fec9`
+- 上游: 1Panel-dev/appstore `apps/emqx` @ `4cdb58e43a2c`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 
