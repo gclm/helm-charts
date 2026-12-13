@@ -183,7 +183,7 @@
 - sun-panel -> chart sun-panel (2.0.2+g3cade5) sha:7916d33c31aa
 - synapse -> chart synapse (1.167.0+g3c8be6) sha:ca762f88f4cf
 - tailchat -> chart tailchat (1.11.23+g8d10d0) sha:b29d6cbdfa61
-- teable -> chart teable (0.0.0-d20261212.ged1bc+geb6aa2) sha:ab749b0a03bc
+- teable -> chart teable (0.0.0-d20261213.g0ac0c+gcc9120) sha:a46703366168
 - teamspeak -> chart teamspeak (3.13.9+ga5c570) sha:da7ee0044b6c
 - tinyrdm -> chart tinyrdm (1.2.7+g020cb1) sha:ae67c25bf151
 - tomcat -> chart tomcat (10.1.43+gea077f) sha:0ce6190ee15e
