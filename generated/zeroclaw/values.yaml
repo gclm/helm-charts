@@ -20,7 +20,7 @@ services:
     image:
       registry: ghcr.io
       repository: zeroclaw-labs/zeroclaw
-      tag: v0.9.0
+      tag: v0.9.1
     port: 42617
     volumeMounts:
     - mountPath: /zeroclaw-data

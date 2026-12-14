@@ -2,7 +2,7 @@
 
 人人可用的开源 BI 工具
 
-- 上游: 1Panel-dev/appstore `apps/dataease` @ `4cdb58e43a2c`
+- 上游: 1Panel-dev/appstore `apps/dataease` @ `ed76a786cd57`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

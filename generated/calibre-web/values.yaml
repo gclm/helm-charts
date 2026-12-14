@@ -28,7 +28,7 @@ services:
     image:
       registry: ''
       repository: linuxserver/calibre-web
-      tag: 0.6.27
+      tag: 5.33.2
     port: 8083
     volumeMounts:
     - mountPath: /config

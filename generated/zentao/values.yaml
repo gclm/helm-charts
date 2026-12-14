@@ -16,7 +16,7 @@ services:
     image:
       registry: hub.zentao.net
       repository: app/zentao
-      tag: '22.7'
+      tag: '23.0'
     port: 80
     volumeMounts:
     - mountPath: /data
