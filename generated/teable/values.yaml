@@ -22,7 +22,7 @@ services:
     - name: PANEL_APP_PORT_HTTP
       valueFromEnv: PANEL_APP_PORT_HTTP
     image:
-      digest: sha256:be7c002ecb7048baf1d65c26da006ef25dcf490fcfb14b57efb3ab21b3f6d802
+      digest: sha256:f83e60106b92320a6f69ac437be8ae1a3f39c4013e754b2ab2e644838f7345fa
       registry: ghcr.io
       repository: teableio/teable
       tag: null

@@ -2,9 +2,9 @@ apiVersion: v2
 name: comfyui
 description: ComfyUI (converted from 1Panel appstore)
 type: application
-version: 0.33.1+g3d6591
-appVersion: 0.33.1
+version: 0.48.0+gf869b7
+appVersion: 0.48.0
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: ed76a786cd5788d48f83486279b5b3111acb901f
+  upstream/sha: 18314caa8116f36329ca74ad321f9e378c3fbd33
