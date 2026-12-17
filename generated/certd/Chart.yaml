@@ -2,9 +2,9 @@ apiVersion: v2
 name: certd
 description: Certd (converted from 1Panel appstore)
 type: application
-version: 1.47.2+g1229aa
-appVersion: 1.47.2
+version: 1.48.0+g64d53a
+appVersion: 1.48.0
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: 4960ab907466bde8add77fae8c41f5fe7acf88b5
+  upstream/sha: f0efcdfec84060837ec748954d3e011eb522725e

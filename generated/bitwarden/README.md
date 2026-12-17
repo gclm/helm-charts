@@ -2,7 +2,7 @@
 
 开源的密码管理服务
 
-- 上游: 1Panel-dev/appstore `apps/bitwarden` @ `4960ab907466`
+- 上游: 1Panel-dev/appstore `apps/bitwarden` @ `f0efcdfec840`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

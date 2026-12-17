@@ -2,7 +2,7 @@
 
 基于 Web 的多语言 IMAP 邮件客户端
 
-- 上游: 1Panel-dev/appstore `apps/roundcube` @ `4960ab907466`
+- 上游: 1Panel-dev/appstore `apps/roundcube` @ `f0efcdfec840`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

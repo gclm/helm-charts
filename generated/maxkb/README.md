@@ -2,7 +2,7 @@
 
 强大易用的企业级智能体平台
 
-- 上游: 1Panel-dev/appstore `apps/maxkb` @ `4960ab907466`
+- 上游: 1Panel-dev/appstore `apps/maxkb` @ `f0efcdfec840`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

@@ -1,4 +1,10 @@
-configMaps: {}
+configMaps:
+  conf:
+    data:
+      webapp.yaml: "webapp:\n  enabled: true\n  host: 0.0.0.0\n  port: 9119\n"
+    mounts:
+    - mountPath: /etc/hermes/config.yaml
+      subPath: webapp.yaml
 env:
   PANEL_APP_PORT_HTTP: 9119
 persistence:
@@ -14,15 +20,11 @@ services:
     - name: HERMES_HOME
       value: /opt/data
     - name: HERMES_DASHBOARD
-      value: '1'
-    - name: HERMES_DASHBOARD_HOST
-      value: 0.0.0.0
+      value: '0'
     - name: HERMES_DASHBOARD_BASIC_AUTH_USERNAME
       value: ${HERMES_DASHBOARD_USERNAME:-admin}
     - name: HERMES_DASHBOARD_BASIC_AUTH_PASSWORD
-      value: ${HERMES_DASHBOARD_PASSWORD:-changeme}
-    - name: HERMES_DASHBOARD_PORT
-      value: '9119'
+      value: ${HERMES_DASHBOARD_PASSWORD:?Set the Hermes Agent password}
     - name: TERM
       value: xterm-256color
     - name: PANEL_APP_PORT_HTTP
@@ -30,8 +32,11 @@ services:
     image:
       registry: ''
       repository: 1panel/hermes-agent
-      tag: 1.0.4
+      tag: 1.0.6
     port: 9119
     volumeMounts:
     - mountPath: /opt/data
       name: vol-data
+    - mountPath: /etc/hermes/config.yaml
+      name: conf
+      subPath: webapp.yaml

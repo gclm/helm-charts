@@ -2,9 +2,9 @@ apiVersion: v2
 name: logstash
 description: Logstash (converted from 1Panel appstore)
 type: application
-version: 9.5.7+ge73305
-appVersion: 9.5.7
+version: 9.5.8+gac77eb
+appVersion: 9.5.8
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: 4960ab907466bde8add77fae8c41f5fe7acf88b5
+  upstream/sha: f0efcdfec84060837ec748954d3e011eb522725e

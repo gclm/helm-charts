@@ -2,7 +2,7 @@
 
 一处管理所有 Agent 的模型与供应商的 AI 网关。
 
-- 上游: 1Panel-dev/appstore `apps/magpie` @ `4960ab907466`
+- 上游: 1Panel-dev/appstore `apps/magpie` @ `f0efcdfec840`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

@@ -2,7 +2,7 @@
 
 面向 Elasticsearch 的数据分析与可视化平台
 
-- 上游: 1Panel-dev/appstore `apps/kibana` @ `4960ab907466`
+- 上游: 1Panel-dev/appstore `apps/kibana` @ `f0efcdfec840`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

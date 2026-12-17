@@ -2,9 +2,9 @@ apiVersion: v2
 name: dbx
 description: DBX (converted from 1Panel appstore)
 type: application
-version: 0.6.82+gcc63a9
-appVersion: 0.6.82
+version: 0.6.83+g0b5691
+appVersion: 0.6.83
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: 4960ab907466bde8add77fae8c41f5fe7acf88b5
+  upstream/sha: f0efcdfec84060837ec748954d3e011eb522725e

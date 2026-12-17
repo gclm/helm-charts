@@ -2,7 +2,7 @@
 
 聚合多个搜索服务结果的元搜索引擎。
 
-- 上游: 1Panel-dev/appstore `apps/searxng` @ `4960ab907466`
+- 上游: 1Panel-dev/appstore `apps/searxng` @ `f0efcdfec840`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 
