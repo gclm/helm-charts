@@ -65,7 +65,7 @@ services:
     image:
       registry: ''
       repository: couchdb
-      tag: 3.5.3
+      tag: 3.5.4
     port: 5984
     volumeMounts:
     - mountPath: /opt/couchdb/data

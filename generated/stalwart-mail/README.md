@@ -2,7 +2,7 @@
 
 安全且现代的一体化邮件服务器
 
-- 上游: 1Panel-dev/appstore `apps/stalwart-mail` @ `18314caa8116`
+- 上游: 1Panel-dev/appstore `apps/stalwart-mail` @ `4960ab907466`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

@@ -26,9 +26,9 @@
     },
     "ai-gateway": {
       "chart": "ai-gateway",
-      "sha": "9895b06c5e6e",
+      "sha": "766122c60e36",
       "status": "success",
-      "version": "1.8.2+gc174b2"
+      "version": "1.8.2+postgres"
     },
     "ai-portal": {
       "chart": "ai-portal",
@@ -62,9 +62,9 @@
     },
     "astrbot": {
       "chart": "astrbot",
-      "sha": "b5898392193f",
+      "sha": "fc7f724e0fbb",
       "status": "success",
-      "version": "4.30.4+g856517"
+      "version": "4.30.5+g683e7d"
     },
     "audiobookshelf": {
       "chart": "audiobookshelf",
@@ -158,9 +158,9 @@
     },
     "cliproxyapi": {
       "chart": "cliproxyapi",
-      "sha": "1f15d8fb1003",
+      "sha": "720a486493ac",
       "status": "success",
-      "version": "8.1.27+g15a616"
+      "version": "8.1.28+gc69efd"
     },
     "cloudbeaver": {
       "chart": "cloudbeaver",
@@ -248,15 +248,15 @@
     },
     "dbx": {
       "chart": "dbx",
-      "sha": "f4bb1cb8bdf5",
+      "sha": "6b26cfe41dc6",
       "status": "success",
-      "version": "0.6.81+g6d1234"
+      "version": "0.6.82+gcc63a9"
     },
     "deepseek-harness": {
       "chart": "deepseek-harness",
-      "sha": "b977a4547fce",
+      "sha": "2fdfe7745849",
       "status": "success",
-      "version": "0.3.0+rc.2"
+      "version": "0.3.0+rc.3"
     },
     "discourse": {
       "chart": "discourse",
@@ -494,9 +494,9 @@
     },
     "keycloak": {
       "chart": "keycloak",
-      "sha": "f698f9b9b7f2",
+      "sha": "aa1e4f8352a5",
       "status": "success",
-      "version": "26.8.2+gfb86f7"
+      "version": "26.8.3+gcd6569"
     },
     "kibana": {
       "chart": "kibana",
@@ -542,15 +542,15 @@
     },
     "langbot": {
       "chart": "langbot",
-      "sha": "a685c983a8ff",
+      "sha": "7a2dda6857b7",
       "status": "success",
-      "version": "4.12.2+gf12e40"
+      "version": "4.12.3+g391ef3"
     },
     "langflow": {
       "chart": "langflow",
-      "sha": "55d8849ec72d",
+      "sha": "820f26c18daf",
       "status": "success",
-      "version": "1.14.0+gb71e9e"
+      "version": "1.14.1+g129fb4"
     },
     "laya-server": {
       "chart": "laya-server",
@@ -620,9 +620,9 @@
     },
     "mattermost": {
       "chart": "mattermost",
-      "sha": "8e88aba0b61e",
+      "sha": "dde051c341d8",
       "status": "success",
-      "version": "12.2.0+gc84eea"
+      "version": "12.2.1+g9aa0a0"
     },
     "maxkb": {
       "chart": "maxkb",
@@ -656,9 +656,9 @@
     },
     "metabase": {
       "chart": "metabase",
-      "sha": "1fdaf359a685",
+      "sha": "5afb0f8bab1d",
       "status": "success",
-      "version": "0.65.10+gc8cb5c"
+      "version": "0.66.1+g9a3d34"
     },
     "miniflux": {
       "chart": "miniflux",
@@ -704,9 +704,9 @@
     },
     "nats": {
       "chart": "nats",
-      "sha": "921d3e44a3ac",
+      "sha": "5490822affb7",
       "status": "success",
-      "version": "2.15.3+g4c2916"
+      "version": "2.15.4+g2e8882"
     },
     "navidrome": {
       "chart": "navidrome",
@@ -752,9 +752,9 @@
     },
     "nocobase": {
       "chart": "nocobase",
-      "sha": "44a3b37d1bf7",
+      "sha": "c241fa28c1c8",
       "status": "success",
-      "version": "2.2.59+ge8725d"
+      "version": "2.2.60+ge7c065"
     },
     "node": {
       "chart": "node",
@@ -782,9 +782,9 @@
     },
     "obsidian_livesync": {
       "chart": "obsidian-livesync",
-      "sha": "1ebca04041c4",
+      "sha": "d1f0166764ea",
       "status": "success",
-      "version": "3.5.3+g9a0134"
+      "version": "3.5.4+gb19c30"
     },
     "octop": {
       "chart": "octop",
@@ -830,9 +830,9 @@
     },
     "openclaw": {
       "chart": "openclaw",
-      "sha": "6f7288788fea",
+      "sha": "82dfc7ce7254",
       "status": "success",
-      "version": "2026.12.11+g3758a5"
+      "version": "2026.12.12+g1e76b1"
     },
     "opengist": {
       "chart": "opengist",
@@ -1040,9 +1040,9 @@
     },
     "strata": {
       "chart": "strata",
-      "sha": "74b428267e7b",
+      "sha": "1af6bc3bd869",
       "status": "success",
-      "version": "0.2.31+cuda13"
+      "version": "0.2.32+cuda13"
     },
     "sub2api": {
       "chart": "sub2api",
@@ -1166,9 +1166,9 @@
     },
     "wallos": {
       "chart": "wallos",
-      "sha": "90b26a8fd7b1",
+      "sha": "38bcaad92f57",
       "status": "success",
-      "version": "6.1.1+g541ac0"
+      "version": "6.2.0+ga8aa57"
     },
     "web-check": {
       "chart": "web-check",
@@ -1184,9 +1184,9 @@
     },
     "wikijs": {
       "chart": "wikijs",
-      "sha": "c44127a3c043",
+      "sha": "3b91d665d89f",
       "status": "success",
-      "version": "3.10.0+g62599b"
+      "version": "3.10.1+g7fd22e"
     },
     "wordpress": {
       "chart": "wordpress",
@@ -1261,5 +1261,5 @@
       "version": "4.19.4+g919904"
     }
   },
-  "upstream_sha": "18314caa8116f36329ca74ad321f9e378c3fbd33"
+  "upstream_sha": "4960ab907466bde8add77fae8c41f5fe7acf88b5"
 }

@@ -2,9 +2,9 @@ apiVersion: v2
 name: metabase
 description: Metabase (converted from 1Panel appstore)
 type: application
-version: 0.65.10+gc8cb5c
-appVersion: 0.65.10
+version: 0.66.1+g9a3d34
+appVersion: 0.66.1
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: 18314caa8116f36329ca74ad321f9e378c3fbd33
+  upstream/sha: 4960ab907466bde8add77fae8c41f5fe7acf88b5
