@@ -2,7 +2,7 @@
 
 通过兼容的 API 接口访问 AI 服务商的代理服务。
 
-- 上游: 1Panel-dev/appstore `apps/cliproxyapi` @ `f0efcdfec840`
+- 上游: 1Panel-dev/appstore `apps/cliproxyapi` @ `e905f5e0b362`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

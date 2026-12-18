@@ -2,7 +2,7 @@
 
 开源安全团队协作平台
 
-- 上游: 1Panel-dev/appstore `apps/mattermost` @ `f0efcdfec840`
+- 上游: 1Panel-dev/appstore `apps/mattermost` @ `e905f5e0b362`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

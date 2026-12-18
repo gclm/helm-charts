@@ -2,9 +2,9 @@ apiVersion: v2
 name: meilisearch
 description: MeiliSearch (converted from 1Panel appstore)
 type: application
-version: 1.60.1+gbbcc41
-appVersion: 1.60.1
+version: 1.60.2+ge7407d
+appVersion: 1.60.2
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: f0efcdfec84060837ec748954d3e011eb522725e
+  upstream/sha: e905f5e0b36272b1a59d8a1c861d466ef20cd722
