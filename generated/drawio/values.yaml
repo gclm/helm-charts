@@ -11,6 +11,6 @@ services:
     image:
       registry: ''
       repository: jgraph/drawio
-      tag: 32.8.8
+      tag: 33.0.6
     port: 8080
     volumeMounts: []

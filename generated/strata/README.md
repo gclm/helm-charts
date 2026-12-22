@@ -2,7 +2,7 @@
 
 可在有限显存下运行大语言模型的本地推理引擎
 
-- 上游: 1Panel-dev/appstore `apps/strata` @ `e905f5e0b362`
+- 上游: 1Panel-dev/appstore `apps/strata` @ `77f100935adc`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

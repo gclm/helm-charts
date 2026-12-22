@@ -14,7 +14,7 @@ services:
     image:
       registry: ''
       repository: apache/answer
-      tag: 2.0.3
+      tag: 2.0.4
     port: 80
     volumeMounts:
     - mountPath: /data
