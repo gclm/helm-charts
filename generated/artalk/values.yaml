@@ -26,7 +26,7 @@ services:
     image:
       registry: ''
       repository: artalk/artalk-go
-      tag: '2.10'
+      tag: '2.11'
     port: 23366
     volumeMounts:
     - mountPath: /data

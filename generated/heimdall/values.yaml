@@ -21,7 +21,7 @@ services:
     image:
       registry: ''
       repository: linuxserver/heimdall
-      tag: 2.8.6
+      tag: 2.8.7
     port: 80
     volumeMounts:
     - mountPath: /config

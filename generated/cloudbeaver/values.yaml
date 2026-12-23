@@ -14,7 +14,7 @@ services:
     image:
       registry: ''
       repository: dbeaver/cloudbeaver
-      tag: 26.3.0
+      tag: 26.3.1
     port: 8978
     volumeMounts:
     - mountPath: /opt/cloudbeaver/workspace

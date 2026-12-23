@@ -2,7 +2,7 @@
 
 用于分析任何网站的多合一 OSINT 工具
 
-- 上游: 1Panel-dev/appstore `apps/web-check` @ `77f100935adc`
+- 上游: 1Panel-dev/appstore `apps/web-check` @ `5a5eda2f786d`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

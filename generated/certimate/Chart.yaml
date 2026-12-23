@@ -2,9 +2,9 @@ apiVersion: v2
 name: certimate
 description: Certimate (converted from 1Panel appstore)
 type: application
-version: 0.4.41+g3318be
-appVersion: 0.4.41
+version: 0.4.42+g82e477
+appVersion: 0.4.42
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: 77f100935adcd418c94da2045911351fbe16ac84
+  upstream/sha: 5a5eda2f786d72aa4e5013e198d81d7afa28a514

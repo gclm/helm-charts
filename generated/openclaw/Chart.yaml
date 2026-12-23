@@ -2,9 +2,9 @@ apiVersion: v2
 name: openclaw
 description: OpenClaw (converted from 1Panel appstore)
 type: application
-version: 2026.12.16+g5497bf
-appVersion: 2026.12.16
+version: 2026.12.17+gcbb184
+appVersion: 2026.12.17
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: 77f100935adcd418c94da2045911351fbe16ac84
+  upstream/sha: 5a5eda2f786d72aa4e5013e198d81d7afa28a514

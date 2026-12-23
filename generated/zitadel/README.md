@@ -2,7 +2,7 @@
 
 开源的身份与访问管理（IAM）平台
 
-- 上游: 1Panel-dev/appstore `apps/zitadel` @ `77f100935adc`
+- 上游: 1Panel-dev/appstore `apps/zitadel` @ `5a5eda2f786d`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

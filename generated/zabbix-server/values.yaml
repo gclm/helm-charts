@@ -15,7 +15,7 @@ services:
     image:
       registry: ''
       repository: zabbix/zabbix-java-gateway
-      tag: alpine-latest
+      tag: alpine-7.4.5
     volumeMounts: []
   zabbix-server-mysql:
     env:
@@ -54,6 +54,6 @@ services:
     image:
       registry: ''
       repository: zabbix/zabbix-web-nginx-mysql
-      tag: alpine-latest
+      tag: alpine-7.4.5
     port: 8080
     volumeMounts: []
