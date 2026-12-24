@@ -20,7 +20,7 @@ services:
     image:
       registry: ''
       repository: unclecode/crawl4ai
-      tag: 0.9.6
+      tag: 0.9.7
     port: 11235
     probe:
       exec: CMD curl -f http://localhost:11235/health

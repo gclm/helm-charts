@@ -22,7 +22,7 @@ services:
     image:
       registry: public.ecr.aws
       repository: zinclabs/openobserve
-      tag: v1.2.0
+      tag: v1.3.0
     port: 5080
     volumeMounts:
     - mountPath: /data

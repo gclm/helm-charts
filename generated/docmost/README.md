@@ -2,7 +2,7 @@
 
 开源协作 wiki 与文档软件
 
-- 上游: 1Panel-dev/appstore `apps/docmost` @ `5a5eda2f786d`
+- 上游: 1Panel-dev/appstore `apps/docmost` @ `a6c6e1301b35`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 
