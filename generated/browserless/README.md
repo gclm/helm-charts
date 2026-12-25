@@ -2,7 +2,7 @@
 
 在 Docker 中部署无头浏览器
 
-- 上游: 1Panel-dev/appstore `apps/browserless` @ `a6c6e1301b35`
+- 上游: 1Panel-dev/appstore `apps/browserless` @ `df449568624a`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

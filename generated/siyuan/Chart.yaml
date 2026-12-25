@@ -2,9 +2,9 @@ apiVersion: v2
 name: siyuan
 description: 思源笔记 (converted from 1Panel appstore)
 type: application
-version: 3.9.0+g454b28
-appVersion: 3.9.0
+version: 3.9.1+g8e5f5c
+appVersion: 3.9.1
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: a6c6e1301b3590c5ca7fa817c105decb11fff158
+  upstream/sha: df449568624a748ddaa15e236240065c69388c0c

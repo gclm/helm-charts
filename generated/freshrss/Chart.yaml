@@ -2,9 +2,9 @@ apiVersion: v2
 name: freshrss
 description: FreshRSS (converted from 1Panel appstore)
 type: application
-version: 1.31.0+g286bb1
-appVersion: 1.31.0
+version: 1.31.1+g10ad43
+appVersion: 1.31.1
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: a6c6e1301b3590c5ca7fa817c105decb11fff158
+  upstream/sha: df449568624a748ddaa15e236240065c69388c0c

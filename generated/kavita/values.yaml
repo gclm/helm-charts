@@ -1,0 +1,21 @@
+configMaps: {}
+env:
+  PANEL_APP_PORT_HTTP: 5000
+persistence: {}
+secrets: {}
+services:
+  kavita:
+    env:
+    - name: PANEL_APP_PORT_HTTP
+      valueFromEnv: PANEL_APP_PORT_HTTP
+    image:
+      registry: ''
+      repository: jvmilazz0/kavita
+      tag: 0.9.2
+    port: 5000
+    probe:
+      exec: curl -fsS http://localhost:5000/api/health || exit 1
+      intervalSeconds: 30
+      retries: 3
+      timeoutSeconds: 15
+    volumeMounts: []

@@ -1,0 +1,32 @@
+configMaps: {}
+env:
+  MCP_AUTH_TOKEN: ''
+  PANEL_ACCESS_TOKEN: ''
+  PANEL_APP_PORT_HTTP: 16082
+  PANEL_HOST: ''
+persistence: {}
+secrets: {}
+services:
+  mcp:
+    command:
+    - --mode=legacy
+    - --transport=streamable-http
+    - --addr=http://0.0.0.0:8000
+    - --allow-remote-http
+    env:
+    - name: PANEL_HOST
+      valueFromEnv: PANEL_HOST
+    - name: PANEL_ACCESS_TOKEN
+      valueFromEnv: PANEL_ACCESS_TOKEN
+    - name: MCP_AUTH_TOKEN
+      valueFromEnv: MCP_AUTH_TOKEN
+    - name: MCP_ACCESS_LEVEL
+      value: full
+    - name: PANEL_APP_PORT_HTTP
+      valueFromEnv: PANEL_APP_PORT_HTTP
+    image:
+      registry: ''
+      repository: 1panel/mcp-server
+      tag: v2.0.2
+    port: 8000
+    volumeMounts: []

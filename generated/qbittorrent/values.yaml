@@ -30,7 +30,7 @@ services:
     image:
       registry: ''
       repository: linuxserver/qbittorrent
-      tag: 5.3.1
+      tag: 5.3.2
     volumeMounts:
     - mountPath: /downloads
       name: vol-data

@@ -2,9 +2,9 @@ apiVersion: v2
 name: ghost
 description: Ghost (converted from 1Panel appstore)
 type: application
-version: 6.85.0+gb09a5f
-appVersion: 6.85.0
+version: 6.85.1+gd2734d
+appVersion: 6.85.1
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: a6c6e1301b3590c5ca7fa817c105decb11fff158
+  upstream/sha: df449568624a748ddaa15e236240065c69388c0c

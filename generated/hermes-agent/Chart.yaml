@@ -2,9 +2,9 @@ apiVersion: v2
 name: hermes-agent
 description: Hermes Agent (converted from 1Panel appstore)
 type: application
-version: 1.1.0+g5d1ee9
-appVersion: 1.1.0
+version: 1.1.1+gea7a6e
+appVersion: 1.1.1
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: a6c6e1301b3590c5ca7fa817c105decb11fff158
+  upstream/sha: df449568624a748ddaa15e236240065c69388c0c

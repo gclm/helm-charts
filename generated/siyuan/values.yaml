@@ -28,7 +28,7 @@ services:
     image:
       registry: ''
       repository: b3log/siyuan
-      tag: v3.9.0
+      tag: v3.9.1
     port: 6806
     volumeMounts:
     - mountPath: /siyuan/workspace

@@ -2,7 +2,7 @@
 
 兼容 S3 协议的开源分布式对象存储系统
 
-- 上游: 1Panel-dev/appstore `apps/rustfs` @ `a6c6e1301b35`
+- 上游: 1Panel-dev/appstore `apps/rustfs` @ `df449568624a`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

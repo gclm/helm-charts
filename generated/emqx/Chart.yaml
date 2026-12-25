@@ -2,9 +2,9 @@ apiVersion: v2
 name: emqx
 description: EMQX (converted from 1Panel appstore)
 type: application
-version: 6.3.3+g20cbd8
-appVersion: 6.3.3
+version: 6.3.4+g8ff69c
+appVersion: 6.3.4
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: a6c6e1301b3590c5ca7fa817c105decb11fff158
+  upstream/sha: df449568624a748ddaa15e236240065c69388c0c

@@ -1,0 +1,10 @@
+apiVersion: v2
+name: app-1panel-mcp
+description: 1Panel MCP (converted from 1Panel appstore)
+type: application
+version: 2.0.2+gb426f6
+appVersion: 2.0.2
+annotations:
+  license: GPL-3.0 (inherited from 1Panel-dev/appstore)
+  source: https://github.com/1Panel-dev/appstore
+  upstream/sha: df449568624a748ddaa15e236240065c69388c0c

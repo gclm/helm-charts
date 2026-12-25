@@ -2,9 +2,9 @@ apiVersion: v2
 name: mailserver
 description: Mailserver (converted from 1Panel appstore)
 type: application
-version: 17.0.0+gae3845
-appVersion: 17.0.0
+version: 18.0.1+g2aec69
+appVersion: 18.0.1
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: a6c6e1301b3590c5ca7fa817c105decb11fff158
+  upstream/sha: df449568624a748ddaa15e236240065c69388c0c
