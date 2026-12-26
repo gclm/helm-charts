@@ -79,7 +79,7 @@
 - halo -> chart halo (2.28.1+g6648f6) sha:73f1ffdea371
 - heimdall -> chart heimdall (2.8.8+gaa4e7f) sha:36484a23e41b
 - hermes-agent -> chart hermes-agent (1.1.1+gea7a6e) sha:32e50a1a0630
-- huginn -> chart huginn (2026.12.25+g061322) sha:fcf2c3b39237
+- huginn -> chart huginn (2026.12.26+gb34ee1) sha:8e8df859e0ba
 - it-tools -> chart it-tools (2024.10.22+7ca5933) sha:7a60cbff907a
 - jaeger -> chart jaeger (1.76.0+g64f10b) sha:9d5e4c48438d
 - java -> chart java (25.0.0+gada50e) sha:cee3765a6c73
