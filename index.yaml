@@ -7,9 +7,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.0.3
-    created: "2026-12-26T23:28:31.894184637Z"
+    created: "2026-12-27T23:35:05.870019529Z"
     description: AdGuardHome (converted from 1Panel appstore)
-    digest: 9dcad6d4a380c362b8cde92e022063da411b459221e1fb355e5e169e0d1745ab
+    digest: 4cd77d558e7111d7548a0fc2eeb749ffc42b2d3a1291e71e9e0fb32d4d0f54f7
     name: adguardhome
     type: application
     urls:
@@ -22,9 +22,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 6.3.2+standalone
-    created: "2026-12-26T23:28:31.8945977Z"
+    created: "2026-12-27T23:35:05.870450862Z"
     description: Adminer (converted from 1Panel appstore)
-    digest: e2adda4bbd3d934bcb0ed8e074460034e27c3ec0bb560cb7f05dfd0afbbbf2e6
+    digest: 3df5b3b5ec0357f648da3d9dc431e9214cea231c77236dc64c8bc2ebd3590a0b
     name: adminer
     type: application
     urls:
@@ -37,9 +37,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.27.4
-    created: "2026-12-26T23:28:31.895090742Z"
+    created: "2026-12-27T23:35:05.870969818Z"
     description: AFFiNE (converted from 1Panel appstore)
-    digest: 4d6c895ab47db2e37e1e114f0706f0436f320959de9dec5dea16974f1b0e2bb3
+    digest: ee0d46400b346e127c97fda7f48342f05a19e739d632de1803734be79dbdc0e2
     name: affine
     type: application
     urls:
@@ -52,9 +52,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.8.3+postgres
-    created: "2026-12-26T23:28:31.895536273Z"
+    created: "2026-12-27T23:35:05.872128897Z"
     description: 1Panel AI 网关 (converted from 1Panel appstore)
-    digest: 6cc3a399e8dc29ed63f00a45d814f6753eb2671c411f132e9f1646d449802e17
+    digest: e4870595dc0deadb47ad5f4d9df445bfddc7f0f4da57761d96a122086e016761
     name: ai-gateway
     type: application
     urls:
@@ -67,9 +67,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.1.3
-    created: "2026-12-26T23:28:31.895990197Z"
+    created: "2026-12-27T23:35:05.872547351Z"
     description: 1Panel AI 门户 (converted from 1Panel appstore)
-    digest: 1f7b56fdc899b5bc5a648b294cab48a6fbac52a27d51cb3b4963180bd278a99f
+    digest: d134cc616f307dda2b55cc67f645553d0402d2b4a3242a24bc342fbd813d6bca
     name: ai-portal
     type: application
     urls:
@@ -82,9 +82,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 3.70.0
-    created: "2026-12-26T23:28:31.896775754Z"
+    created: "2026-12-27T23:35:05.872914957Z"
     description: AList (converted from 1Panel appstore)
-    digest: 5009b3eb3964d6dd4a1a5a21656a49006ed523d2b63a943ec701c02726dff26c
+    digest: c042e490cba7f74bbb64a9bf38a39033d099d77c940d3fcc878b06b597376fdd
     name: alist
     type: application
     urls:
@@ -97,9 +97,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.0.4
-    created: "2026-12-26T23:28:31.897457365Z"
+    created: "2026-12-27T23:35:05.873251196Z"
     description: Answer (converted from 1Panel appstore)
-    digest: 2affa37ec24e3595bdc3d6749a53fb0cbfe5ec3a61ce302ad3cf584393474083
+    digest: 7ab1a845e718d094d19101c1013149c66e4a3497603c8794ca82e2deb046699e
     name: answer
     type: application
     urls:
@@ -112,9 +112,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.0.2
-    created: "2026-12-26T23:28:31.897889206Z"
+    created: "2026-12-27T23:35:05.873592443Z"
     description: 1Panel MCP (converted from 1Panel appstore)
-    digest: f067f2b53b9724e919d7fdc9e254259257ff38a4f5a8a32da7280f7e254e1606
+    digest: b9e6a8ff245cafb537a43f39bd02ea3fad63f4ab166a624f26dae22610339646
     name: app-1panel-mcp
     type: application
     urls:
@@ -127,9 +127,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 10.0.0
-    created: "2026-12-26T23:28:31.898356741Z"
+    created: "2026-12-27T23:35:05.873951747Z"
     description: 2FAuth (converted from 1Panel appstore)
-    digest: c2ccf0ac75909e85671c17648536ef597d25f49d10218a74c4fd1d395ec74c14
+    digest: 5782602397c961b8888aa72307e029617673fe643ab56047c69ca9955c92b525
     name: app-2fauth
     type: application
     urls:
@@ -142,9 +142,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.9.77
-    created: "2026-12-26T23:28:31.89876076Z"
+    created: "2026-12-27T23:35:05.87430406Z"
     description: ArchiveBox (converted from 1Panel appstore)
-    digest: 5a7236c17b5e3f91829199e2181e8fead07cbe166fff0a2da62787af4af4d36b
+    digest: 3bbe8e726b6c42fe34e82f5e0dab289996b6f5770a4ba17d233110579d2bf22b
     name: archivebox
     type: application
     urls:
@@ -157,9 +157,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.11.0
-    created: "2026-12-26T23:28:31.899204229Z"
+    created: "2026-12-27T23:35:05.874638546Z"
     description: Artalk (converted from 1Panel appstore)
-    digest: b23be26dc4db54ce75d0a57291c9894cbe9336bf76c0d7d1e50cbd12df77f2d3
+    digest: fcf2b413deab886d560f067d573ac05d0970dd7f50a944fe9f5ab1fd4cfd482b
     name: artalk
     type: application
     urls:
@@ -172,9 +172,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 4.30.5
-    created: "2026-12-26T23:28:31.899590342Z"
+    created: "2026-12-27T23:35:05.87498428Z"
     description: AstrBot (converted from 1Panel appstore)
-    digest: d9f5aa6f395c22401d9c43650f3df242fd7651b7b73b88788f68d12943dcb388
+    digest: 6b86cc203017ca65e2a405b7d452b6bb6da6b0e8a2ed83d9c87643b757f729db
     name: astrbot
     type: application
     urls:
@@ -187,9 +187,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.39.0
-    created: "2026-12-26T23:28:31.899998598Z"
+    created: "2026-12-27T23:35:05.875335191Z"
     description: Audiobookshelf (converted from 1Panel appstore)
-    digest: cf5bb6d7171d48a52e078c99e8178734ebb509db942f1bcd54a5283e93ab2916
+    digest: b62394bf0fa728f95d8c6e1d128dfb1eb9ff555e8c17d438eb9b0b78160bba8c
     name: audiobookshelf
     type: application
     urls:
@@ -202,9 +202,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.21.2
-    created: "2026-12-26T23:28:31.900411842Z"
+    created: "2026-12-27T23:35:05.87565174Z"
     description: Beszel (converted from 1Panel appstore)
-    digest: 36f12af74c123d0772b20d1f6fab9538936dfbb97593b9ba8c1cf10f055caecd
+    digest: 02ca0676bf33f74ba6a9fa0708cfe971b25bb013c9b149fff6d01e8a61d7cf67
     name: beszel
     type: application
     urls:
@@ -217,9 +217,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 3.0.0
-    created: "2026-12-26T23:28:31.90089536Z"
+    created: "2026-12-27T23:35:05.876415496Z"
     description: BettaFish (converted from 1Panel appstore)
-    digest: 9a0fc6af1d30e092cc64d7e7c374d60fd283cebe9441be9abe52db4c50f90190
+    digest: 7327adc2aaea36a13f3851d9090aea691a4c6c1e4b5848a57f1040ea59754a9b
     name: bettafish
     type: application
     urls:
@@ -232,9 +232,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.8.4
-    created: "2026-12-26T23:28:31.901371547Z"
+    created: "2026-12-27T23:35:05.876933014Z"
     description: Bililive-go (converted from 1Panel appstore)
-    digest: dee0ba429163fe5014957d465738cd09f51697e6019b4adbd68d34b99d8ab499
+    digest: 767475fea7153e6e48ae06559c6e3704f825e32c82d67a27f0f0137c5f45d5bc
     name: bililive-go
     type: application
     urls:
@@ -247,9 +247,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.38.0+alpine
-    created: "2026-12-26T23:28:31.901754275Z"
+    created: "2026-12-27T23:35:05.877280791Z"
     description: Bitwarden (converted from 1Panel appstore)
-    digest: eb8b4cdbedc8209286d08fb00d680654209e5210b61ab716ff8e3fad294735fc
+    digest: 1e7e52621d8a8652ad5f7f46c02859b6ccd292f7177139c9672b1813998af7bc
     name: bitwarden
     type: application
     urls:
@@ -262,9 +262,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.8.9
-    created: "2026-12-26T23:28:31.902655092Z"
+    created: "2026-12-27T23:35:05.877627736Z"
     description: Blinko (converted from 1Panel appstore)
-    digest: 61fdbc0080d6eeccb4e9c2dd3a2a2930f7de83b9037f55359bc1560b9f7c36b8
+    digest: 1715d1bf38bd2e9bf14d251b87875a41d213b55146138784f913ef7dea86ca0d
     name: blinko
     type: application
     urls:
@@ -277,9 +277,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.68.0
-    created: "2026-12-26T23:28:31.903078941Z"
+    created: "2026-12-27T23:35:05.877932117Z"
     description: Browserless (converted from 1Panel appstore)
-    digest: cc590f8ca651f4e8fa0ecba700b9c409559b1af88bc05f67ec99b35b36ac0852
+    digest: e308dcbf6c92905f7dbfdc99582872f91d9d2f6433619df7775ad1230532b101
     name: browserless
     type: application
     urls:
@@ -292,9 +292,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 3.26.0
-    created: "2026-12-26T23:28:31.903460547Z"
+    created: "2026-12-27T23:35:05.878253503Z"
     description: Bytebase (converted from 1Panel appstore)
-    digest: 3c74ba6b8459ef1c4abe721f3b6c5a28d807048be32ead83922f08d7dec2fc34
+    digest: 5b1d691a0da08680e4c1faad159b81f5f09c6c3449874932f12c9be0fb0f7aea
     name: bytebase
     type: application
     urls:
@@ -307,9 +307,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 5.33.2
-    created: "2026-12-26T23:28:31.903870506Z"
+    created: "2026-12-27T23:35:05.878579417Z"
     description: Calibre-Web (converted from 1Panel appstore)
-    digest: a3bfbb12f74ed4bf35aa8f28a9ba500ba932af66989d775eee7cdc12e9aaa9aa
+    digest: 9be857938d78c1431d4fc32b779aa708404a4646dd76de8d7a4030c10808fbfa
     name: calibre-web
     type: application
     urls:
@@ -322,9 +322,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 4.38.0
-    created: "2026-12-26T23:28:31.904274155Z"
+    created: "2026-12-27T23:35:05.878876386Z"
     description: Casdoor (converted from 1Panel appstore)
-    digest: 2a3c178f1d108275b2ded9f5b9b6031f8437a16ca411fbfad63c067faf5d7e2f
+    digest: 535383eb3bc16fc16a06d5c3108c05780a3a23f35195b8bf17d9bb7ff79e4c3c
     name: casdoor
     type: application
     urls:
@@ -337,9 +337,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.48.0
-    created: "2026-12-26T23:28:31.904651816Z"
+    created: "2026-12-27T23:35:05.879171483Z"
     description: Certd (converted from 1Panel appstore)
-    digest: e624b466768294f717021da3065dc12acd4a1dc3e7b83e9d947d0bc627a93d60
+    digest: 20709b3179c52de792a2dde4d1345f915ddc67f64c5d03c69a522ad1957baf23
     name: certd
     type: application
     urls:
@@ -352,9 +352,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.4.42
-    created: "2026-12-26T23:28:31.905052451Z"
+    created: "2026-12-27T23:35:05.879501152Z"
     description: Certimate (converted from 1Panel appstore)
-    digest: fdbc58f3056a5fc8ba561eb88daab16488200a19b9d80de6a722f6ebbef7e269
+    digest: a67eb6dde0fd26620588a87f04f09c6eb409c9ffd03c64d27c08a28bbea57d79
     name: certimate
     type: application
     urls:
@@ -367,9 +367,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.71.5
-    created: "2026-12-26T23:28:31.905434328Z"
+    created: "2026-12-27T23:35:05.87980356Z"
     description: Changedetection.io (converted from 1Panel appstore)
-    digest: 5fba0da03917e34cc6ffcbed8fa28a5f0a981214b5ad63f202c96eebc811d4b2
+    digest: 8912b2c98052f0b258d277ae883c88f41d839046c8c6bfe1bd6ac7ea218a69ee
     name: changedetectionio
     type: application
     urls:
@@ -382,9 +382,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.16.1
-    created: "2026-12-26T23:28:31.905825318Z"
+    created: "2026-12-27T23:35:05.880119919Z"
     description: ChatGPT-Next-Web (converted from 1Panel appstore)
-    digest: fedbac4221ac6ea11dcce9810e29e12a537f0cd0585d5b5a2b43ad6191188755
+    digest: 78ae09d5d9c59531da2f108b8aa181c15850dac5b08e9ba7faf5fcbd25181fb5
     name: chatgpt-next-web
     type: application
     urls:
@@ -397,9 +397,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.0.5
-    created: "2026-12-26T23:28:31.90621067Z"
+    created: "2026-12-27T23:35:05.880754439Z"
     description: ClawSwarm (converted from 1Panel appstore)
-    digest: 92edc1575ff2b07cc9bde43d49e344834198c07604e002af7d563ecd29411899
+    digest: b2fee0b6bbf2ebffca98e5c4d110d93e9634c527a271b6275216cd77eb84101c
     name: clawswarm
     type: application
     urls:
@@ -412,9 +412,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 8.1.37
-    created: "2026-12-26T23:28:31.906629112Z"
+    created: "2026-12-27T23:35:05.881321258Z"
     description: CLIProxyAPI (converted from 1Panel appstore)
-    digest: beb619a99ab9a85cd24c25652ad30ef20eb5f8e156917f11fdaf1650fdad4e73
+    digest: 64e3d6b730a5871e6bd41067fddb12cdc340a12fd1600f39e970fa00c497ab50
     name: cliproxyapi
     type: application
     urls:
@@ -427,9 +427,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 26.3.1
-    created: "2026-12-26T23:28:31.907336862Z"
+    created: "2026-12-27T23:35:05.881646641Z"
     description: CloudBeaver (converted from 1Panel appstore)
-    digest: 17230511e67b4adfadf70228889ebac3515021c48e2bd253f28af161d525e963
+    digest: 7719fb63a3c4306f8bf0114b430f4a8b31688b1fd230764b0e675fc98b04cb9d
     name: cloudbeaver
     type: application
     urls:
@@ -442,9 +442,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2026.12.2
-    created: "2026-12-26T23:28:31.90789097Z"
+    created: "2026-12-27T23:35:05.881953545Z"
     description: cloudflared (converted from 1Panel appstore)
-    digest: 710d93f70654f9b702b18dbbf04e1d71374a045f1a1b75ebd10b53391ac9b900
+    digest: 4dc1fe43f745e0e99af0f22d2200a03e76a5d39f4624cd0bc9425dd0abdf3c22
     name: cloudflared
     type: application
     urls:
@@ -457,9 +457,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 4.20.0
-    created: "2026-12-26T23:28:31.908353837Z"
+    created: "2026-12-27T23:35:05.882302664Z"
     description: Cloudreve (converted from 1Panel appstore)
-    digest: f2933f7b89924cfe0c280bd7353f17b8b28ecc6a30b5acda36a0131c0e757c20
+    digest: 0d14088af97aaec8401022b04df3e257557fa5fbad90ab641236f500d99b9ebb
     name: cloudreve
     type: application
     urls:
@@ -472,9 +472,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 4.151.0
-    created: "2026-12-26T23:28:31.908767792Z"
+    created: "2026-12-27T23:35:05.882628337Z"
     description: code-server (converted from 1Panel appstore)
-    digest: 79ad0c2092a17910f004a2670356228314b9dbabd690749f5aaf6134c18b7ca8
+    digest: 7021ff660abf67834189c335872fec1424049c3d17fc90ea9f3daf036586edb9
     name: code-server
     type: application
     urls:
@@ -487,9 +487,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.48.0
-    created: "2026-12-26T23:28:31.909175067Z"
+    created: "2026-12-27T23:35:05.882933038Z"
     description: ComfyUI (converted from 1Panel appstore)
-    digest: b86ae851537be4035ed416c416381958141c127768ea27619bb7fe3aee1475e4
+    digest: 7f88d14929c909a156e4cbfc3b21043dc4f744a4e32205ad1b7651d74a804907
     name: comfyui
     type: application
     urls:
@@ -502,9 +502,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.1.1
-    created: "2026-12-26T23:28:31.909583503Z"
+    created: "2026-12-27T23:35:05.883259402Z"
     description: Consul (converted from 1Panel appstore)
-    digest: 3fe8611568e7b30e59d0d26e1fe4d27df9ac6a1d0bef549de77f3b4530a6cc7c
+    digest: 800a8730bd3ece41f8d3586ee0f415fef97a4a205e17580912340f0242c318c3
     name: consul
     type: application
     urls:
@@ -517,9 +517,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.20.0
-    created: "2026-12-26T23:28:31.909961414Z"
+    created: "2026-12-27T23:35:05.88356174Z"
     description: ConvertX (converted from 1Panel appstore)
-    digest: 250646a0ec4c4ac07dff4e8e6507d618bce1587f6560570d0a7b649f6629bfdc
+    digest: cbc4ca9b8ec6de9104c3c7593e3ca0971e00044e54880833cf9dd520e0014539
     name: convertx
     type: application
     urls:
@@ -532,9 +532,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.3.1
-    created: "2026-12-26T23:28:31.910379885Z"
+    created: "2026-12-27T23:35:05.883887663Z"
     description: QwenPaw (converted from 1Panel appstore)
-    digest: 08eee35b9338aa1c31971c205335349816aaa847fa1bdbaaa6ad12f693a594a7
+    digest: 92aac6601de1e3ead75145272435e7d8324a9d75e2f748a4c766f648d48f4a21
     name: copaw
     type: application
     urls:
@@ -547,9 +547,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.10.1+lts
-    created: "2026-12-26T23:28:31.910751377Z"
+    created: "2026-12-27T23:35:05.88418953Z"
     description: Cordys CRM (converted from 1Panel appstore)
-    digest: 56e77cf8ec2efbf5b2ed4b9a9fab43d8a1c411391b6a1bb862b9fe1ab094763a
+    digest: ef763780e5964fd088fb9fba3bf40304b1ff3555db8cfb9c98b80d880c87dd6c
     name: cordys-crm
     type: application
     urls:
@@ -562,9 +562,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.9.7
-    created: "2026-12-26T23:28:31.911158221Z"
+    created: "2026-12-27T23:35:05.884510686Z"
     description: Crawl4AI (converted from 1Panel appstore)
-    digest: c3c419b2f3b30af2878f6aae798b38bd0be3b63b52aa116c056fc5bfdcf572af
+    digest: 5d5224f770a0189dc81389cf608fa2cc3ae85e6bd2adff3b2749aca447abb1b5
     name: crawl4ai
     type: application
     urls:
@@ -577,9 +577,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 11.7.0
-    created: "2026-12-26T23:28:31.911551485Z"
+    created: "2026-12-27T23:35:05.885052957Z"
     description: CyberChef (converted from 1Panel appstore)
-    digest: 517d93ba77c9c29520493953b950ca5c9ec649a48139198af498f812eb5ed81d
+    digest: 11870fdaa8e673d5e9395027485d069a897a4385e0b598078cbc33aefdccfb0c
     name: cyberchef
     type: application
     urls:
@@ -592,9 +592,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 4.10.10
-    created: "2026-12-26T23:28:31.91195216Z"
+    created: "2026-12-27T23:35:05.885570676Z"
     description: Dashy (converted from 1Panel appstore)
-    digest: 3db0734b93b35e595ccd544dda69bc589c8fa93f6b89fc31c946008ecaff87e1
+    digest: 6305141588107f5129d0b18b33c4634821e516f15f4733edb75639eab042e61a
     name: dashy
     type: application
     urls:
@@ -607,9 +607,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 3.3.1
-    created: "2026-12-26T23:28:31.912923186Z"
+    created: "2026-12-27T23:35:05.886004102Z"
     description: DataEase (converted from 1Panel appstore)
-    digest: e7fc3dbaeb32332b0627d6305742bb7d74f8f39fea438c230eeb725e88e78952
+    digest: 7304dfa27551ffd80399b8b4e9a923f89777d623956ff1f86ec2dcbff4e75464
     name: dataease
     type: application
     urls:
@@ -622,9 +622,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.7.0
-    created: "2026-12-26T23:28:31.913455085Z"
+    created: "2026-12-27T23:35:05.886370637Z"
     description: DBHub (converted from 1Panel appstore)
-    digest: fc3228ab22585058133c5045edabc5a65da0fae4608476873a44694455794e31
+    digest: 445d3805c5024136b96a6d068f39dc0057d29813a0468ed12dcc8100bb41c158
     name: dbhub
     type: application
     urls:
@@ -637,9 +637,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.6.85
-    created: "2026-12-26T23:28:31.913878434Z"
+    created: "2026-12-27T23:35:05.886718483Z"
     description: DBX (converted from 1Panel appstore)
-    digest: 32daccdfb79ef1518672eceeba6f1510f57f18c3eddf28089541eda35bd444de
+    digest: d0b0ec51ea0963c2ff0931c0a50c6a8697fe5e9dbb7c6c6ec58b4d53238ad8f2
     name: dbx
     type: application
     urls:
@@ -652,9 +652,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.3.0+rc.5
-    created: "2026-12-26T23:28:31.914346669Z"
+    created: "2026-12-27T23:35:05.887066771Z"
     description: DeepSeek Harness (converted from 1Panel appstore)
-    digest: c2a9c2b2b6832839633579cb29c44fdc66a837aaf621166219b76660d9c6a614
+    digest: fb8ab014e86ec79ce0b571975777064af57b394431340c6bd346155deaff02a7
     name: deepseek-harness
     type: application
     urls:
@@ -667,9 +667,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 3.5.0
-    created: "2026-12-26T23:28:31.914879169Z"
+    created: "2026-12-27T23:35:05.88750224Z"
     description: Discourse (converted from 1Panel appstore)
-    digest: 5f7526c9eea0062c8e35282388882f06fac0f542b3473059ffafb7b849856027
+    digest: 407949fc3c5a88d7c61c27567c65cf87ac69fb30b864262baaf572a41a19bd23
     name: discourse
     type: application
     urls:
@@ -682,9 +682,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 3.4.0
-    created: "2026-12-26T23:28:31.915258513Z"
+    created: "2026-12-27T23:35:05.887795434Z"
     description: Discuz! (converted from 1Panel appstore)
-    digest: 40f0672c47a3b8d87a358fc2bae4eec6e08f8751e2ee39a6c2dad94660f861d1
+    digest: d8cb6e898e6fbf57af766bc00faa132bcc9324c1340be0d16fd6d02921dea85c
     name: discuz
     type: application
     urls:
@@ -697,9 +697,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 3.1.5
-    created: "2026-12-26T23:28:31.915628732Z"
+    created: "2026-12-27T23:35:05.888092593Z"
     description: Docker Registry (converted from 1Panel appstore)
-    digest: c1849e556da6e72ebb3ddd82a361d0cae61487f25860e63209f0cf5eb3d62b42
+    digest: 0efc51f69611ea3ab99eb3dbaa4b32d4414ed086820fb647a8a84aceb360c6ae
     name: docker-registry
     type: application
     urls:
@@ -712,9 +712,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.98.2
-    created: "2026-12-26T23:28:31.915996929Z"
+    created: "2026-12-27T23:35:05.888395342Z"
     description: Docmost (converted from 1Panel appstore)
-    digest: 62965d215a591c1cfaade04ce8ee3a7c395404856cb5a3cb43c215ab18f8527b
+    digest: d2c96fe302c8e9c08ab0f98422ce31c8990a13997f04e9b271a6d5ae0b256839
     name: docmost
     type: application
     urls:
@@ -727,9 +727,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.6.80
-    created: "2026-12-26T23:28:31.916387859Z"
+    created: "2026-12-27T23:35:05.888696648Z"
     description: Domain Admin (converted from 1Panel appstore)
-    digest: 0291f5b02ae513a889b2a842b81db5b63e32fb84883d23894bfb90c557a50e67
+    digest: 6595a9da60174abd22b67d9bdd2c5d4d9f8714ba515c5882d4950e8e148b5dc6
     name: domain-admin
     type: application
     urls:
@@ -742,9 +742,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 3.9.6
-    created: "2026-12-26T23:28:31.916764278Z"
+    created: "2026-12-27T23:35:05.889281864Z"
     description: 中文 DOS 游戏 (converted from 1Panel appstore)
-    digest: d3193087e5e217ebc46a8e99729967bf951ff54fb427cf04f826cf8b5df269f5
+    digest: 80395b4605b93c84e1753b9d1b6bbf0aef8e132f1b85e142f23374a294496dcb
     name: dosgame
     type: application
     urls:
@@ -757,9 +757,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 11.0.0
-    created: "2026-12-26T23:28:31.917154698Z"
+    created: "2026-12-27T23:35:05.889759612Z"
     description: .NET (converted from 1Panel appstore)
-    digest: 1ea6e3bbcd436b8ac240022423a04a99a0d1acd2fa239a1d383fd19f791519fc
+    digest: e8c92aa388af6407b561852611c7ffe51383e61922ed176f3d0c43cf9a7be95e
     name: dotnet
     type: application
     urls:
@@ -772,9 +772,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 33.0.9
-    created: "2026-12-26T23:28:31.917802139Z"
+    created: "2026-12-27T23:35:05.89006222Z"
     description: Draw.io (converted from 1Panel appstore)
-    digest: 52cd2289df23bc2b60d3586b314f6a347fc7cbbe92382f1452395590df6f2a35
+    digest: e558ed6dd52452e5b917d13ffad8ef7a27acaba7200af020c73146f35ef094d7
     name: drawio
     type: application
     urls:
@@ -787,9 +787,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.0.0-d20261211.g563ed
-    created: "2026-12-26T23:28:31.918430162Z"
+    created: "2026-12-27T23:35:05.890414323Z"
     description: DVWA (converted from 1Panel appstore)
-    digest: 968ba4a06986d3a2c78044133ac0e68ad6fec7442a0dc6afdc716723c6510d7f
+    digest: c3291b88caeb8ab690ce066f4b60d2c9fb0bf9e802ca53d37361a94241cd2b65
     name: dvwa
     type: application
     urls:
@@ -802,9 +802,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.8.7
-    created: "2026-12-26T23:28:31.918852329Z"
+    created: "2026-12-27T23:35:05.89073615Z"
     description: EasyImage2.0 (converted from 1Panel appstore)
-    digest: e084e52a073d9e212fa939520df70309e5ed4cfc47bab980eb974e6ec4d16dea
+    digest: 401cc4566f8ab971184eef2fdad60b956c986e015192d1f00ec9d30e7eb60eb4
     name: easyimage2
     type: application
     urls:
@@ -817,9 +817,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 6.3.4
-    created: "2026-12-26T23:28:31.919315726Z"
+    created: "2026-12-27T23:35:05.891087422Z"
     description: EMQX (converted from 1Panel appstore)
-    digest: d4384ec0fa93915a4fb656c87e1259b21c3c837ffef50b91514cbc88669cfa6d
+    digest: 6929f6a6ce29569965b15dc97cc60054e8f80c5a52b2134cf8284a2b51dbc48a
     name: emqx
     type: application
     urls:
@@ -832,9 +832,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.0.0-d20261015.gf7ee1
-    created: "2026-12-26T23:28:31.919690413Z"
+    created: "2026-12-27T23:35:05.891401898Z"
     description: excalidraw (converted from 1Panel appstore)
-    digest: 1c4cab9bd68bd527761ee5ac4cf8b271cc6716d0a76462537be7cb337a2862e2
+    digest: 82aa34ba5686d09a91cdbd3a093f5e89a47c3f0cbb3a2daeeb9350c79558bb3b
     name: excalidraw
     type: application
     urls:
@@ -847,9 +847,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.2.0
-    created: "2026-12-26T23:28:31.920110446Z"
+    created: "2026-12-27T23:35:05.891711016Z"
     description: ezBookkeeping (converted from 1Panel appstore)
-    digest: aeea6d9d86eab8d9946febb098145273139626d818105b3cd6bc2fec7dccfe44
+    digest: bfec130fa22e8a676f43e6630ed80a3ee0ae8f0ef9f1340ed5a092fdc9f7ce8a
     name: ezbookkeeping
     type: application
     urls:
@@ -862,9 +862,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.63.23
-    created: "2026-12-26T23:28:31.920488477Z"
+    created: "2026-12-27T23:35:05.892007945Z"
     description: File Browser (converted from 1Panel appstore)
-    digest: 3283afcbce0d93881f71a0166841bb1b471de0e66b47bf0fc06ceb27dc3637af
+    digest: 075d4cfca99529ea4feac18d84d886c636750522a90b0c11949159fe354af948
     name: filebrowser
     type: application
     urls:
@@ -877,9 +877,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.10.0
-    created: "2026-12-26T23:28:31.920856674Z"
+    created: "2026-12-27T23:35:05.892306688Z"
     description: FileCodeBox (converted from 1Panel appstore)
-    digest: 234a26958a0512ec7cc8e172a68d5897d4f24201c1cb3248e722f675ea689251
+    digest: 472cf48d32e441f81596f56fe90cdf02ff12e0db7c5487d9387c45c00ac9a48f
     name: filecodebox
     type: application
     urls:
@@ -892,9 +892,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 6.4.2
-    created: "2026-12-26T23:28:31.921302876Z"
+    created: "2026-12-27T23:35:05.892627103Z"
     description: Firefly III (converted from 1Panel appstore)
-    digest: 0f5f41df132b59a315f318a23595a8a4dbe944a859f5924bf205c203621152ed
+    digest: aaa0194f425e1a45261469bbdf761c4f65928669936c27e8333ea9bb352808a2
     name: firefly-iii
     type: application
     urls:
@@ -907,9 +907,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.0.2
-    created: "2026-12-26T23:28:31.921755659Z"
+    created: "2026-12-27T23:35:05.892972165Z"
     description: Flarum (converted from 1Panel appstore)
-    digest: 0daeb5b962f9438e309ca696c36ce690c8465ccf36dbea3d3b44049c186a9b52
+    digest: 53833bb465a405c82ff66aac51ccb8d690ede4ad80b175cf1d3eec2b10c74353
     name: flarum
     type: application
     urls:
@@ -922,9 +922,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 7.11.4
-    created: "2026-12-26T23:28:31.922174681Z"
+    created: "2026-12-27T23:35:05.893517816Z"
     description: Focalboard (converted from 1Panel appstore)
-    digest: 674c43c429b0bb9008534ab50249b8c4d448f43c96b076108007aadcb61c30a8
+    digest: 195f54cb36bfde9339e8a9c841ec79aed94479d760341404fd0cebe705695be4
     name: focalboard
     type: application
     urls:
@@ -937,9 +937,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.31.1
-    created: "2026-12-26T23:28:31.922559362Z"
+    created: "2026-12-27T23:35:05.894015924Z"
     description: FreshRSS (converted from 1Panel appstore)
-    digest: 4adf7fe49f220eb4d84bf1da1550da2e1b3370eb75141e8e138f05a59d4aefc6
+    digest: 0359057f6a033fecfc218d50cca4fae2cb26e80f0fd5b70c432f783e8682c2d5
     name: freshrss
     type: application
     urls:
@@ -952,9 +952,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 5.38.0
-    created: "2026-12-26T23:28:31.922927138Z"
+    created: "2026-12-27T23:35:05.894336289Z"
     description: Gatus (converted from 1Panel appstore)
-    digest: 3824b2d400c38afaab1f0b050b618acb7c4aa88f3394a7db70cf89174b35d260
+    digest: 902f2e93bcb4897fbf55b49537fd1c309d0ae8f698ce0707b1066935b2cccbf8
     name: gatus
     type: application
     urls:
@@ -967,9 +967,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 6.85.1
-    created: "2026-12-26T23:28:31.923336466Z"
+    created: "2026-12-27T23:35:05.894657485Z"
     description: Ghost (converted from 1Panel appstore)
-    digest: 1e137648e755531b40a4fd39a6e62bbaf9b5c2feea5865ffe496e0a671c9a5b7
+    digest: c26c87a8dd87e8417b3906f7c7974ccfb8834cad99ed6531bdfe739e56e31502
     name: ghost
     type: application
     urls:
@@ -982,9 +982,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 28.5.0
-    created: "2026-12-26T23:28:31.924266947Z"
+    created: "2026-12-27T23:35:05.894971701Z"
     description: Gitea (converted from 1Panel appstore)
-    digest: f0a6d6e5557e8f9c22a5180219139ce6e7025f4639918dc9f95e270c1f017e34
+    digest: 8abea88c45d831ad67eb6006ebc6442b2afd3c951b228a7839abc3f094b9d9c4
     name: gitea
     type: application
     urls:
@@ -997,9 +997,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.8.8
-    created: "2026-12-26T23:28:31.924674232Z"
+    created: "2026-12-27T23:35:05.895280388Z"
     description: Glance (converted from 1Panel appstore)
-    digest: 75a9df4c0716022b558ea00893c68a0506059f7fb835d616d71007b65dea7b96
+    digest: a60dbf3a6352a43e16d0c7b5f00ef5784da253ab17e5d9e21be7aca9455858b2
     name: glance
     type: application
     urls:
@@ -1012,9 +1012,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.27.0
-    created: "2026-12-26T23:28:31.925088567Z"
+    created: "2026-12-27T23:35:05.895580753Z"
     description: Go (converted from 1Panel appstore)
-    digest: 4cba4a5aa7038f164e1bb724c686a6bbdd73acce846b56d1220d450cc897e21a
+    digest: f3568e43bd7c1d1159c4e9ced7119f5e137f9a0a7d0ed156e7e33fbe868f7b50
     name: go
     type: application
     urls:
@@ -1027,9 +1027,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 3.2.0
-    created: "2026-12-26T23:28:31.925658042Z"
+    created: "2026-12-27T23:35:05.896018976Z"
     description: Gotify (converted from 1Panel appstore)
-    digest: 4a95c5247f82365cc314f11670a9d4dc0d4b3552d4b781c8eaf94fd4575359d2
+    digest: 7ee40242b76e40330f87d518867b3a5f601c7f0ae8193f6ba3891d2d3e7155da
     name: gotify
     type: application
     urls:
@@ -1042,9 +1042,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 13.4.1
-    created: "2026-12-26T23:28:31.926063875Z"
+    created: "2026-12-27T23:35:05.896319692Z"
     description: Grafana (converted from 1Panel appstore)
-    digest: 629a7248e291ae805d8636cf2efb1cf356794b07fa74e3bf0fda98784d909e7d
+    digest: ff2788e897cd5100c1662e021e8793dc62449d8e6b3789ff8980b1b9d9440365
     name: grafana
     type: application
     urls:
@@ -1057,9 +1057,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 3.14.3
-    created: "2026-12-26T23:28:31.926488365Z"
+    created: "2026-12-27T23:35:05.896642721Z"
     description: GSManager (converted from 1Panel appstore)
-    digest: b386b6af74b20c960519826aa086204ec192ba4630c0308dbdb504333d30f18b
+    digest: e9d289a77589d2ebe95f081cd73e13fce5b7713e73078c893542155e2066230b
     name: gsmanager
     type: application
     urls:
@@ -1072,9 +1072,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.28.1
-    created: "2026-12-26T23:28:31.926921969Z"
+    created: "2026-12-27T23:35:05.896991308Z"
     description: Halo (converted from 1Panel appstore)
-    digest: bd44c6a37b92a2bbb7a2a7882c08a50121adc4726e15538b88e4d986ff9100fe
+    digest: e46b0bce37c1c24b282aa6d40e65ab44551ee477958fb5f21a934c744df69577
     name: halo
     type: application
     urls:
@@ -1087,9 +1087,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.8.8
-    created: "2026-12-26T23:28:31.927329323Z"
+    created: "2026-12-27T23:35:05.897307848Z"
     description: Heimdall (converted from 1Panel appstore)
-    digest: 3a1a6b4f026d2a18786e231ba20ee4c62d3c6c20d98014299c59ebedd9e7eba0
+    digest: a824d003c8409d27d1a675a331801349924b6684cda1b3e261f0ca0c76c54233
     name: heimdall
     type: application
     urls:
@@ -1102,9 +1102,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.1.1
-    created: "2026-12-26T23:28:31.927747664Z"
+    created: "2026-12-27T23:35:05.897997492Z"
     description: Hermes Agent (converted from 1Panel appstore)
-    digest: 5f4340dba92276ccdc99be8f8dd3fdd2166bfaed0307d3e0e3b219b9066e5910
+    digest: 3411d3406b9f5fcb9d6fd845924ade7a2c079e12effaa6f5a68a4bf0b7324fcb
     name: hermes-agent
     type: application
     urls:
@@ -1117,9 +1117,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2026.12.26
-    created: "2026-12-26T23:28:31.928137343Z"
+    created: "2026-12-27T23:35:05.898486497Z"
     description: Huginn (converted from 1Panel appstore)
-    digest: 9609ea16fbd76ba3202cd8f6b5754e6859221bf126e7a4c2e6093073b4441377
+    digest: 3f6ef3772af37c665095e3d8bd5a0da3e217bc3eea07b1b366822d40a1aedd39
     name: huginn
     type: application
     urls:
@@ -1132,9 +1132,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2024.10.22+7ca5933
-    created: "2026-12-26T23:28:31.928503336Z"
+    created: "2026-12-27T23:35:05.898799982Z"
     description: IT-Tools (converted from 1Panel appstore)
-    digest: d53c72474c5cc14492050b5ca97fc5cc5a5320540406e9de6ed07fc439d8b1df
+    digest: 33c3dfad708dbe1407396d2c407b5c9d2e727e81e4b45a26e43f1be40eadfc30
     name: it-tools
     type: application
     urls:
@@ -1147,9 +1147,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.76.0
-    created: "2026-12-26T23:28:31.928860797Z"
+    created: "2026-12-27T23:35:05.899088419Z"
     description: Jaeger (converted from 1Panel appstore)
-    digest: b3b0035df35a5c9cdd561208945cba9c1d12129b5c52d608c206134181e97e00
+    digest: c40841c1957db2e4a3a385523bee859bf8e494d4dca592890ae5b9dc2f7bfe76
     name: jaeger
     type: application
     urls:
@@ -1162,9 +1162,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 25.0.0
-    created: "2026-12-26T23:28:31.929247071Z"
+    created: "2026-12-27T23:35:05.899410336Z"
     description: Java (converted from 1Panel appstore)
-    digest: 01c2172932f4b1456c386bbd724284f6bc4cbde64e65ca37233265105d0dd059
+    digest: 7fbeaaa01bb112c95fcdf8b832fd07bfef95c8e556cc8f2bf359d19133fdbb79
     name: java
     type: application
     urls:
@@ -1177,9 +1177,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 10.11.11
-    created: "2026-12-26T23:28:31.929753863Z"
+    created: "2026-12-27T23:35:05.899701887Z"
     description: Jellyfin (converted from 1Panel appstore)
-    digest: 6b63db1a793e0fbbb736cfbbc9fa98c74348edea09c8688e9627dfbdf9634737
+    digest: c1282e5575f0fdac3e42e186723bc0faddda1d8430f77ad3242b8c28435cedae
     name: jellyfin
     type: application
     urls:
@@ -1192,9 +1192,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.0.0-d20261015.g1e514
-    created: "2026-12-26T23:28:31.930551677Z"
+    created: "2026-12-27T23:35:05.899992327Z"
     description: JSON Hero (converted from 1Panel appstore)
-    digest: aaac6b0313c10c2ed1c6fe5dec5325b28a1f442c5c39432041f6c135a5664d75
+    digest: 32185091cbae42e72914bd005cce5032f92e25822e44d27508b44cf44972d087
     name: jsonhero
     type: application
     urls:
@@ -1207,9 +1207,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 4.0.0
-    created: "2026-12-26T23:28:31.930960874Z"
+    created: "2026-12-27T23:35:05.900315406Z"
     description: Jupyter Notebook (converted from 1Panel appstore)
-    digest: 30667ec248d2dc64d2a7cd9a2c391802541876488f66d33f3e64084ad0f2574f
+    digest: 647f84721a3a35b24ff14e8536cdb5f0a0e8bce2891e84f2c9278e736270de03
     name: jupyter-notebook
     type: application
     urls:
@@ -1222,9 +1222,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 4.0.0
-    created: "2026-12-26T23:28:31.931434387Z"
+    created: "2026-12-27T23:35:05.900644784Z"
     description: Kafka (Bitnami) (converted from 1Panel appstore)
-    digest: 9a19abfd6f2f3f2d98613875f1d8bc94e458ce6fcb73fef95f6f0cfb7879e7e4
+    digest: a5514172f34133b647389c19f85d0306b10c89373a4bcbf2203d2894bd22d500
     name: kafka
     type: application
     urls:
@@ -1237,9 +1237,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 4.4.0
-    created: "2026-12-26T23:28:31.931892207Z"
+    created: "2026-12-27T23:35:05.900995916Z"
     description: Kafka (Apache) (converted from 1Panel appstore)
-    digest: f054318a7a2000238dfe7f71a7827f0464527041254c37c3ff6f962134a5aee7
+    digest: 6bfdf9753ae4fcdf2951f845b3f294c72cc4a10d658d1505b3f6f1746b6f2dc4
     name: kafka-apache
     type: application
     urls:
@@ -1252,9 +1252,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.9.2
-    created: "2026-12-26T23:28:31.932301515Z"
+    created: "2026-12-27T23:35:05.901317883Z"
     description: Kavita (converted from 1Panel appstore)
-    digest: d2b4617ced9606899cefadd9b895162f17418a86d1d3bd07485ee805ff68b3fe
+    digest: e98f47eb81f8d96cf91dafd7567d6200676c0afbf1cf4fee49af066c0d23a4cc
     name: kavita
     type: application
     urls:
@@ -1267,9 +1267,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 26.8.4
-    created: "2026-12-26T23:28:31.932723121Z"
+    created: "2026-12-27T23:35:05.90164594Z"
     description: Keycloak (converted from 1Panel appstore)
-    digest: c455975923bfd3b6e18ef48773d9697b9873bc2f6c685363127eca8417f81f7d
+    digest: faffb8fb7336b1f6467b498f3987fb0694b74146bcc37e366d56c5e8e0888784
     name: keycloak
     type: application
     urls:
@@ -1282,9 +1282,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 9.6.0
-    created: "2026-12-26T23:28:31.933135513Z"
+    created: "2026-12-27T23:35:05.901957261Z"
     description: Kibana (converted from 1Panel appstore)
-    digest: de3aa313e341937e1612cc0b7c51d876272ddd183464f4e537e1249db622b3c6
+    digest: 94ccb76574f196f7cd96e0899d123e0010976f8d7fd848ba91d52972be3c6f4b
     name: kibana
     type: application
     urls:
@@ -1297,9 +1297,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 3.2.0
-    created: "2026-12-26T23:28:31.933507225Z"
+    created: "2026-12-27T23:35:05.90257071Z"
     description: Kirara AI (converted from 1Panel appstore)
-    digest: 6e299615b38eeff7c1b9afddffa34528177e7bc7b7c6c359be2c11a4bca25c83
+    digest: 249e1c604bc6c0b4649c1d434cc50e8a8afc808110ff718e2cb55c9d540f3d1c
     name: kirara-agent
     type: application
     urls:
@@ -1312,9 +1312,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 5.0.3
-    created: "2026-12-26T23:28:31.933870694Z"
+    created: "2026-12-27T23:35:05.903053842Z"
     description: kkFileView (converted from 1Panel appstore)
-    digest: 2cc6ac1f2bbb3594d9a9129959c9e8790e87dd4fce2da69df8290e85fded355f
+    digest: 0eae289b02dbfc06671ceae29435b7e6928412bf92a781a935115fc27c872307
     name: kkfileview
     type: application
     urls:
@@ -1327,9 +1327,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.72.02
-    created: "2026-12-26T23:28:31.934256117Z"
+    created: "2026-12-27T23:35:05.903386656Z"
     description: Kodbox (converted from 1Panel appstore)
-    digest: 89e468dd58b7e4f994e9a5768b7aa1ce55808551f53ff9529da48590cfef6690
+    digest: b0f23e5890974bca95ab48ace9b79d1558ee40c58a10d8e7cca11102fdbc76a0
     name: kodbox
     type: application
     urls:
@@ -1342,9 +1342,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-26T23:28:31.934628109Z"
+    created: "2026-12-27T23:35:05.903696605Z"
     description: Koishi (converted from 1Panel appstore)
-    digest: 7f4556f2781eabd3eea5241dad4895ff34576ed021d69590324002fd0c203fe1
+    digest: f0e08bd55fe3db54616b12c6163bfa3fc71f4cd1d89d96db64cba430892b4385
     name: koishi
     type: application
     urls:
@@ -1357,9 +1357,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.7.0
-    created: "2026-12-26T23:28:31.934996516Z"
+    created: "2026-12-27T23:35:05.903997901Z"
     description: Komari (converted from 1Panel appstore)
-    digest: 8c7bc0c7b257fc327dd36574e7fc9aefd06933c68e3ae3a853364d612c391658
+    digest: b690693c311e7eafd7010571ad38e97e86939e0e27578c14ae6bcb5f22a9da32
     name: komari
     type: application
     urls:
@@ -1372,9 +1372,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.30.3
-    created: "2026-12-26T23:28:31.935385714Z"
+    created: "2026-12-27T23:35:05.904310624Z"
     description: Komga (converted from 1Panel appstore)
-    digest: bd33e27da9d9d8a980280de33b3b42aca85c8d04232a74a65c07e565efc9272c
+    digest: 787b10f93c912c217fa784b1b2a4adf02a742f974889f055910dff8f50acda8b
     name: komga
     type: application
     urls:
@@ -1387,9 +1387,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 4.12.4
-    created: "2026-12-26T23:28:31.935936652Z"
+    created: "2026-12-27T23:35:05.9046445Z"
     description: LangBot (converted from 1Panel appstore)
-    digest: 7da3f70aadc40913362019e24a9e0492fe3a530a529e7894cb40fda6521f621e
+    digest: 6ef1fb59b176facc682fd079437abfa696b51cdb2d0f81e6ab7d9c1e807a6887
     name: langbot
     type: application
     urls:
@@ -1402,9 +1402,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.14.1
-    created: "2026-12-26T23:28:31.936690125Z"
+    created: "2026-12-27T23:35:05.904941639Z"
     description: Langflow (converted from 1Panel appstore)
-    digest: 3094c35517de05a05e0f96331acb9a2210ef4e9dcf95e57b98a1a35a63c5794f
+    digest: 78c48275749c48508a7c1ceb76dd15e41e6ad966aebf4dcdd273dea6be314926
     name: langflow
     type: application
     urls:
@@ -1417,9 +1417,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.1.2
-    created: "2026-12-26T23:28:31.937216877Z"
+    created: "2026-12-27T23:35:05.905275415Z"
     description: Laya Server (converted from 1Panel appstore)
-    digest: ff7b004a50ce94993063c02f1c5bf378516389eeeb8b5f014beb2e59ac60e33b
+    digest: aee909d1129c6c271f132962ecc62562c52c78d43072a68d3934c98f3ee389c6
     name: laya-server
     type: application
     urls:
@@ -1432,9 +1432,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.47.0+plus
-    created: "2026-12-26T23:28:31.937661457Z"
+    created: "2026-12-27T23:35:05.905581458Z"
     description: linkding (converted from 1Panel appstore)
-    digest: 4d5d28e2b3a70f3f2e8796115ff5395c873e7bd05fe89488cba00945b7aa9847
+    digest: 5a788706c4a1104185d302243c73c949dcf4716575d5369d017da47ea754ee8d
     name: linkding
     type: application
     urls:
@@ -1447,9 +1447,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.22.0
-    created: "2026-12-26T23:28:31.938057245Z"
+    created: "2026-12-27T23:35:05.905869474Z"
     description: Linux Command (converted from 1Panel appstore)
-    digest: a55540a59434c4c22c8bc7eb888506770cb708657f5cf631bf7705464e5248e8
+    digest: 708b8bf3b33b3f9672577dd39318b660e1219f9ba4ec71d5c77a286a352c3b90
     name: linux-command
     type: application
     urls:
@@ -1462,9 +1462,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.143.3
-    created: "2026-12-26T23:28:31.938453844Z"
+    created: "2026-12-27T23:35:05.906178081Z"
     description: LobeChat (converted from 1Panel appstore)
-    digest: bc96a4c84bd20a2e9f071dc91144de4ce4ee835b73704e2d969d1946f5b36ff6
+    digest: d4c53f02e14de637db7753bd4ef7525ef06ff7f072d30a4ffff3d61afa1d49ea
     name: lobe-chat
     type: application
     urls:
@@ -1477,9 +1477,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 3.12.1+aio-cpu
-    created: "2026-12-26T23:28:31.938837954Z"
+    created: "2026-12-27T23:35:05.906493198Z"
     description: LocalAI (converted from 1Panel appstore)
-    digest: 8dc78a9ef9f1d793281d17a22c38e3f94a9c4d7e31a88f046575caa761d1fddd
+    digest: d0928703b615ff69364bd901c5b94e78db97b710c0b1f600100cae72d7a95fb6
     name: localai
     type: application
     urls:
@@ -1492,9 +1492,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 9.6.0
-    created: "2026-12-26T23:28:31.939235023Z"
+    created: "2026-12-27T23:35:05.907084423Z"
     description: Logstash (converted from 1Panel appstore)
-    digest: a912c5d2075fc72dc9b6f095748eea9c4a78264d1bb4eeb6232e53e24db76b50
+    digest: 8359532c8e468e5d1819773287a5656a9016c999795f6d00f49bd3a9cc47722a
     name: logstash
     type: application
     urls:
@@ -1507,9 +1507,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.46.0
-    created: "2026-12-26T23:28:31.939614817Z"
+    created: "2026-12-27T23:35:05.907696639Z"
     description: Logto (converted from 1Panel appstore)
-    digest: 19e7a3f0357a99e0cd91bc0f7cf5f2bda262627a82b997f88f29f8f588a7f617
+    digest: e4c497e2836fee12aa4dc34972cbcb02909b793818e5e793856fc4836bfdad83
     name: logto
     type: application
     urls:
@@ -1522,9 +1522,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.0.0-d20261107.g7d9a1
-    created: "2026-12-26T23:28:31.940060639Z"
+    created: "2026-12-27T23:35:05.908012077Z"
     description: Lsky-pro (converted from 1Panel appstore)
-    digest: f3063a8db0cf6bab20a9fdff73be78af41aea50841dc7adc8d11ac8c7e5b16be
+    digest: 3170bf73b6f3f2eba6fb34c3875911868102c3a7e968cf302559502dc5e51e01
     name: lsky-pro
     type: application
     urls:
@@ -1537,9 +1537,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.9.8
-    created: "2026-12-26T23:28:31.940447003Z"
+    created: "2026-12-27T23:35:05.908337349Z"
     description: Maddy Mail Server (converted from 1Panel appstore)
-    digest: da8747ce459396e7b0eb3482268c71a87c9c68c598a90d4694457c755ee879f8
+    digest: 659a9c1d5756a05e43243f325e310143dab7956bbe7b3d65d319f2cdd5066a99
     name: maddy-mail
     type: application
     urls:
@@ -1552,9 +1552,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.1.6651
-    created: "2026-12-26T23:28:31.940833977Z"
+    created: "2026-12-27T23:35:05.908659016Z"
     description: magpie (converted from 1Panel appstore)
-    digest: bc779c48ecac8f529444904bd95246ef3ebb6ef1fd59995e06a092c559893e57
+    digest: 183560ae76fe30c6a486f34d088c0f9be2a6958d18474b7ecc274000bb721a05
     name: magpie
     type: application
     urls:
@@ -1567,9 +1567,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 18.0.1
-    created: "2026-12-26T23:28:31.941264086Z"
+    created: "2026-12-27T23:35:05.908988064Z"
     description: Mailserver (converted from 1Panel appstore)
-    digest: 52a421048eef21e5bf04e1e4973796f2a47cfb0293c646fbb25b64d42f4bb7d2
+    digest: f953ce517bb7de59d3aff81b2c6fd1c4c0c376f338118fd60d220e0bc33f7a5d
     name: mailserver
     type: application
     urls:
@@ -1582,9 +1582,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 12.2.1
-    created: "2026-12-26T23:28:31.941868974Z"
+    created: "2026-12-27T23:35:05.90936191Z"
     description: Mattermost (converted from 1Panel appstore)
-    digest: 8efef62c7b305de1599ccc2329182eaa5ceb3cdb206ee98930f25992580277a8
+    digest: 5d62775857d654883810d6e79dcdc641160311fc5880988a4cbf61bf7f37dea5
     name: mattermost
     type: application
     urls:
@@ -1597,9 +1597,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 3.0.0
-    created: "2026-12-26T23:28:31.942643894Z"
+    created: "2026-12-27T23:35:05.909655765Z"
     description: MaxKB (converted from 1Panel appstore)
-    digest: f440ba0c5bafe5c73e59a9f3e6909186f6071dcaa79183bd6fe30c6c864d1b6a
+    digest: 40a11a772948f9b8599e2cd43d8a278007d7579b2335e96fee474c2ae53938c5
     name: maxkb
     type: application
     urls:
@@ -1612,9 +1612,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.1.0
-    created: "2026-12-26T23:28:31.943064939Z"
+    created: "2026-12-27T23:35:05.909953115Z"
     description: mBlog (converted from 1Panel appstore)
-    digest: 0bf3a93aa97692b88b4d12d4c5585ddd491aba77187709c51aef77ff75ccd76d
+    digest: b8937809cd735460919573b45a1175d49ebb3ca4469170f8fd8e54f8b5ebfc21
     name: mblog
     type: application
     urls:
@@ -1627,9 +1627,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 10.22.3
-    created: "2026-12-26T23:28:31.943458654Z"
+    created: "2026-12-27T23:35:05.910263926Z"
     description: MCSManager (converted from 1Panel appstore)
-    digest: 2189122c9fa5bb380e721f80610c4639e607ea82bf658b2d8995298b87826a9b
+    digest: 5799627769eead190ac1a47800d4c44a7e40e42e51ffd79f8b0e88db7ae38dcf
     name: mcsmanager-web
     type: application
     urls:
@@ -1642,9 +1642,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.60.2
-    created: "2026-12-26T23:28:31.943885568Z"
+    created: "2026-12-27T23:35:05.910600786Z"
     description: MeiliSearch (converted from 1Panel appstore)
-    digest: 358a796a9bdc99406093a2b9824f89cbadc92e1d20bc2e15ac18b7889414d477
+    digest: db58fff8ed7cbba7ecb80daf72e7f0aef91195b4525d55c435d8f6083baf0a54
     name: meilisearch
     type: application
     urls:
@@ -1657,9 +1657,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 26.11.3
-    created: "2026-12-26T23:28:31.944282797Z"
+    created: "2026-12-27T23:35:05.910895091Z"
     description: Memos (converted from 1Panel appstore)
-    digest: 9ac601ab47a02f013ab7eb8560b69478713a30cc864d8c9387fb55a7d098ba8c
+    digest: 851c0ae15830561e68c1b3ff46b8b8e88130cc85f8dfd2c81fc09a82ddb64b93
     name: memos
     type: application
     urls:
@@ -1672,9 +1672,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.66.3
-    created: "2026-12-26T23:28:31.944704954Z"
+    created: "2026-12-27T23:35:05.911495711Z"
     description: Metabase (converted from 1Panel appstore)
-    digest: cbda8e886c33e74e62d93df1d03394e2c24f6ec74a2c96dd0c1190de1d9860ed
+    digest: 0ca2174377045399f37f980f746c166f8456f74ccbd5ceed1665881b252bee90
     name: metabase
     type: application
     urls:
@@ -1687,9 +1687,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.3.7
-    created: "2026-12-26T23:28:31.945102755Z"
+    created: "2026-12-27T23:35:05.912085814Z"
     description: Miniflux (converted from 1Panel appstore)
-    digest: 55104e8e7f39cb7912999e5664f5f438812a7223429b1aaea4452da305e37e10
+    digest: f1c8a39b16d6da1f0e95f9e19b942cad8a310315521f50b71faa73d41009e3b6
     name: miniflux
     type: application
     urls:
@@ -1702,9 +1702,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 9.8.3
-    created: "2026-12-26T23:28:31.945472263Z"
+    created: "2026-12-27T23:35:05.912419659Z"
     description: Material for MkDocs (converted from 1Panel appstore)
-    digest: b47d704e66fb99b08a7fe84b06dbacaefb833c0974feab6f4ca992e242130f34
+    digest: 71e5307a6e2059222f4e2d25e72544bc9eb2950e28159d9047a04f79154c0f00
     name: mkdocs-material
     type: application
     urls:
@@ -1717,9 +1717,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.25.0
-    created: "2026-12-26T23:28:31.9458873Z"
+    created: "2026-12-27T23:35:05.912761156Z"
     description: 木雷短网址 (converted from 1Panel appstore)
-    digest: e61461faa2ba1688ab949111f1709943c3cb87739a738db195efbb203913dd57
+    digest: 3cc937d36e7ae11711f1ddc4078822558db6aa8063a64954c0a15908d838952c
     name: mliev-dwz
     type: application
     urls:
@@ -1732,9 +1732,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.0.2+20
-    created: "2026-12-26T23:28:31.946287173Z"
+    created: "2026-12-27T23:35:05.913070154Z"
     description: mongo-express (converted from 1Panel appstore)
-    digest: 8a5f578a6a43da8c25b9f6e04a204f21a430b07d1c64d2b5ebe1d44cb750b74e
+    digest: d9959ad269e18ad38a5ca8808937cc7048b8c587fa2a7b89e071261eef9a0cbd
     name: mongo-express
     type: application
     urls:
@@ -1743,10 +1743,10 @@ entries:
   mongodb:
   - apiVersion: v2
     appVersion: "8.0"
-    created: "2026-12-26T23:28:31.946606307Z"
+    created: "2026-12-27T23:35:05.9133383Z"
     description: MongoDB 8.0 single-node replica set (oplog-ready) with NFS backup
       CronJob and freshness alert
-    digest: 6c3f49b81559b5808a0e30d50fff3b5a9a1ec124e3ea7d00faf22d1531d662f8
+    digest: f091d39ee713ece9e2a3560b3dc365de6918c2fccb37bf76f07de50be6abf6be
     maintainers:
     - name: gclm
     name: mongodb
@@ -1761,9 +1761,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.8.3
-    created: "2026-12-26T23:28:31.946984569Z"
+    created: "2026-12-27T23:35:05.913640427Z"
     description: Music Tag Web (converted from 1Panel appstore)
-    digest: 47b4e82f2165f8e5ef868dac867f9c608ef4c09780ecac1fbcddf49ae86b3066
+    digest: 1cbe26eeedda9395d33136d5c88e1e099bf06ba24cdbf541bf57fc906878c0e8
     name: music-tag-web
     type: application
     urls:
@@ -1772,9 +1772,9 @@ entries:
   mysql:
   - apiVersion: v2
     appVersion: "8.4"
-    created: "2026-12-26T23:28:31.947260378Z"
+    created: "2026-12-27T23:35:05.913847431Z"
     description: MySQL 8.4 standalone with NFS backup CronJob and freshness alert
-    digest: fbd43f5c923c0e348363db37a57fd400ee271cfa4a75c6c0e4cc5c73bf2c3e9a
+    digest: a7504d346ef9251659bce5092eb9e34ee2b6842f7101b84943c3c902c38d8943
     maintainers:
     - name: gclm
     name: mysql
@@ -1789,9 +1789,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.49.9
-    created: "2026-12-26T23:28:31.94794216Z"
+    created: "2026-12-27T23:35:05.914149989Z"
     description: n8n (converted from 1Panel appstore)
-    digest: de34d4948434f13b335a0860c676f40c80bb7647d69f51109767df7cc8c77d6d
+    digest: c1083669170748e6b73f18edb62e4e1e44a0c728fb26c9eda687d2e687afc1a2
     name: n8n
     type: application
     urls:
@@ -1804,9 +1804,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 3.3.1
-    created: "2026-12-26T23:28:31.948598139Z"
+    created: "2026-12-27T23:35:05.914509343Z"
     description: Nacos (converted from 1Panel appstore)
-    digest: de63e5df230a5fe66e19e6b3f45371911868ff9e9fc798c3f011e88d2ca032c2
+    digest: e1189792c3c3b57b9707cc2b4ae5654f4f3bb70653c8f93fc2248b871db9bf6b
     name: nacos
     type: application
     urls:
@@ -1819,9 +1819,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.15.4
-    created: "2026-12-26T23:28:31.948987266Z"
+    created: "2026-12-27T23:35:05.914809787Z"
     description: NATS (converted from 1Panel appstore)
-    digest: c3cd16cce5d4e9b2e4fdbad775a2349db1aa17887950e9c1b7cae4e8eb1bd321
+    digest: d6bd8de44c4d4ae5392d37d6bbed20d7b0fcd292f17e6ed867178f79daa21557
     name: nats
     type: application
     urls:
@@ -1834,9 +1834,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.66.0
-    created: "2026-12-26T23:28:31.949429683Z"
+    created: "2026-12-27T23:35:05.915127979Z"
     description: Navidrome (converted from 1Panel appstore)
-    digest: 1b9e3a65092f2baaa0840d74acfdb0ee843c1141de0f54d3c94e610b171ca9be
+    digest: 5eeeb4ee0c7bc9711fce9bf7818f5476eba886735365995f6305593aecd0dc59
     name: navidrome
     type: application
     urls:
@@ -1849,9 +1849,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.13.2
-    created: "2026-12-26T23:28:31.949844709Z"
+    created: "2026-12-27T23:35:05.915463196Z"
     description: New API (converted from 1Panel appstore)
-    digest: 7032aeed558ed34dba6d1e3ab6157154f50cb7c08908932b94b5a53642f49cff
+    digest: c668c592948b6406169b9fd5a806747f4e431ed30b5b88a1a5ddc13fe365a07c
     name: new-api
     type: application
     urls:
@@ -1864,9 +1864,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.0.41
-    created: "2026-12-26T23:28:31.950278313Z"
+    created: "2026-12-27T23:35:05.916087051Z"
     description: NewsNow (converted from 1Panel appstore)
-    digest: 125d8fa44c11f9709c3d995d2f2e634dbed5129d0209d4e941b8c555092b39c6
+    digest: 7b3fed12f499dba7eae8ccf515bd891df7fb9b41a39ac68ccca975ebf5fc4d85
     name: newsnow
     type: application
     urls:
@@ -1879,9 +1879,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 35.0.4
-    created: "2026-12-26T23:28:31.950679388Z"
+    created: "2026-12-27T23:35:05.916622487Z"
     description: Nextcloud (converted from 1Panel appstore)
-    digest: ec7af18ab4f16b34e330add94c38c4a9b6ce39a92d23a63393bd8c063f42c6b5
+    digest: faa4c0c5998e6ee043fa456e3e4ce225fa8d908fcf391aac4bfcdce41c450e81
     name: nextcloud
     type: application
     urls:
@@ -1894,9 +1894,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 3.99.2
-    created: "2026-12-26T23:28:31.951069748Z"
+    created: "2026-12-27T23:35:05.916929422Z"
     description: Nexus Repository (converted from 1Panel appstore)
-    digest: 3c0a67a32ee3eb79ee0f64ec704316d3ac7bdb9c33c778b1eba73ae9f37b1790
+    digest: 48753292de961c20a94b9d3dd8fe1d0e325b468ac8bd83e82ca227bda7408f67
     name: nexus
     type: application
     urls:
@@ -1909,9 +1909,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.13.0
-    created: "2026-12-26T23:28:31.951460278Z"
+    created: "2026-12-27T23:35:05.917254444Z"
     description: 哪吒监控 (converted from 1Panel appstore)
-    digest: 61318879e45a7281d0a818235720e0f33b42ff4ca2e8d87eb1136c61d5e2477a
+    digest: 33be856163822f628f6e12b14dbfac21223463c0417ecda26f57eac3d92e9424
     name: nezha
     type: application
     urls:
@@ -1924,9 +1924,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.17.1
-    created: "2026-12-26T23:28:31.951841754Z"
+    created: "2026-12-27T23:35:05.917570612Z"
     description: Nginx Proxy Manager (converted from 1Panel appstore)
-    digest: 024e332d33b4ddd7bb2d575a94e3b86a9738da03bab84f333a410b5e29d5a877
+    digest: 5b07dc985ca7ea19550809a129bb90e1c5f59bd6548ca8095ecc7d05055037c0
     name: nginx-proxy-manager
     type: application
     urls:
@@ -1939,9 +1939,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.2.65
-    created: "2026-12-26T23:28:31.952265954Z"
+    created: "2026-12-27T23:35:05.917904558Z"
     description: NocoBase (converted from 1Panel appstore)
-    digest: 1b2621f53ddce19e86449e54aef667b634c0fc4abb58293e3b8bde4894f44673
+    digest: 0cb31e2b00e8a22ad4638fe8509cfa4568edd951a46d004b4758d0749a1ee3a9
     name: nocobase
     type: application
     urls:
@@ -1954,9 +1954,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 26.15.1
-    created: "2026-12-26T23:28:31.952638347Z"
+    created: "2026-12-27T23:35:05.918215398Z"
     description: Node.js (converted from 1Panel appstore)
-    digest: f3149a900089f1b2b7cd5a2bebab72a29eee14aabb38edadc9691840dfa0d4f2
+    digest: 81d0ebe846972b7d26c677d96d69ae5ad8ab7c8961e9f3512462ec3838e0d377
     name: node
     type: application
     urls:
@@ -1969,9 +1969,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 5.0.12
-    created: "2026-12-26T23:28:31.953029217Z"
+    created: "2026-12-27T23:35:05.918514241Z"
     description: Node-RED (converted from 1Panel appstore)
-    digest: e948bcbd894fd14367485b79351dcd7947df5912f18e72547d540025ed4a631e
+    digest: f4be71be8bbc71456568b227e3ab0a5206a09b01bf130f8a65f8ce5fedc7d7fb
     name: node-red
     type: application
     urls:
@@ -1984,9 +1984,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 4.17.3
-    created: "2026-12-26T23:28:31.95377911Z"
+    created: "2026-12-27T23:35:05.918833814Z"
     description: NodeBB (converted from 1Panel appstore)
-    digest: 81d214154ff1374eb165bab07d3f9b8821647583c6b6e8afb9e0eeeb6c712052
+    digest: ffebd75f60aea816fdc77f822e0a02cc19932731d00c2421b435351451093264
     name: nodebb
     type: application
     urls:
@@ -1999,9 +1999,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.39.0
-    created: "2026-12-26T23:28:31.954421414Z"
+    created: "2026-12-27T23:35:05.919159678Z"
     description: ntfy (converted from 1Panel appstore)
-    digest: 4ed0b9da1556e6b0b2625a449ac2088148167fab7f12acba7b278a93d319d6d4
+    digest: 56737f72a17e02e2e1b6967a530980da76c633e89fe961b324c46502a1b20d35
     name: ntfy
     type: application
     urls:
@@ -2014,9 +2014,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 3.5.4
-    created: "2026-12-26T23:28:31.954858393Z"
+    created: "2026-12-27T23:35:05.919506022Z"
     description: Obsidian LiveSync (converted from 1Panel appstore)
-    digest: 1ea24b144922b638c804a8faf37a073d001bdacd4934000242541cff362dfb30
+    digest: a9a0a04cc7cffb0b584aa0ddcde019d50065c068030ebd41bc36e5d19ed6689d
     name: obsidian-livesync
     type: application
     urls:
@@ -2029,9 +2029,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.0.3
-    created: "2026-12-26T23:28:31.955307559Z"
+    created: "2026-12-27T23:35:05.919837904Z"
     description: Octop (converted from 1Panel appstore)
-    digest: 5f1f6312ff2dd728566d9fe2c9e98b1109bea1c1106b4f67bdec3c10eef4b57a
+    digest: 3c8e933cb35b18d784ebd9807c5dd29a1f328cecfb40c8f15032c1ac663802a6
     name: octop
     type: application
     urls:
@@ -2044,9 +2044,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 19.0.0
-    created: "2026-12-26T23:28:31.955709947Z"
+    created: "2026-12-27T23:35:05.920333294Z"
     description: Odoo (converted from 1Panel appstore)
-    digest: 1c0f57461c221b4db2ee14ab38f1e421f15b0ee9fb9132831eb9b2307c6ec5b9
+    digest: a85a766413682bae31e943bc8f2e04a4d6226f1e2d809e29767db1f24322c0a0
     name: odoo
     type: application
     urls:
@@ -2059,9 +2059,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.40.26
-    created: "2026-12-26T23:28:31.956093827Z"
+    created: "2026-12-27T23:35:05.920958756Z"
     description: Ollama (converted from 1Panel appstore)
-    digest: 14bf4f1078e3f2376623a3c2052962d51244aaf035b15fd136a37cb1308f0093
+    digest: bf606410044d79db01c5cc6bfd4c03235b6545e1e38de2994bb7f4bcb81dd964
     name: ollama
     type: application
     urls:
@@ -2074,9 +2074,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.14.3
-    created: "2026-12-26T23:28:31.956485628Z"
+    created: "2026-12-27T23:35:05.921323588Z"
     description: OpenWebUI (converted from 1Panel appstore)
-    digest: 12869c756fb395eb210bf225efd5f0ba041f1117947a1f9d74b6b1bd369043c3
+    digest: 13830ff4f8af5650aa551e71d6b4b0772ec64cac48a138b7e2d55e2209ad2584
     name: ollama-webui
     type: application
     urls:
@@ -2089,9 +2089,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 10.0.0
-    created: "2026-12-26T23:28:31.956926994Z"
+    created: "2026-12-27T23:35:05.921668571Z"
     description: ONLYOFFICE Docs (converted from 1Panel appstore)
-    digest: feadd03415f5fdfb933cacea05aa9a592b9f2b93438bd7c3e79966fc9c638b76
+    digest: 90ff22ac78e87315be49fe26ae1ea965724d1320d178f1d52e5b1f917b0a9e51
     name: onlyoffice
     type: application
     urls:
@@ -2104,9 +2104,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.27.4
-    created: "2026-12-26T23:28:31.957343192Z"
+    created: "2026-12-27T23:35:05.921997258Z"
     description: Open Design (converted from 1Panel appstore)
-    digest: 92ccfc0fcae3a7fb3721c5045406b683d8580a1ce4d15388231ce2e7fd8698ee
+    digest: 3eb1fec27f07574e33dcb5c8e9904d0c96300549437a99de679b0e7b4c8bb092
     name: open-design
     type: application
     urls:
@@ -2119,9 +2119,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-26T23:28:31.957812208Z"
+    created: "2026-12-27T23:35:05.922395471Z"
     description: Open Notebook (converted from 1Panel appstore)
-    digest: 6acf5ebe69bbfa3a9562a693b0ac16f6cc0a5efe7b21dc9a7ed4fd5de62a38f9
+    digest: a6e9de709e55c1290721ef048711da00620e8f6d54c838d7b5920884f4288431
     name: open-notebook
     type: application
     urls:
@@ -2134,9 +2134,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2026.12.20
-    created: "2026-12-26T23:28:31.958234855Z"
+    created: "2026-12-27T23:35:05.922725431Z"
     description: OpenClaw (converted from 1Panel appstore)
-    digest: bb1edd495621b00040d5894616a5286e7420d6988ec2040790ee6cdf36f3866b
+    digest: 2d19cb7881d5a95973f9971576ab8133f12220d80c6ebdc0899cd1d88634a632
     name: openclaw
     type: application
     urls:
@@ -2149,9 +2149,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-26T23:28:31.958606547Z"
+    created: "2026-12-27T23:35:05.923025655Z"
     description: Opengist (converted from 1Panel appstore)
-    digest: 061f67850a5c3b20dfb7058d4e93353a141463e30d8b247fbd6f8f16980edc59
+    digest: 867005f42e422fc6f9d8875ef9bfaa77d3375804773d89c13ecc98de73c13338
     name: opengist
     type: application
     urls:
@@ -2164,9 +2164,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.8.4+lsphp81
-    created: "2026-12-26T23:28:31.959044437Z"
+    created: "2026-12-27T23:35:05.923377578Z"
     description: OpenLiteSpeed (converted from 1Panel appstore)
-    digest: a454a5e7febdb35feb978b3ff3351976056170da232bcbea781657bcc51c4475
+    digest: 143083dd68e0b97523102ba34fe0f1961be671f19b7394976dabc7e1627563ab
     name: openlitespeed
     type: application
     urls:
@@ -2179,9 +2179,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.3.0
-    created: "2026-12-26T23:28:31.95994175Z"
+    created: "2026-12-27T23:35:05.923694648Z"
     description: OpenObserve (converted from 1Panel appstore)
-    digest: 87e4f39901544f71349e6042e29297ba30bbf3fbe56a9ce881298933d62cb472
+    digest: b8a87e87c2612c2a3858afed534695236da0104619bea8b9073d91617c1de065
     name: openobserve
     type: application
     urls:
@@ -2194,9 +2194,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.14.1
-    created: "2026-12-26T23:28:31.960529552Z"
+    created: "2026-12-27T23:35:05.924118429Z"
     description: Outline (converted from 1Panel appstore)
-    digest: a8d99dca5ea42c2b6b6e91cd4cbe362ac3f6b39432a6ea53829f66d334fc0f65
+    digest: 18cd3c36e87fd14b9726d15d6405de0d6a66041d5addc1ea49c895624348d40e
     name: outline
     type: application
     urls:
@@ -2209,9 +2209,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.8.3
-    created: "2026-12-26T23:28:31.961044847Z"
+    created: "2026-12-27T23:35:05.924514759Z"
     description: Palworld Server (converted from 1Panel appstore)
-    digest: f918fabe638b2f78e2f3d8ae0a5274272b3d61ba08df2fca0637f7071a17cdbd
+    digest: 006c6bb264b0516a2944cd02cb35aaae82b225ba01d850878c83e0dd3edba7b7
     name: palworld
     type: application
     urls:
@@ -2224,9 +2224,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.12.2
-    created: "2026-12-26T23:28:31.961454115Z"
+    created: "2026-12-27T23:35:05.924970379Z"
     description: Palworld Server Tool (converted from 1Panel appstore)
-    digest: 8dadb256feecb3cd491ef4a63ee46ec4fad2719fe9f3d5caba985159b4fe9bf2
+    digest: 7b02b7cf06ad715329f9ac27790684cc9521cda6ecf68064f1650bc55a2b1686
     name: palworld-server-tool
     type: application
     urls:
@@ -2239,9 +2239,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 9.20.0
-    created: "2026-12-26T23:28:31.961873978Z"
+    created: "2026-12-27T23:35:05.925639897Z"
     description: PGAdmin4 (converted from 1Panel appstore)
-    digest: 2a9ca7f85f4a1acb3982f97c4110ea8dbcb140ae20e5eac0cba506e905cceb42
+    digest: 9ef6170a938b24ad0a114a1fb5eed03b46a52505686fe9a2d04d22e64e574453
     name: pgadmin4
     type: application
     urls:
@@ -2254,9 +2254,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 251130.0.0+ce
-    created: "2026-12-26T23:28:31.962453328Z"
+    created: "2026-12-27T23:35:05.926104771Z"
     description: PhotoPrism (converted from 1Panel appstore)
-    digest: f31ac23cb756db27b993ba4a51803ac1b863f5152ec6d5e215436f88280798a4
+    digest: 3568afbcb299a4e53706c35e799d12ee703ba1c09735a42793f1e5050a5a72ed
     name: photoprism
     type: application
     urls:
@@ -2269,9 +2269,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 5.2.3
-    created: "2026-12-26T23:28:31.962823628Z"
+    created: "2026-12-27T23:35:05.926435612Z"
     description: phpMyAdmin (converted from 1Panel appstore)
-    digest: 0817e666fa3d842c81cee596386b8d594ecf03bd2f9164c71d8ffb3b7ca0fbcf
+    digest: 71f5514da41d8c5d5954bb0475208f437e4a58e999a0692949881cb1e686fe1e
     name: phpmyadmin
     type: application
     urls:
@@ -2284,9 +2284,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.3.1
-    created: "2026-12-26T23:28:31.963254127Z"
+    created: "2026-12-27T23:35:05.92677144Z"
     description: Planka (converted from 1Panel appstore)
-    digest: c05bda7bb971280682f65f309b44d63c4bafbf9da19707c2184db71cef5ae870
+    digest: c65fcc19e7e818c7b783c544dd8e799b3e2e78e96b0c2d0e84c716e74f0cf731
     name: planka
     type: application
     urls:
@@ -2295,9 +2295,9 @@ entries:
   postgresql:
   - apiVersion: v2
     appVersion: 17-alpine
-    created: "2026-12-26T23:28:31.963615183Z"
+    created: "2026-12-27T23:35:05.927084284Z"
     description: PostgreSQL 17 standalone with NFS backup CronJob and freshness alert
-    digest: fb1a8b1c5ca70668a857115f5c70d11e5eacca0490e62e8fe7813bec6cab90e0
+    digest: b7ca2ebc1a28f2a8572fdec2ccba360104d7b9ad9e170ac49a740f0085686714
     maintainers:
     - name: gclm
     name: postgresql
@@ -2312,9 +2312,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 3.15.0
-    created: "2026-12-26T23:28:31.963989749Z"
+    created: "2026-12-27T23:35:05.92741195Z"
     description: Python (converted from 1Panel appstore)
-    digest: a23b891a7af892d491a0e944d6270a597ab49d1cf8b37b245e5ca24373f68381
+    digest: 5fa6e9de3af5d32cc65d1fd1c79a767877eeda44465343bf86a13de0454e5fc7
     name: python
     type: application
     urls:
@@ -2327,9 +2327,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 5.3.2
-    created: "2026-12-26T23:28:31.964405677Z"
+    created: "2026-12-27T23:35:05.927745204Z"
     description: qBittorrent (converted from 1Panel appstore)
-    digest: 664ac0685d25d7f683642f2cb1ed877d044bb6c8e77e19bd08fbdc6dd11f15db
+    digest: bdcd980f952ee0eb0570eff2cba7fc17eaef7974a00dcb78d7eac1591b64b5c3
     name: qbittorrent
     type: application
     urls:
@@ -2342,9 +2342,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 20261206.0.0
-    created: "2026-12-26T23:28:31.964824589Z"
+    created: "2026-12-27T23:35:05.928077287Z"
     description: QD (converted from 1Panel appstore)
-    digest: ab3e2af710e36fd3a2b7fb4491b1898a48692ffcf4f64844714322b7a9aa2aed
+    digest: a007e3d441ecf9232853c1517162e413b1e8aad093220b03fa72dccfe538645a
     name: qiandao
     type: application
     urls:
@@ -2357,9 +2357,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.25.0+debian
-    created: "2026-12-26T23:28:31.965680409Z"
+    created: "2026-12-27T23:35:05.928385844Z"
     description: 青龙 (converted from 1Panel appstore)
-    digest: 0a8d4052f0ea24e16d73de1b123fc9e0b3c1409c4eb3a5ea353d2624b1858e39
+    digest: 1e47310db984d016985a43dbb04ed1a0cb0c985fc998236905df38a82041f6bb
     name: qinglong
     type: application
     urls:
@@ -2372,9 +2372,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 4.4.2+management-alpine
-    created: "2026-12-26T23:28:31.966121764Z"
+    created: "2026-12-27T23:35:05.928707041Z"
     description: RabbitMQ (converted from 1Panel appstore)
-    digest: 2e9b14e2a0de54a89a89fdcd8fe565231f3dada49bccde5873da68485c7b365c
+    digest: 644325531a56066d97c187c4dd686f26a33acfa9e4f1a546b1eff18d30450875
     name: rabbitmq
     type: application
     urls:
@@ -2383,10 +2383,10 @@ entries:
   redis:
   - apiVersion: v2
     appVersion: 8-alpine
-    created: "2026-12-26T23:28:31.966445525Z"
+    created: "2026-12-27T23:35:05.928965942Z"
     description: Redis 8 standalone (AOF+RDB) with NFS backup CronJob and freshness
       alert
-    digest: 86cf76d22c69a6b9140b602ba1380f343e29c2e7467bba1bca45fc069bfecfa1
+    digest: 1525c41df5d1c363bcbac8ada1685bf7846fd4ee3d9dfcffea5138b658736d75
     maintainers:
     - name: gclm
     name: redis
@@ -2401,9 +2401,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.0.0-d20261015.g19cd0
-    created: "2026-12-26T23:28:31.966834232Z"
+    created: "2026-12-27T23:35:05.92928801Z"
     description: Redis-Commander (converted from 1Panel appstore)
-    digest: 0d74c1f53694168d3e9877d7b67b4f9219c3afcc26456f8796b9a37e80c43590
+    digest: 7e83b2085a8da8a4ed96a4c292c50d957e9d94da14135574eecfc4d2d6b71e2f
     name: redis-commander
     type: application
     urls:
@@ -2416,9 +2416,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 3.15.0
-    created: "2026-12-26T23:28:31.967232153Z"
+    created: "2026-12-27T23:35:05.929581234Z"
     description: Redpanda Console (converted from 1Panel appstore)
-    digest: c95796d43693fc24a0540f57b4f3438c59da20d76481e1f291ce774154fc39f4
+    digest: 92f57e3ee1c5bd0593d09128cddd80d279830c5bfa7a2deecae2aa93d5049b5e
     name: redpanda-console
     type: application
     urls:
@@ -2431,9 +2431,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 5.5.0
-    created: "2026-12-26T23:28:31.967771724Z"
+    created: "2026-12-27T23:35:05.930531231Z"
     description: RocketMQ (converted from 1Panel appstore)
-    digest: 48e72df31e911f4d1f32af23b865b740f3271081b4a8464bce28ed865c8d5ff6
+    digest: 5b228365274e95c622a9cd53cd0af393e7c70aaed2d073ffb1bd501c85166861
     name: rocketmq
     type: application
     urls:
@@ -2446,9 +2446,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.7.7+apache
-    created: "2026-12-26T23:28:31.968231306Z"
+    created: "2026-12-27T23:35:05.93108515Z"
     description: Roundcube (converted from 1Panel appstore)
-    digest: 0080221852eab3c2172903d6bdf71c7a4b49a47858419c7e371dffa7bf88db89
+    digest: 1df2dfa61c2fe25231902b4f3ad2e6622dd6f831b49f490697bff7fe112053e5
     name: roundcube
     type: application
     urls:
@@ -2461,9 +2461,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.1.16
-    created: "2026-12-26T23:28:31.968611961Z"
+    created: "2026-12-27T23:35:05.931429551Z"
     description: RustDesk (converted from 1Panel appstore)
-    digest: 185130076e42e56ed2493ec57694f9e2de3837af2d0be2955603ce7950fc60db
+    digest: 918edd36137a31e9ad8c13ed3f04eee1e29ca88ac1e359d15ca2a03e0c73cc74
     name: rustdesk
     type: application
     urls:
@@ -2476,9 +2476,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.1.0
-    created: "2026-12-26T23:28:31.969013247Z"
+    created: "2026-12-27T23:35:05.931751288Z"
     description: RustFS (converted from 1Panel appstore)
-    digest: e1319e869152f8351c11e73b0641115636bdae00c6c1a00761bf79b03bb7a21b
+    digest: 59654fbb0f7ca722013dbf0f1aaea4f98c049acc534ccce4bd7111171eb8b5dd
     name: rustfs
     type: application
     urls:
@@ -2491,9 +2491,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.12.6
-    created: "2026-12-26T23:28:31.969389095Z"
+    created: "2026-12-27T23:35:05.932057842Z"
     description: screego (converted from 1Panel appstore)
-    digest: 46c4ad7ad8546c25b0b876385dd650f17a9a7952bfeb81445f67c06bf41feb15
+    digest: c25f10b87d1801ad2eeb06b3934f2c69014dd7f0a1d0a43ce0cc689b391fbc39
     name: screego
     type: application
     urls:
@@ -2506,9 +2506,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2026.12.25
-    created: "2026-12-26T23:28:31.969772775Z"
+    created: "2026-12-27T23:35:05.932391527Z"
     description: SearXNG (converted from 1Panel appstore)
-    digest: 72174e6717ed0fc55ab7c58ba19b435e7786a16393c7dd30f59fb59498b3b746
+    digest: 243b43cea3ca0a415649bf74c1c50f02df5bdddfc583469b72f54ac54c23b0ed
     name: searxng
     type: application
     urls:
@@ -2521,9 +2521,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.8.10
-    created: "2026-12-26T23:28:31.97014711Z"
+    created: "2026-12-27T23:35:05.932684971Z"
     description: Sentinel Dashboard (converted from 1Panel appstore)
-    digest: 218fa87ea80e7e604a897118984ddffcddf978e4df1ad068fa4881cab526b98b
+    digest: ac1592ca148f7d58c0d2079b244502ac1fa85a84cbf3fe231cec9291eb322428
     name: sentinel-dashboard
     type: application
     urls:
@@ -2536,9 +2536,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.8.0+alpine
-    created: "2026-12-26T23:28:31.97057133Z"
+    created: "2026-12-27T23:35:05.933026328Z"
     description: SFTPGo (converted from 1Panel appstore)
-    digest: 9ddc32293c6e1f9eb913512b584ce12c75092e22476c6d281c1afa0886688db5
+    digest: 6e26ee3cdcef1691a68d998dda688b63e2a62278e4ccb709437598dceff8db50
     name: sftpgo
     type: application
     urls:
@@ -2551,9 +2551,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.5.23
-    created: "2026-12-26T23:28:31.971038353Z"
+    created: "2026-12-27T23:35:05.933401176Z"
     description: SGLang (converted from 1Panel appstore)
-    digest: 1ffa73fa3a4aa58798164d2ce75892a7daa31b4fea97afa38e1c68dc74abc915
+    digest: a7d9848784913e60b490820f2da9f9c3a7bbb89279cbae8d0a0630eca3efbf58
     name: sglang
     type: application
     urls:
@@ -2566,9 +2566,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 3.9.11
-    created: "2026-12-26T23:28:31.971769929Z"
+    created: "2026-12-27T23:35:05.933700479Z"
     description: ShowDoc (converted from 1Panel appstore)
-    digest: 4393d248471d32387bd26959f8313391eb63d012e5a9c42c2352dfb86913533a
+    digest: 912b199a9b5a8fba818896c0ba2575c9827f6ef9d75cb3199028a65ac4685091
     name: showdoc
     type: application
     urls:
@@ -2581,9 +2581,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2026.0.0+10-15
-    created: "2026-12-26T23:28:31.972405994Z"
+    created: "2026-12-27T23:35:05.934043368Z"
     description: Silo (converted from 1Panel appstore)
-    digest: 17a1714e2b32375b8763ed0673f70c509af3c29d45f689a6da21aa135c52bb83
+    digest: df468c97750527e7a99a4a381b8bd9a481bd9f3a50edf8b8fc17e5d180549c23
     name: silo
     type: application
     urls:
@@ -2596,9 +2596,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 3.9.1
-    created: "2026-12-26T23:28:31.972822462Z"
+    created: "2026-12-27T23:35:05.934379867Z"
     description: 思源笔记 (converted from 1Panel appstore)
-    digest: 91f2991bc668ad37f3372df61ae15eb4e23b1bab3850268a756a3feff9836dc3
+    digest: 38126afa3bf2712a839e2863052ef3dd3a7973e0e3ebb180f0f80638ea6b0020
     name: siyuan
     type: application
     urls:
@@ -2611,9 +2611,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 8.8.7
-    created: "2026-12-26T23:28:31.973278529Z"
+    created: "2026-12-27T23:35:05.934711299Z"
     description: Snipe-IT (converted from 1Panel appstore)
-    digest: ea551d87cf0404f327218b574bf870200d3f6ae02bd35124354416d2dc6a419e
+    digest: c2be8882132fa63f79bc076ff09575617f8965684789eebe52e51ec1e51df01e
     name: snipe-it
     type: application
     urls:
@@ -2626,9 +2626,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 26.12.0+community
-    created: "2026-12-26T23:28:31.97368981Z"
+    created: "2026-12-27T23:35:05.935350803Z"
     description: SonarQube (converted from 1Panel appstore)
-    digest: 53bd44b90cbd85b7404497855aa02bceed67ea9ab8f83ca7e0ef3ca480b20499
+    digest: 04165edd386b120856352814165ad7945de5f78eeb143f3032ec46e6b692980c
     name: sonarqube
     type: application
     urls:
@@ -2641,9 +2641,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.10.4
-    created: "2026-12-26T23:28:31.974183844Z"
+    created: "2026-12-27T23:35:05.936031082Z"
     description: SQLBot (converted from 1Panel appstore)
-    digest: c5ee2ce4edba3f814e0918ae6a644eea239f652166976f4a65887a0a0e270afe
+    digest: f46c409f5021bececcb59f832b7fb6f343b0796ed44799ec0bd0e0d904b4ab45
     name: sqlbot
     type: application
     urls:
@@ -2656,9 +2656,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.3.2+alpine
-    created: "2026-12-26T23:28:31.974563537Z"
+    created: "2026-12-27T23:35:05.936384197Z"
     description: Stalwart Mail Server (converted from 1Panel appstore)
-    digest: 3add15b61b15ad89bfdf092346041d77e54313428c8f24f7934224b0d0a479b3
+    digest: 6e77d242c07c2789d23c5697dd0bfa7f6742778b83ac9eb4f3f1eff9b8b7ab6e
     name: stalwart-mail
     type: application
     urls:
@@ -2671,9 +2671,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 3.6.3
-    created: "2026-12-26T23:28:31.97495613Z"
+    created: "2026-12-27T23:35:05.93671009Z"
     description: Stirling-PDF (converted from 1Panel appstore)
-    digest: 2a7a711d9831750a9f6041fa3382b975de765eb10f4ca2cd02e2cbb8be20b4e6
+    digest: 1745cb22e5ba735cf8d747323f60cf8d237d245138662fa25058040c02bbfb8a
     name: stirling-pdf
     type: application
     urls:
@@ -2686,9 +2686,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.2.42+cuda13
-    created: "2026-12-26T23:28:31.975369574Z"
+    created: "2026-12-27T23:35:05.937054752Z"
     description: Strata (converted from 1Panel appstore)
-    digest: eca9afbd0557561622d2f2a614a347df7210fa6de3cd4e78aff3d2b7b4c86971
+    digest: 44063beb91774948b9e6fd3525040793a50115ee86db7f5e6c763ff07b9a6d69
     name: strata
     type: application
     urls:
@@ -2701,9 +2701,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.2.32
-    created: "2026-12-26T23:28:31.975850518Z"
+    created: "2026-12-27T23:35:05.937468648Z"
     description: Sub2API (converted from 1Panel appstore)
-    digest: be32725a0867f3b2a60b29e8ea0c92006e45f66274983c49dd247c7ab36c7226
+    digest: 0099a826d1f6c0cce223906503888023aec87520f57887490f619892e49f95ee
     name: sub2api
     type: application
     urls:
@@ -2716,9 +2716,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.0.2
-    created: "2026-12-26T23:28:31.97625611Z"
+    created: "2026-12-27T23:35:05.937786289Z"
     description: Sun-Panel (converted from 1Panel appstore)
-    digest: a5e9ef4023c122454510779b98a3ea705d3e7c2782af6cf686aa803a11d140c9
+    digest: 080fe42a192c2b881ab9144a2ebf1fd3a217cd2695ddef656e8d344513e37785
     name: sun-panel
     type: application
     urls:
@@ -2731,9 +2731,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.167.1
-    created: "2026-12-26T23:28:31.976637987Z"
+    created: "2026-12-27T23:35:05.938093704Z"
     description: Synapse (converted from 1Panel appstore)
-    digest: d7c0a1ab39ca2066793cce98b32413c4bb6e8c122cfb7f13c42f9b6fd1bbaf85
+    digest: 75beea7293f3fb386e894c478924e457c03234b254d4947ad74774a99d4f27b4
     name: synapse
     type: application
     urls:
@@ -2746,9 +2746,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.11.23
-    created: "2026-12-26T23:28:31.97713188Z"
+    created: "2026-12-27T23:35:05.938496394Z"
     description: Tailchat (converted from 1Panel appstore)
-    digest: b4b89a64b78264a9045cd723aead06d2c928751b63aaed58df448dfe32f221e1
+    digest: 914d0f4a145dbd81212517671c95f592ac973045c570d4bc4a1f3f72709c3043
     name: tailchat
     type: application
     urls:
@@ -2761,9 +2761,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.0.0-d20261224.gbcbfb
-    created: "2026-12-26T23:28:31.977532224Z"
+    created: "2026-12-27T23:35:05.938822778Z"
     description: Teable (converted from 1Panel appstore)
-    digest: dceb83d519b51dfb3991354f09fc3b82cbb889ad6afdd3aa4ef6d9b8a329c634
+    digest: 7d573c84ab82a6142e2687e25b5e275bb4908a46184ba0c9b8ed5a696f0eb810
     name: teable
     type: application
     urls:
@@ -2776,9 +2776,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 3.13.9
-    created: "2026-12-26T23:28:31.978190422Z"
+    created: "2026-12-27T23:35:05.939146598Z"
     description: TeamSpeak Server (converted from 1Panel appstore)
-    digest: a191216de7472c19dc8a419f9929f743546b4e0a1507d320bea8fc468bc2fc53
+    digest: a3b866fa8ca6672f60e0b6f84513f738adeb0c97bb8429d9d84e206f8ed6896a
     name: teamspeak
     type: application
     urls:
@@ -2791,9 +2791,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.2.7
-    created: "2026-12-26T23:28:31.978865494Z"
+    created: "2026-12-27T23:35:05.939466583Z"
     description: Tiny RDM (converted from 1Panel appstore)
-    digest: 94163cf1644a72fa085b968c0c69432f466f060cc6d7cfa7d167f3d8c81a91a3
+    digest: 739902e9d5c91847a2b2179e8fae2fe72bee305b04c83354662de4972b5756c7
     name: tinyrdm
     type: application
     urls:
@@ -2806,9 +2806,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 10.1.43
-    created: "2026-12-26T23:28:31.979309323Z"
+    created: "2026-12-27T23:35:05.940021724Z"
     description: Apache Tomcat (converted from 1Panel appstore)
-    digest: 63a7abd94d03dc321e099494a4a4aa74feae61c813978ab9fdb7d0458bfdcb4d
+    digest: 6cd93dd1265d2e9d377dcb249dee86e788bc065c137516bc3938d0650479c23b
     name: tomcat
     type: application
     urls:
@@ -2821,9 +2821,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 6.13.0
-    created: "2026-12-26T23:28:31.979723758Z"
+    created: "2026-12-27T23:35:05.940570274Z"
     description: TrendRadar (converted from 1Panel appstore)
-    digest: 8b86e2e3fa986308a3fb915139710ee846b64fc24058f205d833231852269d03
+    digest: 8e57ef10d3942da2396e2c588bf42d238f9bf257791bd5f9a069294d8841ec23
     name: trendradar
     type: application
     urls:
@@ -2836,9 +2836,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.108.1
-    created: "2026-12-26T23:28:31.980154317Z"
+    created: "2026-12-27T23:35:05.940884219Z"
     description: Trilium (converted from 1Panel appstore)
-    digest: 30d3420b0ed2b2b716b289ddd8f50c4c1a7636810da7119ac3d37c081de692ad
+    digest: f40ce9f2bacf263abcb750720db17d972d11abcc1717db0eaa33f8074ba57a43
     name: trilium
     type: application
     urls:
@@ -2851,9 +2851,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.75.0
-    created: "2026-12-26T23:28:31.98060089Z"
+    created: "2026-12-27T23:35:05.941258205Z"
     description: Twenty (converted from 1Panel appstore)
-    digest: f7c9ad85ad3c0e9148d00c8bd88cdb18357919679d725e0b1784ceb531bcae5d
+    digest: 686dab69a8d58ab6c05fbea0b76d6cf9fb59e198eda43719e648fe1721f50213
     name: twenty
     type: application
     urls:
@@ -2866,9 +2866,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.0.22
-    created: "2026-12-26T23:28:31.981129145Z"
+    created: "2026-12-27T23:35:05.941566201Z"
     description: Twikoo (converted from 1Panel appstore)
-    digest: 13bd66db52de0d86aed171949d2f9d4f8799a81db88231ed4646625eed31376c
+    digest: 0175f3a47383e8b463a41868ff75c8db7ae51ddb60e93ce953f011df81533dd6
     name: twikoo
     type: application
     urls:
@@ -2881,9 +2881,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.3.0+php8.2-apache
-    created: "2026-12-26T23:28:31.98169179Z"
+    created: "2026-12-27T23:35:05.941930573Z"
     description: Typecho (converted from 1Panel appstore)
-    digest: 956da1a8401e2388f68e592e9a4c01f7492f6d86b79ea1feb987d02c30a85b57
+    digest: ef60515ad9e25638a57cbc6b31278a3317ccb1360bd87f7d6945a496b3d85851
     name: typecho
     type: application
     urls:
@@ -2896,9 +2896,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 3.5.1
-    created: "2026-12-26T23:28:31.982128278Z"
+    created: "2026-12-27T23:35:05.942256106Z"
     description: Umami (converted from 1Panel appstore)
-    digest: bf1978a3ff322d6b52b7f92d6167e807901dedf05a8f9989c55897ad8ebec12e
+    digest: d9bb2e117fa161b74a7fb6998a455e4bc40cd7fd1e16ce64d9811603165d8237
     name: umami
     type: application
     urls:
@@ -2911,9 +2911,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.0.0
-    created: "2026-12-26T23:28:31.982611515Z"
+    created: "2026-12-27T23:35:05.942637493Z"
     description: UPage (converted from 1Panel appstore)
-    digest: 16507dccf45f62fa65cbe28920cc1dd1ad7de58e7107a63c00e5017c174f38fc
+    digest: 54488a2af326277cb7dcc313830dcf74f72c1e8e555183dc93a142eb9b4daab7
     name: upage
     type: application
     urls:
@@ -2926,9 +2926,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.5.13
-    created: "2026-12-26T23:28:31.982983648Z"
+    created: "2026-12-27T23:35:05.942934422Z"
     description: Uptime Kuma (converted from 1Panel appstore)
-    digest: 9d22a7dd6195304d2f6f44f615672a23d3ff6a10b19f3dc037a209166c2576ee
+    digest: 9b194c1be29f28a0df788e18df1c705b9cecb9eb4d4329780d98b9cf3f3a8fca
     name: uptime-kuma
     type: application
     urls:
@@ -2941,9 +2941,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.12.2
-    created: "2026-12-26T23:28:31.983384963Z"
+    created: "2026-12-27T23:35:05.94324354Z"
     description: Vane (converted from 1Panel appstore)
-    digest: 2d476981f8dd394a45f88682778718b15b5adb5ea90db36d50881fd943aeabff
+    digest: cce21596975809ff7022b61d0217bd585cb291329837d0ad1de06f161b53e63a
     name: vane
     type: application
     urls:
@@ -2956,9 +2956,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.64.0+debian
-    created: "2026-12-26T23:28:31.983804196Z"
+    created: "2026-12-27T23:35:05.943575803Z"
     description: Vector (converted from 1Panel appstore)
-    digest: e234ccaa6e6239362e7e46d75b7f42272c8104e35bc9ec5a9b92650df03e9a4f
+    digest: 3213cb063afd0047aa887bd228cf467d388e9c74d94a891fb7e448d27454acfb
     name: vector
     type: application
     urls:
@@ -2971,9 +2971,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 7.2.0
-    created: "2026-12-26T23:28:31.984210749Z"
+    created: "2026-12-27T23:35:05.94389054Z"
     description: Verdaccio (converted from 1Panel appstore)
-    digest: 75b839e550a35de0f7df786aca595bd01edae7d74848429d66576135eabf0171
+    digest: 2f4ad2d92ece73fc86c51c83f528f386019589433af9eba63d0839204d778368
     name: verdaccio
     type: application
     urls:
@@ -2986,9 +2986,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.45.0
-    created: "2026-12-26T23:28:31.984631204Z"
+    created: "2026-12-27T23:35:05.94422735Z"
     description: Waline (converted from 1Panel appstore)
-    digest: 257466be50c300de74014634163f297c4952a3ffa1c4189f9f4fdb85872c7646
+    digest: 1d224707c910a8c5708d958b6e1697e12be03e72fbbfa2c11a69be1b87772fc9
     name: waline
     type: application
     urls:
@@ -3001,9 +3001,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 6.2.0
-    created: "2026-12-26T23:28:31.985348328Z"
+    created: "2026-12-27T23:35:05.945049849Z"
     description: Wallos (converted from 1Panel appstore)
-    digest: d48b3e2d7022446e97e80f1e507e94efba87cd00af4fc1000443dc0e1c46691b
+    digest: 8c18667bd0bbab662a69d986d88805bc263f2e34ec35d069a65e067ab801151a
     name: wallos
     type: application
     urls:
@@ -3012,9 +3012,9 @@ entries:
   warp:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-26T23:28:31.985731402Z"
+    created: "2026-12-27T23:35:05.945218685Z"
     description: Cloudflare WARP SOCKS5 proxy (for egress proxy in restricted networks)
-    digest: 1b5d08ae7c72566d457560fffd8d64d2487fb9c4f5e7077530b5867b4988d563
+    digest: 77a523f5648179901383f97b0519d1eedc7f6ddd5c027d262959b6a0e3b77a94
     maintainers:
     - name: gclm
     name: warp
@@ -3029,9 +3029,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.4.10
-    created: "2026-12-26T23:28:31.986146438Z"
+    created: "2026-12-27T23:35:05.945528854Z"
     description: Web-Check (converted from 1Panel appstore)
-    digest: fae07a3b704c616ae38b9575dd5599929ed1c487c988c829685fa54f85a08835
+    digest: 907b3befecd13c10229c45c5dd443e70421720a541045c2f13fb23bfd5b317d6
     name: web-check
     type: application
     urls:
@@ -3044,9 +3044,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 2.1.0
-    created: "2026-12-26T23:28:31.986520023Z"
+    created: "2026-12-27T23:35:05.945828999Z"
     description: WeChat Markdown Editor (converted from 1Panel appstore)
-    digest: bd8686f7dd26173be225f8f0940aa755d8fa16c6d2f6e3c75c3ddb8aa0c0e70c
+    digest: f82006eba435a2544ad3e3fb410c809863e32c6a9e88c3507330096db6d1bb23
     name: wechatmarkdowneditor
     type: application
     urls:
@@ -3059,9 +3059,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 3.12.0
-    created: "2026-12-26T23:28:31.986909431Z"
+    created: "2026-12-27T23:35:05.946151527Z"
     description: Wiki.js (converted from 1Panel appstore)
-    digest: ed79f0a0483ad6b0d886acd8e8b88bf97b465356d02df97fca0c054f63e6dd7f
+    digest: d6d4fadb4f6bb04317f767b5958e12c02874a91fdd895549fbfeef90ec563c7b
     name: wikijs
     type: application
     urls:
@@ -3074,9 +3074,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 7.2.0
-    created: "2026-12-26T23:28:31.987350546Z"
+    created: "2026-12-27T23:35:05.946506895Z"
     description: WordPress (converted from 1Panel appstore)
-    digest: 21db8bdd2f27e3c316bc8999df03896a4e5bf220e32243c898635b0ca24ebf21
+    digest: 385563bde525db35bdf50a7ef79e4fa76a6c5a2db5e248577a8387fe6036cc9a
     name: wordpress
     type: application
     urls:
@@ -3089,9 +3089,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.6.1
-    created: "2026-12-26T23:28:31.987735047Z"
+    created: "2026-12-27T23:35:05.946814821Z"
     description: XiaoMusic (converted from 1Panel appstore)
-    digest: bd355801dea92f90ea3328a54981c8acf8a446c80b5fdfa422ebfc73eba848fb
+    digest: 8b89dc08ffea944eb9598a57ab6d77a99e0a9897205f3e711cb39087a92a2d32
     name: xiaomusic
     type: application
     urls:
@@ -3104,9 +3104,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 5.1.0
-    created: "2026-12-26T23:28:31.988174449Z"
+    created: "2026-12-27T23:35:05.947171241Z"
     description: Xinference (converted from 1Panel appstore)
-    digest: ccacf66c23c238a3df19532408d4028ae81840c4310e124b41ca02fa4b8ac6b6
+    digest: 05d17da8544ac5626725d243ca56d2fea307f279d00d3a4f7fceecd18521af98
     name: xinference
     type: application
     urls:
@@ -3119,9 +3119,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.4.9
-    created: "2026-12-26T23:28:31.988541033Z"
+    created: "2026-12-27T23:35:05.94748138Z"
     description: YesPlayMusic (converted from 1Panel appstore)
-    digest: 6d6ad2152bfbe4b808fb14dfe7ad46cf603dd1fc98aac7797eee616fd6f2cd41
+    digest: 34e7766b60b0169f86aa63415d690c6ca5f53f5bc8e79c0561281ddc8c39b826
     name: yesplaymusic
     type: application
     urls:
@@ -3134,9 +3134,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 1.10.6
-    created: "2026-12-26T23:28:31.988959735Z"
+    created: "2026-12-27T23:35:05.947816107Z"
     description: YOURLS (converted from 1Panel appstore)
-    digest: b8e094fdda67c92d278adc98e89a6bc3d67da471709c5dc680662f11117750a5
+    digest: 717600015683ee786e9ee09bb7ed5ec7e9d7c08b9966af8daee42ca83167fd49
     name: yourls
     type: application
     urls:
@@ -3149,9 +3149,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 7.4.5
-    created: "2026-12-26T23:28:31.989358086Z"
+    created: "2026-12-27T23:35:05.948135671Z"
     description: Zabbix Agent (converted from 1Panel appstore)
-    digest: 4d30cee6eb1542923e7ebdafd4996cfcebe8fd4be4bd836560e1cb877ac58972
+    digest: 65270c531e6d0cb4944836332b5a629a33e1e76743fa4f3b73a5c75adac59fdd
     name: zabbix-agent
     type: application
     urls:
@@ -3164,9 +3164,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 7.4.5
-    created: "2026-12-26T23:28:31.989761064Z"
+    created: "2026-12-27T23:35:05.948466421Z"
     description: Zabbix Proxy (converted from 1Panel appstore)
-    digest: b32b3fce142d35ab82aa553a3b489bd4e43bdc1d8a66f9496233ee470b01bbf4
+    digest: 0ffb2c01b571ac86d8e7f607f221141d746f7605061bf9d7d04f97e06372cb2d
     name: zabbix-proxy
     type: application
     urls:
@@ -3179,9 +3179,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 7.4.5
-    created: "2026-12-26T23:28:31.990226585Z"
+    created: "2026-12-27T23:35:05.949218039Z"
     description: Zabbix Server (converted from 1Panel appstore)
-    digest: 02710f854136b169e1e5a77b62271f268beb96b1025c9de9dca4b7b0651bf933
+    digest: c60d17f7b6b3ab33a68141c5a94b634c64f2ee07804454139b884dfb5d3b93f6
     name: zabbix-server
     type: application
     urls:
@@ -3194,9 +3194,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 23.1.0
-    created: "2026-12-26T23:28:31.990746948Z"
+    created: "2026-12-27T23:35:05.94971682Z"
     description: 禅道 (converted from 1Panel appstore)
-    digest: 86ca0575e788051fa5f3b8df2b03a84634d88aa93db2c788940b8ec11cbafbba
+    digest: aff817bd3508a684834ef5a3cb65235b300d12befe089ed2cab393dcd1c5189e
     name: zentao
     type: application
     urls:
@@ -3209,9 +3209,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 0.9.1
-    created: "2026-12-26T23:28:31.991515544Z"
+    created: "2026-12-27T23:35:05.950038567Z"
     description: ZeroClaw (converted from 1Panel appstore)
-    digest: dfbed45924ba6ec2d36268850c43f8fdeace7fa567e7fdec748fc1f7b98181a6
+    digest: 0c1e2bcfe3c9c240ecbbab9584ad1785a22753aec822b915bf14598881b65492
     name: zeroclaw
     type: application
     urls:
@@ -3224,9 +3224,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 5.1.5
-    created: "2026-12-26T23:28:31.991928928Z"
+    created: "2026-12-27T23:35:05.95037762Z"
     description: ZFile (converted from 1Panel appstore)
-    digest: bb967f227b3507a0002625f2e62931cdcc15817f82c6908a52a2d89249c42af0
+    digest: 30892c260b9e8323639fca1810a11cdf0b4326a94d742bdeabd18e2f3bad78c8
     name: zfile
     type: application
     urls:
@@ -3239,9 +3239,9 @@ entries:
       upstream/sha: df449568624a748ddaa15e236240065c69388c0c
     apiVersion: v2
     appVersion: 4.19.4
-    created: "2026-12-26T23:28:31.992401249Z"
+    created: "2026-12-27T23:35:05.950725266Z"
     description: ZITADEL (converted from 1Panel appstore)
-    digest: bf8d58b7a47370fbc54ae884973b604490d8ff4891e1a285bc73d9e124fb04d1
+    digest: cbe71af1e5a3d6a53f27289a66fbeace65da77fa3c0a90fc721fb879c336a272
     name: zitadel
     type: application
     urls:
@@ -3250,12 +3250,12 @@ entries:
   zke:
   - apiVersion: v2
     appVersion: v0.1.0-gclm.1
-    created: "2026-12-26T23:28:31.992744399Z"
+    created: "2026-12-27T23:35:05.951001645Z"
     description: Z Kubernetes Engine Server and PostgreSQL
-    digest: 922aca54be263dd1432153d45c3f70dc83f8d7dee3e7bd3e5bbef0e4b0b493a1
+    digest: 810e6ce8ab036dadf55b7900509d395f8f5ff1346b906be9d461f09649d639fd
     name: zke
     type: application
     urls:
     - https://charts.xzim.top/zke-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-26T23:28:31.893586679Z"
+generated: "2026-12-27T23:35:05.869421714Z"
