@@ -2,7 +2,7 @@
 
 用于在线上传、管理图片的图床程序
 
-- 上游: 1Panel-dev/appstore `apps/lsky-pro` @ `df449568624a`
+- 上游: 1Panel-dev/appstore `apps/lsky-pro` @ `725ec70a07be`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

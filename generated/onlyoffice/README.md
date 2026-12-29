@@ -2,7 +2,7 @@
 
 免费的在线办公套件
 
-- 上游: 1Panel-dev/appstore `apps/onlyoffice` @ `df449568624a`
+- 上游: 1Panel-dev/appstore `apps/onlyoffice` @ `725ec70a07be`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

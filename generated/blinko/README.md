@@ -2,7 +2,7 @@
 
 开源自托管的个人轻量笔记/闪念胶囊工具
 
-- 上游: 1Panel-dev/appstore `apps/blinko` @ `df449568624a`
+- 上游: 1Panel-dev/appstore `apps/blinko` @ `725ec70a07be`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

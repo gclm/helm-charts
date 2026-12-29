@@ -2,7 +2,7 @@
 
 使用 Trilium Notes 建立个人知识库
 
-- 上游: 1Panel-dev/appstore `apps/trilium` @ `df449568624a`
+- 上游: 1Panel-dev/appstore `apps/trilium` @ `725ec70a07be`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

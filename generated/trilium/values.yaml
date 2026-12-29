@@ -16,7 +16,7 @@ services:
     image:
       registry: ''
       repository: triliumnext/trilium
-      tag: v0.108.1
+      tag: v0.109.0
     port: 8080
     volumeMounts:
     - mountPath: /home/node/trilium-data

@@ -2,7 +2,7 @@
 
 企业一站式管理专家
 
-- 上游: 1Panel-dev/appstore `apps/odoo` @ `df449568624a`
+- 上游: 1Panel-dev/appstore `apps/odoo` @ `725ec70a07be`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

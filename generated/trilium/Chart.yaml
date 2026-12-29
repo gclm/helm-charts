@@ -2,9 +2,9 @@ apiVersion: v2
 name: trilium
 description: Trilium (converted from 1Panel appstore)
 type: application
-version: 0.108.1+g216387
-appVersion: 0.108.1
+version: 0.109.0+gda276c
+appVersion: 0.109.0
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: df449568624a748ddaa15e236240065c69388c0c
+  upstream/sha: 725ec70a07be507f90ff36ea4365462aa560103c

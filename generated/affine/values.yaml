@@ -27,7 +27,7 @@ services:
     image:
       registry: ghcr.io
       repository: toeverything/affine
-      tag: 0.27.4
+      tag: 0.27.5
     port: 3010
     volumeMounts:
     - mountPath: /root/.affine/storage
@@ -51,7 +51,7 @@ services:
     image:
       registry: ghcr.io
       repository: toeverything/affine
-      tag: 0.27.4
+      tag: 0.27.5
     volumeMounts:
     - mountPath: /root/.affine/storage
       name: vol-data-storage

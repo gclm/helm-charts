@@ -2,9 +2,9 @@ apiVersion: v2
 name: sub2api
 description: Sub2API (converted from 1Panel appstore)
 type: application
-version: 0.2.32+gcc278d
-appVersion: 0.2.32
+version: 0.2.33+gc16da1
+appVersion: 0.2.33
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: df449568624a748ddaa15e236240065c69388c0c
+  upstream/sha: 725ec70a07be507f90ff36ea4365462aa560103c

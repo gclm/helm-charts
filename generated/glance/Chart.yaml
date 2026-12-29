@@ -2,9 +2,9 @@ apiVersion: v2
 name: glance
 description: Glance (converted from 1Panel appstore)
 type: application
-version: 0.8.8+g501bcb
-appVersion: 0.8.8
+version: 0.8.9+g5f3412
+appVersion: 0.8.9
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: df449568624a748ddaa15e236240065c69388c0c
+  upstream/sha: 725ec70a07be507f90ff36ea4365462aa560103c

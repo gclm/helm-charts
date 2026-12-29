@@ -20,21 +20,21 @@
     },
     "adminer": {
       "chart": "adminer",
-      "sha": "a3469a0dd2d8",
+      "sha": "bbdad245e752",
       "status": "success",
-      "version": "6.3.2+standalone"
+      "version": "6.3.4+standalone"
     },
     "affine": {
       "chart": "affine",
-      "sha": "9f261fc33ac8",
+      "sha": "e2c156e81368",
       "status": "success",
-      "version": "0.27.4+ge9b32d"
+      "version": "0.27.5+g30f9ac"
     },
     "ai-gateway": {
       "chart": "ai-gateway",
-      "sha": "bc84cd4f8744",
+      "sha": "64bbb26e239a",
       "status": "success",
-      "version": "1.8.3+postgres"
+      "version": "1.8.3+g6cc9b5"
     },
     "ai-portal": {
       "chart": "ai-portal",
@@ -140,9 +140,9 @@
     },
     "certimate": {
       "chart": "certimate",
-      "sha": "5e55db214853",
+      "sha": "79d78ab55941",
       "status": "success",
-      "version": "0.4.42+g82e477"
+      "version": "0.4.43+gb60c79"
     },
     "changedetectionio": {
       "chart": "changedetectionio",
@@ -164,9 +164,9 @@
     },
     "cliproxyapi": {
       "chart": "cliproxyapi",
-      "sha": "daa43602a6c4",
+      "sha": "f78e88641328",
       "status": "success",
-      "version": "8.1.37+g806f36"
+      "version": "8.1.39+g2bc1b9"
     },
     "cloudbeaver": {
       "chart": "cloudbeaver",
@@ -248,9 +248,9 @@
     },
     "dbhub": {
       "chart": "dbhub",
-      "sha": "7b7faa5ac8b5",
+      "sha": "ab3f884ca76b",
       "status": "success",
-      "version": "2.7.0+g908b5d"
+      "version": "2.9.0+gea7b78"
     },
     "dbx": {
       "chart": "dbx",
@@ -260,9 +260,9 @@
     },
     "deepseek-harness": {
       "chart": "deepseek-harness",
-      "sha": "1cfcc1809c77",
+      "sha": "79a8e9ec269c",
       "status": "success",
-      "version": "0.3.0+rc.5"
+      "version": "0.4.0+rc.1"
     },
     "discourse": {
       "chart": "discourse",
@@ -350,9 +350,9 @@
     },
     "filecodebox": {
       "chart": "filecodebox",
-      "sha": "2739f75ec8ca",
+      "sha": "b0942135ef26",
       "status": "success",
-      "version": "2.10.0+g274ee5"
+      "version": "2.12.0+g5ba122"
     },
     "firefly-iii": {
       "chart": "firefly-iii",
@@ -398,9 +398,9 @@
     },
     "glance": {
       "chart": "glance",
-      "sha": "59a4db58d191",
+      "sha": "6097fba5329d",
       "status": "success",
-      "version": "0.8.8+g501bcb"
+      "version": "0.8.9+g5f3412"
     },
     "go": {
       "chart": "go",
@@ -434,9 +434,9 @@
     },
     "heimdall": {
       "chart": "heimdall",
-      "sha": "36484a23e41b",
+      "sha": "2f199e93bf68",
       "status": "success",
-      "version": "2.8.8+gaa4e7f"
+      "version": "2.8.9+g95c9f8"
     },
     "hermes-agent": {
       "chart": "hermes-agent",
@@ -620,15 +620,15 @@
     },
     "magpie": {
       "chart": "magpie",
-      "sha": "9f36a80d8850",
+      "sha": "52c86e52f74a",
       "status": "success",
-      "version": "0.1.6651+gaea042"
+      "version": "0.1.7905+ga85a6e"
     },
     "mailserver": {
       "chart": "mailserver",
-      "sha": "7d8b89a9264e",
+      "sha": "719e84c58469",
       "status": "success",
-      "version": "18.0.1+g2aec69"
+      "version": "18.1.2+gf9e498"
     },
     "mattermost": {
       "chart": "mattermost",
@@ -752,9 +752,9 @@
     },
     "nezha": {
       "chart": "nezha",
-      "sha": "31466aaca60c",
+      "sha": "57729467316f",
       "status": "success",
-      "version": "2.13.0+gd08766"
+      "version": "2.15.0+g40e746"
     },
     "nginx-proxy-manager": {
       "chart": "nginx-proxy-manager",
@@ -764,9 +764,9 @@
     },
     "nocobase": {
       "chart": "nocobase",
-      "sha": "0445d455b608",
+      "sha": "4feeee3cbe88",
       "status": "success",
-      "version": "2.2.65+g2e6519"
+      "version": "2.2.66+gddee6b"
     },
     "node": {
       "chart": "node",
@@ -842,9 +842,9 @@
     },
     "openclaw": {
       "chart": "openclaw",
-      "sha": "0fd707802ce6",
+      "sha": "dfa4179d6227",
       "status": "success",
-      "version": "2026.12.20+g645f84"
+      "version": "2026.12.21+g7dac4d"
     },
     "opengist": {
       "chart": "opengist",
@@ -980,9 +980,9 @@
     },
     "searxng": {
       "chart": "searxng",
-      "sha": "480b3624e526",
+      "sha": "938a8e5b8aeb",
       "status": "success",
-      "version": "2026.12.25+gc5d075"
+      "version": "2026.12.26+ge4e89c"
     },
     "sentinel-dashboard": {
       "chart": "sentinel-dashboard",
@@ -1004,9 +1004,9 @@
     },
     "showdoc": {
       "chart": "showdoc",
-      "sha": "fde492fe2420",
+      "sha": "acc6a0a6fd89",
       "status": "success",
-      "version": "3.9.11+g9d226c"
+      "version": "3.9.13+g6c3873"
     },
     "silo": {
       "chart": "silo",
@@ -1052,15 +1052,15 @@
     },
     "strata": {
       "chart": "strata",
-      "sha": "4b06e1ec5d51",
+      "sha": "990538f9ba7b",
       "status": "success",
-      "version": "0.2.42+cuda13"
+      "version": "0.2.44+cuda13"
     },
     "sub2api": {
       "chart": "sub2api",
-      "sha": "225f0c63d5db",
+      "sha": "f766f629d6d5",
       "status": "success",
-      "version": "0.2.32+gcc278d"
+      "version": "0.2.33+gc16da1"
     },
     "sun-panel": {
       "chart": "sun-panel",
@@ -1082,9 +1082,9 @@
     },
     "teable": {
       "chart": "teable",
-      "sha": "1413e2343dcc",
+      "sha": "c973812ec3e9",
       "status": "success",
-      "version": "0.0.0-d20261224.gbcbfb+g8b167d"
+      "version": "0.0.0-d20261229.gac9d7+g59789f"
     },
     "teamspeak": {
       "chart": "teamspeak",
@@ -1112,15 +1112,15 @@
     },
     "trilium": {
       "chart": "trilium",
-      "sha": "8218fac53967",
+      "sha": "0ea8d13bfd92",
       "status": "success",
-      "version": "0.108.1+g216387"
+      "version": "0.109.0+gda276c"
     },
     "twenty": {
       "chart": "twenty",
-      "sha": "54ad3b1f7362",
+      "sha": "9c63d0ca283f",
       "status": "success",
-      "version": "2.75.0+g277223"
+      "version": "2.75.3+ge41073"
     },
     "twikoo": {
       "chart": "twikoo",
@@ -1178,15 +1178,15 @@
     },
     "wallos": {
       "chart": "wallos",
-      "sha": "38bcaad92f57",
+      "sha": "c49189e79606",
       "status": "success",
-      "version": "6.2.0+ga8aa57"
+      "version": "6.2.1+gf1d4d4"
     },
     "web-check": {
       "chart": "web-check",
-      "sha": "7cb44ffb7593",
+      "sha": "275d6d64d134",
       "status": "success",
-      "version": "2.4.10+gd303b4"
+      "version": "2.4.10+g9baaee"
     },
     "wechatmarkdowneditor": {
       "chart": "wechatmarkdowneditor",
@@ -1196,9 +1196,9 @@
     },
     "wikijs": {
       "chart": "wikijs",
-      "sha": "ad1cc5fcd2e7",
+      "sha": "7667ca691201",
       "status": "success",
-      "version": "3.12.0+g661be3"
+      "version": "3.13.0+g63a9cb"
     },
     "wordpress": {
       "chart": "wordpress",
@@ -1262,9 +1262,9 @@
     },
     "zfile": {
       "chart": "zfile",
-      "sha": "d43f9c02785e",
+      "sha": "5ecc43358fc8",
       "status": "success",
-      "version": "5.1.5+ge001aa"
+      "version": "5.1.6+gb392ea"
     },
     "zitadel": {
       "chart": "zitadel",
@@ -1273,5 +1273,5 @@
       "version": "4.19.4+g919904"
     }
   },
-  "upstream_sha": "df449568624a748ddaa15e236240065c69388c0c"
+  "upstream_sha": "725ec70a07be507f90ff36ea4365462aa560103c"
 }
