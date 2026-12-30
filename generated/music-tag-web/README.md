@@ -2,7 +2,7 @@
 
 适用于远程与 NAS 音乐库的 Web 音乐标签编辑器
 
-- 上游: 1Panel-dev/appstore `apps/music-tag-web` @ `725ec70a07be`
+- 上游: 1Panel-dev/appstore `apps/music-tag-web` @ `e396cd0af6b5`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

@@ -2,9 +2,9 @@ apiVersion: v2
 name: dashy
 description: Dashy (converted from 1Panel appstore)
 type: application
-version: 4.10.10+g67b81f
-appVersion: 4.10.10
+version: 4.10.11+g718871
+appVersion: 4.10.11
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: 725ec70a07be507f90ff36ea4365462aa560103c
+  upstream/sha: e396cd0af6b505dd19048a69eda869173e679c6f

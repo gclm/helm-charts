@@ -1,0 +1,10 @@
+apiVersion: v2
+name: paseo
+description: Paseo (converted from 1Panel appstore)
+type: application
+version: 0.23.0+gb47e6e
+appVersion: 0.23.0
+annotations:
+  license: GPL-3.0 (inherited from 1Panel-dev/appstore)
+  source: https://github.com/1Panel-dev/appstore
+  upstream/sha: e396cd0af6b505dd19048a69eda869173e679c6f

@@ -35,7 +35,7 @@ services:
     image:
       registry: ''
       repository: nocobase/nocobase
-      tag: 2.2.66
+      tag: 2.2.67
     port: 80
     volumeMounts:
     - mountPath: /app/nocobase/storage

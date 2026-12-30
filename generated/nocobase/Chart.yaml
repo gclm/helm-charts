@@ -2,9 +2,9 @@ apiVersion: v2
 name: nocobase
 description: NocoBase (converted from 1Panel appstore)
 type: application
-version: 2.2.66+gddee6b
-appVersion: 2.2.66
+version: 2.2.67+g35711b
+appVersion: 2.2.67
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: 725ec70a07be507f90ff36ea4365462aa560103c
+  upstream/sha: e396cd0af6b505dd19048a69eda869173e679c6f
