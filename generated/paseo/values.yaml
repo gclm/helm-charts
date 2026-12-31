@@ -27,7 +27,7 @@ services:
     image:
       registry: ghcr.io
       repository: getpaseo/paseo
-      tag: 0.23.0
+      tag: 0.23.2
     port: 6767
     probe:
       exec: CMD node -e require('http').get({hostname:'127.0.0.1',port:6767,path:'/api/health'},r=>process.exit(r.statusCode===200?0:1)).on('error',()=>process.exit(1))

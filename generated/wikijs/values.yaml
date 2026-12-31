@@ -24,6 +24,6 @@ services:
     image:
       registry: ''
       repository: requarks/wiki
-      tag: 3.13.0
+      tag: 3.14.0
     port: 3000
     volumeMounts: []

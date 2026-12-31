@@ -14,7 +14,7 @@ services:
     image:
       registry: ghcr.io
       repository: searxng/searxng
-      tag: 2026.12.26-34c191342
+      tag: 2026.12.29-66aa12c6f
     port: 8080
     probe:
       exec: CMD /usr/local/searxng/.venv/bin/python -c from urllib.request import

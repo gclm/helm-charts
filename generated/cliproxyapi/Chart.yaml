@@ -2,9 +2,9 @@ apiVersion: v2
 name: cliproxyapi
 description: CLIProxyAPI (converted from 1Panel appstore)
 type: application
-version: 8.1.40+g707a79
-appVersion: 8.1.40
+version: 8.1.41+g93907f
+appVersion: 8.1.41
 annotations:
   license: GPL-3.0 (inherited from 1Panel-dev/appstore)
   source: https://github.com/1Panel-dev/appstore
-  upstream/sha: e396cd0af6b505dd19048a69eda869173e679c6f
+  upstream/sha: 8bab0bba2cca983e53378523a898b4b8249652f1
