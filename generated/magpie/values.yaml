@@ -23,6 +23,6 @@ services:
     image:
       registry: ghcr.io
       repository: yetone/magpie
-      tag: 0.1.8045
+      tag: 0.1.8105
     port: 3430
     volumeMounts: []

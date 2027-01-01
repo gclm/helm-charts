@@ -2,7 +2,7 @@
 
 用于整理和探索资料的开源 AI 研究笔记工具。
 
-- 上游: 1Panel-dev/appstore `apps/open-notebook` @ `8bab0bba2cca`
+- 上游: 1Panel-dev/appstore `apps/open-notebook` @ `a512f758495f`
 - 分类: unknown
 - 转换产物：不手改（见仓库 README 治理规则）；定制走 `overlay/apps/{app}/`
 

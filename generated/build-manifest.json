@@ -32,9 +32,9 @@
     },
     "ai-gateway": {
       "chart": "ai-gateway",
-      "sha": "bc84cd4f8744",
+      "sha": "1d23db4f8913",
       "status": "success",
-      "version": "1.8.3+postgres"
+      "version": "1.9.0+postgres"
     },
     "ai-portal": {
       "chart": "ai-portal",
@@ -284,9 +284,9 @@
     },
     "docmost": {
       "chart": "docmost",
-      "sha": "b655eca51ba5",
+      "sha": "74a0d1d11b85",
       "status": "success",
-      "version": "0.98.2+ge96781"
+      "version": "0.99.0+ge7c6ad"
     },
     "domain-admin": {
       "chart": "domain-admin",
@@ -434,9 +434,9 @@
     },
     "heimdall": {
       "chart": "heimdall",
-      "sha": "2f199e93bf68",
+      "sha": "48c71100cbfd",
       "status": "success",
-      "version": "2.8.9+g95c9f8"
+      "version": "2.8.10+gb6a466"
     },
     "hermes-agent": {
       "chart": "hermes-agent",
@@ -620,15 +620,15 @@
     },
     "magpie": {
       "chart": "magpie",
-      "sha": "62c6c5bd8468",
+      "sha": "1c667ff59096",
       "status": "success",
-      "version": "0.1.8045+g7aa990"
+      "version": "0.1.8105+g7b849c"
     },
     "mailserver": {
       "chart": "mailserver",
-      "sha": "719e84c58469",
+      "sha": "185388ed96e9",
       "status": "success",
-      "version": "18.1.2+gf9e498"
+      "version": "18.1.3+g3d5095"
     },
     "mattermost": {
       "chart": "mattermost",
@@ -788,9 +788,9 @@
     },
     "ntfy": {
       "chart": "ntfy",
-      "sha": "166ff09016f4",
+      "sha": "84c6f0786aed",
       "status": "success",
-      "version": "2.40.0+ga9e2dc"
+      "version": "2.41.0+g4f6ffa"
     },
     "obsidian_livesync": {
       "chart": "obsidian-livesync",
@@ -1058,9 +1058,9 @@
     },
     "strata": {
       "chart": "strata",
-      "sha": "9ad896e1ee29",
+      "sha": "a4ec63c20656",
       "status": "success",
-      "version": "0.2.46+cuda13"
+      "version": "0.2.47+cuda13"
     },
     "sub2api": {
       "chart": "sub2api",
@@ -1124,9 +1124,9 @@
     },
     "twenty": {
       "chart": "twenty",
-      "sha": "e23f16aa82cf",
+      "sha": "ee606fec4eeb",
       "status": "success",
-      "version": "2.76.0+g82d12d"
+      "version": "2.77.0+gf25153"
     },
     "twikoo": {
       "chart": "twikoo",
@@ -1154,9 +1154,9 @@
     },
     "uptime-kuma": {
       "chart": "uptime-kuma",
-      "sha": "75ba6119159e",
+      "sha": "4b40630658b4",
       "status": "success",
-      "version": "2.5.13+g19384a"
+      "version": "2.5.14+g241655"
     },
     "vane": {
       "chart": "vane",
@@ -1190,9 +1190,9 @@
     },
     "web-check": {
       "chart": "web-check",
-      "sha": "275d6d64d134",
+      "sha": "956b3bc914e8",
       "status": "success",
-      "version": "2.4.10+g9baaee"
+      "version": "2.4.12+g5c4bf8"
     },
     "wechatmarkdowneditor": {
       "chart": "wechatmarkdowneditor",
@@ -1220,9 +1220,9 @@
     },
     "xinference": {
       "chart": "xinference",
-      "sha": "a9a897b4dd25",
+      "sha": "956f19289dfb",
       "status": "success",
-      "version": "5.1.0+gcd5195"
+      "version": "5.2.0+gc313c1"
     },
     "yesplaymusic": {
       "chart": "yesplaymusic",
@@ -1279,5 +1279,5 @@
       "version": "4.19.4+g919904"
     }
   },
-  "upstream_sha": "8bab0bba2cca983e53378523a898b4b8249652f1"
+  "upstream_sha": "a512f758495f113775f465d14b326a1c931e4b6b"
 }
